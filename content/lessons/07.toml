@@ -20,14 +20,24 @@ example = [
 ]
 
 [[rule]]
-title = { en = "Word は ～語で 何ですか: what is it in …?", ru = "Слово は ～語で 何ですか: как это на …?", uk = "Слово は ～語で 何ですか: як це …?", es = "Palabra は ～語で 何ですか: ¿cómo se dice en …?" }
-explain.en = "Ask for a word in another language with ～語で 何ですか. The answer repeats the pattern: 「Thank you」は 日本語で 何ですか。—「ありがとう」です。"
-explain.ru = "Как сказать слово на другом языке: ～語で 何ですか. Ответ: 「Thank you」は 日本語で 何ですか。—「ありがとう」です。"
-explain.uk = "Як сказати слово іншою мовою: ～語で 何ですか. Відповідь: 「Thank you」は 日本語で 何ですか。—「ありがとう」です。"
-explain.es = "Para preguntar una palabra en otro idioma: ～語で 何ですか. La respuesta repite el patrón: 「Thank you」は 日本語で 何ですか。—「ありがとう」です。"
+title = { en = "「X」は ～語で 「Y」です: X in (a language) is Y", ru = "「X」は ～語で 「Y」です: X на (языке) — Y", uk = "「X」は ～語で 「Y」です: X (мовою) — Y", es = "「X」は ～語で 「Y」です: X en (un idioma) es Y" }
+pattern = [
+  { slot = "word", en = "「word」", ru = "「слово」", uk = "「слово」", es = "「palabra」" },
+  { ja = "は" },
+  { slot = "language", en = "～語", ru = "～語", uk = "～語", es = "～語" },
+  { ja = "で" },
+  { slot = "translation", en = "「word」/ 何", ru = "「слово」/ 何", uk = "「слово」/ 何", es = "「palabra」/ 何" },
+  { ja = "です" },
+]
+explain.en = "To say what a word is in another language, put the word first with は, the language with で, and the translation before です: 「ありがとう」は 英語で 「Thank you」です。 To ask, put 何 in the translation's place: 「ありがとう」は 英語で 何ですか。 The answer can be just the word: 「Thank you」です。"
+explain.ru = "Чтобы сказать, как слово звучит на другом языке, ставьте слово с は, язык с で и перевод перед です: 「ありがとう」は 英語で 「Thank you」です。 Чтобы спросить, ставьте 何 на место перевода: 「ありがとう」は 英語で 何ですか。 В ответе можно назвать только слово: 「Thank you」です。"
+explain.uk = "Щоб сказати, як слово звучить іншою мовою, ставте слово з は, мову з で і переклад перед です: 「ありがとう」は 英語で 「Thank you」です。 Щоб запитати, ставте 何 на місце перекладу: 「ありがとう」は 英語で 何ですか。 У відповіді можна назвати лише слово: 「Thank you」です。"
+explain.es = "Para decir cómo es una palabra en otro idioma, pon la palabra con は, el idioma con で y la traducción antes de です: 「ありがとう」は 英語で 「Thank you」です。 Para preguntar, pon 何 en lugar de la traducción: 「ありがとう」は 英語で 何ですか。 La respuesta puede ser solo la palabra: 「Thank you」です。"
 example = [
-  { ja = "「Thank you」は日[に]本[ほん]語[ご]で何[なん]ですか。", en = "What is \"thank you\" in Japanese?", ru = "Как будет «спасибо» по-японски?", uk = "Як буде «дякую» японською?", es = "¿Cómo se dice «gracias» en japonés?" },
-  { ja = "「ありがとう」です。", en = "It's ありがとう.", ru = "«Аригато».", uk = "«Арігато».", es = "Se dice ありがとう." },
+  { ja = "「ありがとう」は英[えい]語[ご]で「Thank you」です。", en = "ありがとう in English is \"Thank you\".", ru = "«Аригато» по-английски — «Thank you».", uk = "«Арігато» англійською — «Thank you».", es = "ありがとう en inglés es «Thank you»." },
+  { ja = "「ありがとう」はスペイン語[ご]で「Gracias」です。", en = "ありがとう in Spanish is \"Gracias\".", ru = "«Аригато» по-испански — «Gracias».", uk = "«Арігато» іспанською — «Gracias».", es = "ありがとう en español es «Gracias»." },
+  { ja = "「ありがとう」は中[ちゅう]国[ごく]語[ご]で「xièxie」です。", en = "ありがとう in Chinese is \"xièxie\".", ru = "«Аригато» по-китайски — «сесе».", uk = "«Арігато» китайською — «сєсє».", es = "ありがとう en chino es «xièxie»." },
+  { ja = "「Thank you」は日[に]本[ほん]語[ご]で何[なん]ですか。— 「ありがとう」です。", en = "What is \"thank you\" in Japanese? — It's ありがとう.", ru = "Как будет «спасибо» по-японски? — «Аригато».", uk = "Як буде «дякую» японською? — «Арігато».", es = "¿Cómo se dice «gracias» en japonés? — Se dice ありがとう." },
 ]
 
 [[rule]]
@@ -127,6 +137,24 @@ en = "I eat with chopsticks."
 ru = "Ем палочками."
 uk = "Їм паличками."
 es = "Como con palillos."
+
+[[exercise]]
+kind = "choice"
+ja = "「ありがとう」はスペイン語[ご]＿「Gracias」です。"
+options = ["で", "に", "を", "が"]
+answer = "で"
+en = "ありがとう in Spanish is \"Gracias\"."
+ru = "«Аригато» по-испански — «Gracias»."
+uk = "«Арігато» іспанською — «Gracias»."
+es = "ありがとう en español es «Gracias»."
+
+[[exercise]]
+kind = "reorder"
+parts = ["「さようなら」は", "英[えい]語[ご]で", "何[なん]ですか。"]
+en = "What is さようなら in English?"
+ru = "Как будет «сайонара» по-английски?"
+uk = "Як буде «сайонара» англійською?"
+es = "¿Cómo se dice さようなら en inglés?"
 
 [[exercise]]
 kind = "choice"
