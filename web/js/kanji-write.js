@@ -1,12 +1,14 @@
 // Kanji writing drill: a prompt (meaning and readings, a word in kana, or a
 // sentence with the kanji left blank) to write by hand, then the answer with
-// its stroke order. "Again later" brings an item back a few prompts on;
-// nothing is saved but the settings. Stroke paths are fetched per kanji
+// its stroke order. "Once again" brings an item back a few prompts on, "Got
+// it easily" keeps it out of the next rounds (see rounds.js); nothing is
+// saved but the settings. Stroke paths are fetched per kanji
 // from ../<hex>/strokes.json (KanjiVG, written by the build).
 import { stored, store } from "./prefs.js";
 import { esc, ruby, translations } from "./ruby.js";
 import { kanjiSubset } from "./kanji-subset.js";
 import { sayButton } from "./speech.js";
+import { graded, nextRound } from "./rounds.js";
 
 const DATA = JSON.parse(document.getElementById("data").textContent);
 const $ = (id) => document.getElementById(id);
@@ -15,11 +17,13 @@ const KANJI = /[㐀-鿿豈-﫿]/u;
 const st = {
   kind: stored("ho.kw.kind", "mix"),
   pad: stored("ho.kw.pad", true),
-  queue: [], item: null, revealed: false, good: 0, again: 0,
+  queue: [], rounds: new Map(), resting: 0, item: null, revealed: false,
+  tally: { again: 0, good: 0, easy: 0 },
 };
 const subset = kanjiSubset(DATA, "ho.kw", restart);
 
-// One prompt: what to show, and the characters to write.
+// One prompt: what to show, and the characters to write. `key` names it
+// across rounds.
 function prompts() {
   const set = subset.set();
   const inSet = (c) => !set || set.has(c);
@@ -27,14 +31,14 @@ function prompts() {
   const want = (k) => st.kind === "mix" || st.kind === k;
   for (const k of DATA.kanji) {
     if (!inSet(k.c)) continue;
-    if (want("meaning")) out.push({ kind: "meaning", k });
-    if (want("sentence")) k.sents.forEach((s) => out.push({ kind: "sentence", k, s }));
+    if (want("meaning")) out.push({ key: `m:${k.c}`, kind: "meaning", k });
+    if (want("sentence")) k.sents.forEach((s, i) => out.push({ key: `s:${k.c}:${i}`, kind: "sentence", k, s }));
   }
-  for (const w of DATA.words) {
-    if (!w.k.length || !w.k.every(inSet)) continue;
-    if (want("word")) out.push({ kind: "word", w });
-    if (want("listen")) out.push({ kind: "listen", w });
-  }
+  DATA.words.forEach((w, i) => {
+    if (!w.k.length || !w.k.every(inSet)) return;
+    if (want("word")) out.push({ key: `w:${i}`, kind: "word", w });
+    if (want("listen")) out.push({ key: `l:${i}`, kind: "listen", w });
+  });
   return out;
 }
 
@@ -43,9 +47,17 @@ function shuffle(a) {
   return a;
 }
 
+function newRound() {
+  const r = nextRound(prompts(), st.rounds);
+  st.rounds = r.state;
+  st.resting = r.resting;
+  st.queue = shuffle(r.due);
+}
+
 function restart() {
-  st.queue = shuffle(prompts());
-  st.good = 0; st.again = 0;
+  st.rounds = new Map();
+  st.tally = { again: 0, good: 0, easy: 0 };
+  st.queue = [];
   next();
 }
 
@@ -72,8 +84,9 @@ function paint() {
   $("pad").hidden = !st.pad;
   $("clear").hidden = !st.pad;
   const left = st.queue.length + (st.item && !st.revealed ? 1 : 0);
-  $("pool").textContent = `${left} prompts left this round`;
-  $("score").textContent = st.good + st.again ? `${st.good} got · ${st.again} again` : "";
+  $("pool").textContent = `${left} prompts left this round` + (st.resting ? ` · ${st.resting} resting` : "");
+  const { again, good, easy } = st.tally;
+  $("score").textContent = again + good + easy ? `${easy} easily · ${good} got · ${again} again` : "";
 }
 
 function next() {
@@ -81,8 +94,9 @@ function next() {
   $("guide").innerHTML = "";
   $("answer").innerHTML = "";
   st.revealed = false;
-  $("reveal").hidden = false; $("again").hidden = true; $("good").hidden = true;
-  if (!st.queue.length) st.queue = shuffle(prompts());
+  $("reveal").hidden = false;
+  for (const g of GRADES) $(g).hidden = true;
+  if (!st.queue.length) newRound();
   st.item = st.queue.shift() || null;
   if (!st.item) {
     $("q").textContent = subset.isCustom() ? "Pick some kanji above." : "Nothing to write here yet.";
@@ -119,7 +133,8 @@ async function reveal() {
   const head = p.w ? ruby(p.w.ja) + (p.kind === "listen" ? translations(p.w) : "") : p.kind === "sentence" ? ruby([p.s.s.find((x) => x[2]).slice(0, 2)]) : esc(target);
   $("answer").innerHTML = `<div class="wa-big" lang="ja">${head}</div>`
     + chars.map((c) => `<div class="wa-char"><a lang="ja" href="../${c.codePointAt(0).toString(16)}/">${esc(c)}</a><ol class="strokes" data-c="${esc(c)}"></ol></div>`).join("");
-  $("reveal").hidden = true; $("again").hidden = false; $("good").hidden = false;
+  $("reveal").hidden = true;
+  for (const g of GRADES) $(g).hidden = false;
   paint();
   $("good").focus();
   for (const c of chars) {
@@ -137,13 +152,13 @@ async function reveal() {
   }
 }
 
-function grade(good) {
+const GRADES = ["again", "good", "easy"];
+
+function grade(g) {
   if (!st.revealed) return;
-  if (good) st.good++;
-  else {
-    st.again++;
-    st.queue.splice(Math.min(st.queue.length, 3 + Math.floor(Math.random() * 3)), 0, st.item);
-  }
+  st.tally[g]++;
+  st.rounds = graded(st.rounds, st.item.key, g);
+  if (g === "again") st.queue.splice(Math.min(st.queue.length, 3 + Math.floor(Math.random() * 3)), 0, st.item);
   next();
 }
 
@@ -187,13 +202,13 @@ $("kinds").addEventListener("click", (e) => {
 $("padon").addEventListener("change", () => { st.pad = $("padon").checked; store("ho.kw.pad", st.pad); paint(); if (st.pad) sizePad(); });
 $("clear").addEventListener("click", clearPad);
 $("reveal").addEventListener("click", reveal);
-$("good").addEventListener("click", () => grade(true));
-$("again").addEventListener("click", () => grade(false));
+for (const g of GRADES) $(g).addEventListener("click", () => grade(g));
 window.addEventListener("resize", () => { if (st.pad) sizePad(); });
 document.addEventListener("keydown", (e) => {
   if (e.target.closest("input")) return;
-  if (e.key === " " || e.key === "Enter") { e.preventDefault(); if (!st.revealed) reveal(); else grade(true); }
-  if (e.key === "a" && st.revealed) grade(false);
+  if (e.key === " " || e.key === "Enter") { e.preventDefault(); if (!st.revealed) reveal(); else grade("good"); }
+  if (e.key === "a" && st.revealed) grade("again");
+  if (e.key === "e" && st.revealed) grade("easy");
 });
 paint();
 sizePad();
