@@ -1002,3 +1002,69 @@ example = { ja = "トムさんはリンダさんの後[うし]ろにいます。
 ja = "後[あと]で"
 tr = { en = "later", ru = "потом, позже", uk = "потім, пізніше", es = "luego, más tarde" }
 example = { ja = "後[あと]で来[き]ます。", en = "I'll come later.", ru = "Приду позже.", uk = "Прийду пізніше.", es = "Vendré más tarde." }
+
+[[kanji]]
+char = "毎"
+number = 55
+level = 5
+readings = ["マイ"]
+meaning = { en = "every", ru = "каждый", uk = "кожен", es = "cada" }
+
+[[kanji.word]]
+ja = "毎[まい]日[にち]"
+tr = { en = "every day", ru = "каждый день", uk = "щодня", es = "todos los días" }
+example = { ja = "毎[まい]日[にち]　１時[じ]から４時[じ]まで勉[べん]強[きょう]します。", en = "Every day I study from one to four.", ru = "Каждый день я занимаюсь с часу до четырёх.", uk = "Щодня я вчуся з першої до четвертої.", es = "Todos los días estudio de una a cuatro." }
+
+[[kanji.word]]
+ja = "毎[まい]朝[あさ]"
+tr = { en = "every morning", ru = "каждое утро", uk = "щоранку", es = "todas las mañanas" }
+example = { ja = "毎[まい]朝[あさ]　バナナを食[た]べます。", en = "I eat a banana every morning.", ru = "Каждое утро я ем банан.", uk = "Щоранку я їм банан.", es = "Todas las mañanas como un plátano." }
+
+[[kanji.word]]
+ja = "毎[まい]週[しゅう]"
+tr = { en = "every week", ru = "каждую неделю", uk = "щотижня", es = "todas las semanas" }
+example = { ja = "毎[まい]週[しゅう]　土[ど]曜[よう]日[び]、休[やす]みます。", en = "Every week I take Saturday off.", ru = "Каждую неделю по субботам я отдыхаю.", uk = "Щотижня в суботу я відпочиваю.", es = "Todas las semanas descanso el sábado." }
+
+[[kanji]]
+char = "半"
+number = 56
+level = 5
+readings = ["ハン"]
+meaning = { en = "half", ru = "половина", uk = "половина", es = "mitad" }
+
+[[kanji.word]]
+ja = "８時[じ]半[はん]"
+tr = { en = "eight thirty", ru = "половина девятого", uk = "пів на дев'яту", es = "las ocho y media" }
+example = { ja = "８時[じ]半[はん]に起[お]きました。", en = "I got up at half past eight.", ru = "Я встал в половине девятого.", uk = "Я встав о пів на дев'яту.", es = "Me levanté a las ocho y media." }
+
+[[kanji.word]]
+ja = "半[はん]分[ぶん]"
+tr = { en = "half", ru = "половина", uk = "половина", es = "la mitad" }
+example = { ja = "りんごを半[はん]分[ぶん]食[た]べます。", en = "I eat half an apple.", ru = "Я съедаю половину яблока.", uk = "Я з'їдаю половину яблука.", es = "Me como media manzana." }
+
+[[kanji.word]]
+ja = "半[はん]年[とし]"
+tr = { en = "half a year (6 months)", ru = "полгода", uk = "пів року", es = "medio año (6 meses)" }
+example = { ja = "半[はん]年[とし]日[に]本[ほん]語[ご]を勉[べん]強[きょう]しました。", en = "I studied Japanese for half a year.", ru = "Я полгода учил японский.", uk = "Я пів року вчив японську.", es = "Estudié japonés durante medio año." }
+
+[[kanji]]
+char = "分"
+number = 57
+level = 5
+readings = ["わ-けます", "わ-かれます", "わ-かります", "ブン", "フン", "ブ"]
+meaning = { en = "minute; part; divide; understand", ru = "минута; часть; делить; понимать", uk = "хвилина; частина; ділити; розуміти", es = "minuto; parte; dividir; entender" }
+
+[[kanji.word]]
+ja = "９時[じ]４５分[ふん]"
+tr = { en = "nine forty-five", ru = "девять сорок пять", uk = "дев'ята сорок п'ять", es = "las nueve y cuarenta y cinco" }
+example = { ja = "９時[じ]４５分[ふん]から日[に]本[ほん]語[ご]を勉[べん]強[きょう]します。", en = "I study Japanese from 9:45.", ru = "С 9:45 я учу японский.", uk = "З 9:45 я вчу японську.", es = "Estudio japonés desde las 9:45." }
+
+[[kanji.word]]
+ja = "自[じ]分[ぶん]で"
+tr = { en = "by oneself", ru = "сам, самостоятельно", uk = "сам, самостійно", es = "uno mismo, por su cuenta" }
+example = { ja = "ひらがなは自[じ]分[ぶん]で勉[べん]強[きょう]しました。", en = "I studied hiragana on my own.", ru = "Хирагану я выучил сам.", uk = "Хірагану я вивчив сам.", es = "La hiragana la estudié por mi cuenta." }
+
+[[kanji.word]]
+ja = "分[わ]けます"
+tr = { en = "divide, share out", ru = "делить", uk = "ділити", es = "dividir, repartir" }
+example = { ja = "ケーキを半[はん]分[ぶん]に分[わ]けます。", en = "I cut the cake in half.", ru = "Делю торт пополам.", uk = "Ділю торт навпіл.", es = "Parto el pastel por la mitad." }

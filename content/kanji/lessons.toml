@@ -647,16 +647,6 @@ readings = ["ジュツ"]
 meaning = { en = "art, technique", ru = "искусство, техника", uk = "мистецтво, техніка", es = "arte, técnica" }
 
 [[kanji]]
-char = "分"
-readings = ["わ-かります", "フン", "ブン"]
-meaning = { en = "minute; part; to understand", ru = "минута; часть; понимать", uk = "хвилина; частина; розуміти", es = "minuto; parte; entender" }
-
-[[kanji]]
-char = "半"
-readings = ["ハン"]
-meaning = { en = "half", ru = "половина", uk = "половина", es = "mitad" }
-
-[[kanji]]
 char = "昨"
 readings = ["サク"]
 meaning = { en = "previous, last (day, year)", ru = "прошлый (день, год)", uk = "минулий (день, рік)", es = "anterior, pasado (día, año)" }
@@ -665,11 +655,6 @@ meaning = { en = "previous, last (day, year)", ru = "прошлый (день, �
 char = "明"
 readings = ["あか-るい", "メイ"]
 meaning = { en = "bright; next (day)", ru = "светлый; следующий (день)", uk = "світлий; наступний (день)", es = "brillante; siguiente (día)" }
-
-[[kanji]]
-char = "毎"
-readings = ["マイ"]
-meaning = { en = "every", ru = "каждый", uk = "кожен", es = "cada" }
 
 [[kanji]]
 char = "番"
