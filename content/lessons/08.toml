@@ -1,6 +1,6 @@
 number = 8
 title = { en = "Adjectives: describing things", ru = "Прилагательные: какое это", uk = "Прикметники: яке це", es = "Adjetivos: cómo son las cosas" }
-grammar = "い形[けい]容[よう]詞[し]・な形[けい]容[よう]詞[し]・Ｎは Adjです／じゃありません／くないです・Adj＋Ｎ・とても／あまり・どうですか／どんなＮ・～が、～・そして"
+grammar = "い形[けい]容[よう]詞[し]・な形[けい]容[よう]詞[し]・Ｎは Adjです／じゃありません／くないです・過[か]去[こ]：でした／かったです・Adj＋Ｎ・とても／あまり・どうですか／いかがですか／どんなＮ・～が、～・そして"
 
 [[rule]]
 title = { en = "N は Adj です: two kinds of adjectives, い and な", ru = "N は Adj です: два вида прилагательных, い и な", uk = "N は Adj です: два види прикметників, い і な", es = "N は Adj です: dos tipos de adjetivos, い y な" }
@@ -29,6 +29,27 @@ example = [
 ]
 
 [[rule]]
+title = { en = "Past: でした, ました, かったです", ru = "Прошедшее время: でした, ました, かったです", uk = "Минулий час: でした, ました, かったです", es = "Pasado: でした, ました, かったです" }
+table = { head = ["", "○", "×", "過[か]去[こ] ○", "過[か]去[こ] ×"], rows = [
+  ["N", "雨[あめ]です", "雨[あめ]じゃありません", "雨[あめ]でした", "雨[あめ]じゃありませんでした"],
+  ["V", "行[い]きます", "行[い]きません", "行[い]きました", "行[い]きませんでした"],
+  ["な", "きれいです", "きれいじゃありません", "きれいでした", "きれいじゃありませんでした"],
+  ["い", "暖[あたた]かいです", "暖[あたた]かくないです", "暖[あたた]かかったです", "暖[あたた]かくなかったです"],
+  ["いい", "いいです", "よくないです", "よかったです", "よくなかったです"],
+] }
+explain.en = "Each kind of word has four forms: yes and no, now (or later) and past (過去). Nouns and な-adjectives change only their ending: です → でした, じゃ ありません → じゃ ありませんでした (formal では). Verbs: ます → ました, ません → ませんでした. い-adjectives change themselves: drop い and add かったです (past yes) or くなかったです (past no); です stays as it is. いい goes through よ-: よかったです, よくなかったです. Watch out: never 暖かいでした, and きれい is a な-adjective, so きれいでした."
+explain.ru = "У каждого вида слов четыре формы: да и нет, сейчас (или в будущем) и в прошлом (過去). Существительные и な-прилагательные меняют только окончание: です → でした, じゃ ありません → じゃ ありませんでした (официально では). Глаголы: ます → ました, ません → ませんでした. い-прилагательные меняются сами: убираем い и добавляем かったです (прошлое, да) или くなかったです (прошлое, нет); です остаётся как есть. いい идёт через よ-: よかったです, よくなかったです. Осторожно: никогда не 暖かいでした, а きれい — な-прилагательное, поэтому きれいでした."
+explain.uk = "У кожного виду слів чотири форми: так і ні, зараз (або в майбутньому) і в минулому (過去). Іменники й な-прикметники змінюють лише закінчення: です → でした, じゃ ありません → じゃ ありませんでした (офіційно では). Дієслова: ます → ました, ません → ませんでした. い-прикметники змінюються самі: прибираємо い й додаємо かったです (минуле, так) або くなかったです (минуле, ні); です лишається як є. いい йде через よ-: よかったです, よくなかったです. Обережно: ніколи не 暖かいでした, а きれい — な-прикметник, тому きれいでした."
+explain.es = "Cada tipo de palabra tiene cuatro formas: sí y no, ahora (o futuro) y pasado (過去). Los sustantivos y los adjetivos en な solo cambian la terminación: です → でした, じゃ ありません → じゃ ありませんでした (formal: では). Los verbos: ます → ました, ません → ませんでした. Los adjetivos en い cambian ellos mismos: quitas い y añades かったです (pasado, sí) o くなかったです (pasado, no); です queda igual. いい pasa por よ-: よかったです, よくなかったです. Cuidado: nunca 暖かいでした, y きれい es un adjetivo en な, así que きれいでした."
+example = [
+  { ja = "昨日[きのう]は雨[あめ]でした。", en = "It rained yesterday.", ru = "Вчера был дождь.", uk = "Учора був дощ.", es = "Ayer llovió." },
+  { ja = "奈[な]良[ら]はとてもきれいでした。", en = "Nara was very beautiful.", ru = "Нара была очень красивой.", uk = "Нара була дуже гарною.", es = "Nara era muy bonita." },
+  { ja = "昨日[きのう]は暖[あたた]かかったです。", en = "It was warm yesterday.", ru = "Вчера было тепло.", uk = "Учора було тепло.", es = "Ayer hizo calor." },
+  { ja = "旅[りょ]行[こう]は楽[たの]しかったです。", en = "The trip was fun.", ru = "Поездка была весёлой.", uk = "Подорож була веселою.", es = "El viaje fue divertido." },
+  { ja = "天[てん]気[き]はあまりよくなかったです。", en = "The weather wasn't very good.", ru = "Погода была не очень.", uk = "Погода була не дуже.", es = "No hizo muy buen tiempo." },
+]
+
+[[rule]]
 title = { en = "Adjective + noun: 高い山, 静かな町", ru = "Прилагательное + существительное: 高い山, 静かな町", uk = "Прикметник + іменник: 高い山, 静かな町", es = "Adjetivo + sustantivo: 高い山, 静かな町" }
 pattern = [
   { slot = "noun", en = "noun", ru = "существительное", uk = "іменник", es = "sustantivo" },
@@ -49,27 +70,30 @@ example = [
 
 [[rule]]
 title = { en = "とても / あまり: very / not very", ru = "とても / あまり: очень / не очень", uk = "とても / あまり: дуже / не дуже", es = "とても / あまり: muy / no muy" }
-explain.en = "とても (very) goes with a positive sentence; あまり (not very) always with a negative one: とても 寒いです, あまり 寒くないです. Without the negative, あまり is wrong: not あまり 寒いです."
-explain.ru = "とても (очень) — с утвердительным предложением; あまり (не очень) — всегда с отрицанием: とても 寒いです, あまり 寒くないです. Без отрицания あまり — ошибка: не あまり 寒いです."
-explain.uk = "とても (дуже) — зі стверджувальним реченням; あまり (не дуже) — завжди із запереченням: とても 寒いです, あまり 寒くないです. Без заперечення あまり — помилка: не あまり 寒いです."
-explain.es = "とても (muy) va con una oración afirmativa; あまり (no muy), siempre con una negativa: とても 寒いです, あまり 寒くないです. Sin negativo, あまり es un error: no あまり 寒いです."
+explain.en = "とても (very) goes with a positive sentence; あまり (not very) always with a negative one: とても 寒いです, あまり 寒くないです. Without the negative, あまり is wrong: not あまり 寒いです. Both work the same in the past and with verbs: とても 大きかったです, あまり おいしくなかったです, あまり 分かりません."
+explain.ru = "とても (очень) — с утвердительным предложением; あまり (не очень) — всегда с отрицанием: とても 寒いです, あまり 寒くないです. Без отрицания あまり — ошибка: не あまり 寒いです. В прошедшем времени и с глаголами так же: とても 大きかったです, あまり おいしくなかったです, あまり 分かりません."
+explain.uk = "とても (дуже) — зі стверджувальним реченням; あまり (не дуже) — завжди із запереченням: とても 寒いです, あまり 寒くないです. Без заперечення あまり — помилка: не あまり 寒いです. У минулому часі й із дієсловами так само: とても 大きかったです, あまり おいしくなかったです, あまり 分かりません."
+explain.es = "とても (muy) va con una oración afirmativa; あまり (no muy), siempre con una negativa: とても 寒いです, あまり 寒くないです. Sin negativo, あまり es un error: no あまり 寒いです. En pasado y con verbos funcionan igual: とても 大きかったです, あまり おいしくなかったです, あまり 分かりません."
 example = [
   { ja = "北[ほっ]海[かい]道[どう]はとても寒[さむ]いです。", en = "Hokkaido is very cold.", ru = "На Хоккайдо очень холодно.", uk = "На Гоккайдо дуже холодно.", es = "En Hokkaido hace mucho frío." },
   { ja = "この店[みせ]はあまり高[たか]くないです。", en = "This shop isn't very expensive.", ru = "Этот магазин не очень дорогой.", uk = "Цей магазин не дуже дорогий.", es = "Esta tienda no es muy cara." },
   { ja = "わたしの町[まち]はあまりにぎやかじゃありません。", en = "My town isn't very lively.", ru = "Мой город не очень оживлённый.", uk = "Моє місто не дуже жваве.", es = "Mi ciudad no es muy animada." },
+  { ja = "そのレストランはあまりおいしくなかったです。", en = "That restaurant wasn't very good.", ru = "В том ресторане было не очень вкусно.", uk = "У тому ресторані було не дуже смачно.", es = "Ese restaurante no estaba muy bueno." },
+  { ja = "寮[りょう]の部[へ]屋[や]はとても大[おお]きかったです。", en = "The dormitory room was very big.", ru = "Комната в общежитии была очень большой.", uk = "Кімната в гуртожитку була дуже великою.", es = "La habitación de la residencia era muy grande." },
 ]
 
 [[rule]]
-title = { en = "どうですか / どんな N ですか: how is it? what kind?", ru = "どうですか / どんな N ですか: как? какой?", uk = "どうですか / どんな N ですか: як? який?", es = "どうですか / どんな N ですか: ¿qué tal? ¿qué tipo de?" }
-explain.en = "N は どうですか asks for an impression: 日本の 生活は どうですか (how is life in Japan?). どんな goes before a noun and asks what kind: 富士山は どんな 山ですか — 高い 山です. The answer often starts with そうですね while you think. どう has three levels: どうでしょうか (polite, to a customer or a teacher), どうですか (neutral), どう？ (friends)."
-explain.ru = "N は どうですか — спрашивают о впечатлении: 日本の 生活は どうですか (как вам жизнь в Японии?). どんな стоит перед существительным и спрашивает, какой: 富士山は どんな 山ですか — 高い 山です. Ответ часто начинают с そうですね, пока думают. У どう три уровня: どうでしょうか (вежливо, клиенту или учителю), どうですか (нейтрально), どう？ (друзьям)."
-explain.uk = "N は どうですか — питають про враження: 日本の 生活は どうですか (як вам життя в Японії?). どんな стоїть перед іменником і питає, який: 富士山は どんな 山ですか — 高い 山です. Відповідь часто починають із そうですね, поки думають. У どう три рівні: どうでしょうか (ввічливо, клієнтові чи вчителеві), どうですか (нейтрально), どう？ (друзям)."
-explain.es = "N は どうですか pide una impresión: 日本の 生活は どうですか (¿qué tal la vida en Japón?). どんな va delante de un sustantivo y pregunta de qué tipo: 富士山は どんな 山ですか — 高い 山です. La respuesta suele empezar con そうですね mientras piensas. どう tiene tres niveles: どうでしょうか (cortés, a un cliente o un profesor), どうですか (neutro), どう？ (entre amigos)."
+title = { en = "どうですか / いかがですか / どんな N ですか: how is it? would you like? what kind?", ru = "どうですか / いかがですか / どんな N ですか: как? не хотите? какой?", uk = "どうですか / いかがですか / どんな N ですか: як? не хочете? який?", es = "どうですか / いかがですか / どんな N ですか: ¿qué tal? ¿le apetece? ¿qué tipo de?" }
+explain.en = "N は どうですか asks for an impression: 日本の 生活は どうですか (how is life in Japan?). どんな goes before a noun and asks what kind: 富士山は どんな 山ですか — 高い 山です. The answer often starts with そうですね while you think. The question has three levels: いかがですか (formal, to a customer or a teacher; どうでしょうか is polite too), どうですか (neutral), どう？ (friends). About a place or a thing it asks for an impression: この 町は どうですか. About food or drink it is an offer: コーヒーは いかがですか (or どうですか) — would you like a coffee?"
+explain.ru = "N は どうですか — спрашивают о впечатлении: 日本の 生活は どうですか (как вам жизнь в Японии?). どんな стоит перед существительным и спрашивает, какой: 富士山は どんな 山ですか — 高い 山です. Ответ часто начинают с そうですね, пока думают. У вопроса три уровня: いかがですか (официально, клиенту или учителю; どうでしょうか тоже вежливо), どうですか (нейтрально), どう？ (друзьям). О месте или вещи — просьба о впечатлении: この 町は どうですか. О еде или напитке — предложение: コーヒーは いかがですか (или どうですか) — не хотите кофе?"
+explain.uk = "N は どうですか — питають про враження: 日本の 生活は どうですか (як вам життя в Японії?). どんな стоїть перед іменником і питає, який: 富士山は どんな 山ですか — 高い 山です. Відповідь часто починають із そうですね, поки думають. У питання три рівні: いかがですか (офіційно, клієнтові чи вчителеві; どうでしょうか теж увічливо), どうですか (нейтрально), どう？ (друзям). Про місце чи річ — прохання про враження: この 町は どうですか. Про їжу чи напій — пропозиція: コーヒーは いかがですか (або どうですか) — не хочете кави?"
+explain.es = "N は どうですか pide una impresión: 日本の 生活は どうですか (¿qué tal la vida en Japón?). どんな va delante de un sustantivo y pregunta de qué tipo: 富士山は どんな 山ですか — 高い 山です. La respuesta suele empezar con そうですね mientras piensas. La pregunta tiene tres niveles: いかがですか (formal, a un cliente o un profesor; どうでしょうか también es cortés), どうですか (neutro), どう？ (entre amigos). Sobre un lugar o una cosa pide una impresión: この 町は どうですか. Sobre comida o bebida es una oferta: コーヒーは いかがですか (o どうですか) — ¿quiere un café?"
 example = [
   { ja = "日[に]本[ほん]の生[せい]活[かつ]はどうですか。", en = "How is life in Japan?", ru = "Как вам жизнь в Японии?", uk = "Як вам життя в Японії?", es = "¿Qué tal la vida en Japón?" },
   { ja = "そうですね。とても楽[たの]しいです。", en = "Let me see. It's a lot of fun.", ru = "Ну… очень весело.", uk = "Ну… дуже весело.", es = "A ver… Es muy divertida." },
   { ja = "奈[な]良[ら]はどんな町[まち]ですか。", en = "What kind of town is Nara?", ru = "Что за город Нара?", uk = "Що за місто Нара?", es = "¿Cómo es Nara?" },
   { ja = "古[ふる]い町[まち]です。", en = "It's an old town.", ru = "Старинный город.", uk = "Старовинне місто.", es = "Es una ciudad antigua." },
+  { ja = "コーヒーはいかがですか。", en = "Would you like a coffee?", ru = "Не хотите кофе?", uk = "Не хочете кави?", es = "¿Le apetece un café?" },
 ]
 
 [[rule]]
@@ -79,14 +103,16 @@ pattern = [
   { ja = "が、" },
   { slot = "second", en = "sentence", ru = "предложение", uk = "речення", es = "oración" },
 ]
-explain.en = "が at the end of a sentence joins it to a second one that goes the other way: but. そして starts a new sentence that adds in the same direction: and. Both keep their です: 日本の 食べ物は おいしいですが、高いです."
-explain.ru = "が в конце предложения присоединяет второе, противоположное по смыслу: но. そして начинает новое предложение, которое добавляет в том же духе: и. В обоих です сохраняется: 日本の 食べ物は おいしいですが、高いです."
-explain.uk = "が у кінці речення приєднує друге, протилежне за змістом: але. そして починає нове речення, що додає в тому ж дусі: і. В обох です зберігається: 日本の 食べ物は おいしいですが、高いです."
-explain.es = "が al final de una oración la une a otra que va en sentido contrario: pero. そして empieza una oración nueva que añade en el mismo sentido: y. Las dos conservan です: 日本の 食べ物は おいしいですが、高いです."
+explain.en = "が at the end of a sentence joins it to a second one that goes the other way: but. そして starts a new sentence that adds in the same direction: and. Both keep their です: 日本の 食べ物は おいしいですが、高いです. Think of each half as ＋ (good) or − (bad): そして joins ＋ and ＋ or − and −, が joins ＋ and − or − and ＋. 大きいです。そして、きれいです (＋＋); 大きいですが、汚いです (＋−)."
+explain.ru = "が в конце предложения присоединяет второе, противоположное по смыслу: но. そして начинает новое предложение, которое добавляет в том же духе: и. В обоих です сохраняется: 日本の 食べ物は おいしいですが、高いです. Считайте каждую половину ＋ (хорошо) или − (плохо): そして соединяет ＋ и ＋ или − и −, が — ＋ и − или − и ＋. 大きいです。そして、きれいです (＋＋); 大きいですが、汚いです (＋−)."
+explain.uk = "が у кінці речення приєднує друге, протилежне за змістом: але. そして починає нове речення, що додає в тому ж дусі: і. В обох です зберігається: 日本の 食べ物は おいしいですが、高いです. Вважайте кожну половину ＋ (добре) або − (погано): そして з'єднує ＋ і ＋ або − і −, が — ＋ і − або − і ＋. 大きいです。そして、きれいです (＋＋); 大きいですが、汚いです (＋−)."
+explain.es = "が al final de una oración la une a otra que va en sentido contrario: pero. そして empieza una oración nueva que añade en el mismo sentido: y. Las dos conservan です: 日本の 食べ物は おいしいですが、高いです. Piensa en cada mitad como ＋ (bueno) o − (malo): そして une ＋ y ＋ o − y −, が une ＋ y − o − y ＋. 大きいです。そして、きれいです (＋＋); 大きいですが、汚いです (＋−)."
 example = [
   { ja = "日[に]本[ほん]の食[た]べ物[もの]はおいしいですが、高[たか]いです。", en = "Japanese food is tasty, but expensive.", ru = "Японская еда вкусная, но дорогая.", uk = "Японська їжа смачна, але дорога.", es = "La comida japonesa está rica, pero es cara." },
   { ja = "寮[りょう]の部[へ]屋[や]は狭[せま]いですが、快[かい]適[てき]です。", en = "The dormitory room is small, but comfortable.", ru = "Комната в общежитии тесная, но уютная.", uk = "Кімната в гуртожитку тісна, але затишна.", es = "La habitación de la residencia es pequeña, pero cómoda." },
   { ja = "奈[な]良[ら]は静[しず]かです。そして、きれいです。", en = "Nara is quiet. And it's beautiful.", ru = "Нара тихая. И красивая.", uk = "Нара тиха. І гарна.", es = "Nara es tranquila. Y bonita." },
+  { ja = "この部[へ]屋[や]はきれいじゃありません。そして、大[おお]きくないです。", en = "This room isn't clean. And it isn't big.", ru = "Эта комната нечистая. И небольшая.", uk = "Ця кімната не чиста. І невелика.", es = "Esta habitación no está limpia. Y no es grande." },
+  { ja = "この部[へ]屋[や]は大[おお]きいですが、汚[きたな]いです。", en = "This room is big, but dirty.", ru = "Эта комната большая, но грязная.", uk = "Ця кімната велика, але брудна.", es = "Esta habitación es grande, pero está sucia." },
 ]
 
 [[rule]]
@@ -392,6 +418,64 @@ ru = "Как вам быт в Японии?"
 uk = "Як вам побут в Японії?"
 es = "¿Qué tal la vida diaria en Japón?"
 
+[[exercise]]
+kind = "choice"
+ja = "昨日[きのう]は寒[さむ]＿。"
+options = ["かったです", "いでした", "くないでした", "でした"]
+answer = "かったです"
+en = "It was cold yesterday."
+ru = "Вчера было холодно."
+uk = "Учора було холодно."
+es = "Ayer hizo frío."
+
+[[exercise]]
+kind = "choice"
+ja = "パーティーはあまり楽[たの]し＿。"
+options = ["くなかったです", "かったです", "いじゃありませんでした", "くないでした"]
+answer = "くなかったです"
+en = "The party wasn't much fun."
+ru = "Вечеринка была не очень весёлой."
+uk = "Вечірка була не дуже веселою."
+es = "La fiesta no fue muy divertida."
+
+[[exercise]]
+kind = "choice"
+ja = "町[まち]はとても静[しず]か＿。"
+options = ["でした", "かったです", "くなかったです", "いでした"]
+answer = "でした"
+en = "The town was very quiet."
+ru = "Город был очень тихим."
+uk = "Місто було дуже тихим."
+es = "La ciudad era muy tranquila."
+
+[[exercise]]
+kind = "choice"
+ja = "天[てん]気[き]は＿。"
+options = ["よかったです", "いかったです", "いいでした", "よいでした"]
+answer = "よかったです"
+en = "The weather was good."
+ru = "Погода была хорошая."
+uk = "Погода була гарна."
+es = "Hizo buen tiempo."
+
+[[exercise]]
+kind = "choice"
+ja = "この部[へ]屋[や]は広[ひろ]いです。＿、きれいです。"
+options = ["そして", "が"]
+answer = "そして"
+en = "This room is spacious. And it's clean."
+ru = "Эта комната просторная. И чистая."
+uk = "Ця кімната простора. І чиста."
+es = "Esta habitación es amplia. Y está limpia."
+
+[[exercise]]
+kind = "reorder"
+parts = ["コーヒーは", "いかが", "ですか。"]
+en = "Would you like a coffee?"
+ru = "Не хотите кофе?"
+uk = "Не хочете кави?"
+es = "¿Le apetece un café?"
+
 [[note]]
 date = 2026-11-23
 text = """
@@ -423,4 +507,87 @@ text = """
 せいかつ　　命
 どう　　　　どうでしょうか。　どうですか。　どう？
 けっこうです　　いいえ、大丈夫です。
+"""
+
+[[note]]
+date = 2026-12-07
+text = """
+めいし - Noun
+　　　Present (Future)　　　　　　　　　Past
+＋　～です。　　　　　　　　　　　　＋　～でした。
+－　～じゃありません。（では）　　　－　～じゃありませんでした。（では）
+　　雨です。　　　　　　　　　　　　　　雨でした。
+　　雨じゃありません。　　　　　　　　　雨ではありませんでした。
+
+どうし - Verb　　～ます形
+　　　Present (Future)　　　　　　　　　Past
+＋　～ます。　　　　　　　　　　　　＋　～ました。
+－　～ません。　　　　　　　　　　　－　～ませんでした。
+　　行きます。　　　　　　　　　　　　　行きました。
+　　行きません。　　　　　　　　　　　　行きませんでした。
+"""
+
+[[note]]
+date = 2026-12-07
+text = """
+けいようし - Adjectives
+～な けいようし
+　Present (Future)
+＋　～(×な) です。　　　　　　　　　きれいです。
+－　～(×な) じゃありません。（では）　きれいじゃありません。
+　Past
+＋　～(×な) でした。　　　　　　　　きれいでした。
+－　～(×な) じゃありませんでした。（では）　きれいじゃありませんでした。
+
+い－けいようし
+　Present (Future)
+＋　～いです。　　　　あたたかいです。　　　＊いいです。
+－　～(×い) くないです。　あたたかくないです。　＊よくないです。
+　Past
+＋　～(×い) かったです。　あたたかかったです。　＊よかったです。
+－　～(×い) くなかったです。　あたたかくなかったです。　＊よくなかったです。
+"""
+
+[[note]]
+date = 2026-12-07
+text = """
+＋　＋　／　－　－
+　＋。そして、＋。
+　大きいです。そして、きれいです。　　＋
+　小さいです。そして、きたないです。　－
+　きれいじゃありません。そして、おおきくないです。
+
+＋　－　／　－　＋
+　＋　ですが、－
+　－　ですが、＋
+　大きいですが、きたないです。
+　きれいですが、ふといです。
+"""
+
+[[note]]
+date = 2026-12-07
+text = """
+あまり　very　－！
+　～ません。　　　　～くないです。　　　～じゃありません。
+　～ませんでした。　～くなかったです。　～じゃありませんでした。
+　あまり　わかりません。
+　あまり　おいしくなかったです。
+　あまり　しずかじゃありません。
+
+とても　very　＋！
+　～ます。　　　～いです。　　　～です。
+　～ました。　　～かったです。　～でした。
+　とても　きれいです。
+　とても　おおきかったです。
+"""
+
+[[note]]
+date = 2026-12-07
+text = """
+　　　　いかがですか。　- formal
+Ｎ　　はどうですか。　- neutral
+　　　　どう？　　　　- informal
+
+このまちはどうですか。　　　　　　характеристика
+コーヒーはいかがですか。／どうですか。　offer
 """
