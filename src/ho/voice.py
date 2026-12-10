@@ -24,7 +24,6 @@ from pathlib import Path
 
 from ho import audio, furigana
 from ho.build import ROOT, load_content
-from ho.romaji import speech
 from ho.site import spoken_texts
 
 ENGINE = "http://127.0.0.1:50021"
@@ -53,7 +52,7 @@ def plan(text: str) -> tuple[dict | None, str]:
     q = _query(furigana.plain(text))
     if audio.agrees(text, _said(q)):
         return q, "kanji"
-    q = _query(speech(text))
+    q = _query(audio.engine_kana(text))
     if audio.agrees(text, _said(q)):
         return q, "kana"
     return None, f"engine says {_said(q)}"

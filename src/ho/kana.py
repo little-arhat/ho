@@ -20,6 +20,10 @@ def kata_to_hira(s: str) -> str:
     return "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in s)
 
 
+def hira_to_kata(s: str) -> str:
+    return "".join(chr(ord(c) + 0x60) if "ぁ" <= c <= "ゖ" else c for c in s)
+
+
 def _onset(c: str) -> str:
     """The consonant part of a kana, as it combines with a following small vowel."""
     base = "vu" if c == "ゔ" else _RO.get(c, "")

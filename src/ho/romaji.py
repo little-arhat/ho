@@ -25,6 +25,7 @@ _PUNCT = {"。": ".", "、": ",", "？": "?", "！": "!", "…": "…", "・": "
 _PUNCT_POS = {"補助記号", "空白"}
 _KANJI = re.compile(f"[{furigana.KANJI}]")
 _CONJUNCTIVE = {"て", "で", "ば"}  # itte, yonde, ikeba; but が/けど/のに stay separate
+_PLACEHOLDER_SAID = str.maketrans({"〇": "まる"})  # 〇〇 (a name, a place) is read まるまる
 
 
 @dataclass(frozen=True)
@@ -187,12 +188,13 @@ def romanize(text: str) -> str:
 def speech(text: str) -> str:
     """What the browser's Japanese voice is given: our own reading in kana, so it
     never has to guess a kanji, in phrases (a word with its particles, as
-    children's books space them) with は and へ spelt as spoken (わ, え).
+    children's books space them) with は and へ spelt as spoken (わ, え), and
+    the 〇〇 placeholder said as Japanese says it aloud (まるまる), not "zero zero".
     私[わたし]は学[がく]生[せい]です。 → わたしわ がくせいです。"""
     plain, units, words = _words(text)
     phrases: list[str] = []
     for w in words:
-        sound = _kana(units, w)
+        sound = _kana(units, w).translate(_PLACEHOLDER_SAID)
         piece = w.before + sound + w.after
         if phrases and w.function and not w.before:
             phrases[-1] += piece

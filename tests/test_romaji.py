@@ -51,6 +51,20 @@ def test_audio_accepts_engine_spelling_and_rejects_misreading():
     assert not agrees("何[なに]をしますか", "ナンオシマスカ")
     assert agrees("サーモン · 鮭[さけ] · イクラ", "サアモンサケイクラ")  # punctuation never splits a vowel pair
     assert agrees("ICカードで", "アイシイカアドデ")  # Latin: any sounds
+    assert agrees("失[しつ]礼[れい]いたします", "シツレエイタシマス")  # a long ee, then い
+    assert agrees("〇〇と申[もう]します", "マルマルトモオシマス")
+    assert not agrees("〇〇と申[もう]します", "ゼロゼロトモオシマス")
+
+
+def test_placeholder_is_said_marumaru():
+    assert speech("〇〇と申[もう]します") == "まるまると もうします"
+    assert romanize("〇〇と申[もう]します") == "〇〇 to moushimasu"  # the page still shows the blank
+
+
+def test_engine_kana_is_katakana_so_haha_is_not_particles():
+    from ho.audio import engine_kana
+    assert engine_kana("母[はは]の日[ひ]") == "ハハノ ヒ"
+    assert engine_kana("母[はは]は") == "ハハワ"
 
 
 def test_greetings_say_wa():

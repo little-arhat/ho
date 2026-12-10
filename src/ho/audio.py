@@ -18,7 +18,7 @@ import hashlib
 import re
 
 from ho import furigana
-from ho.kana import romaji
+from ho.kana import hira_to_kata, romaji
 from ho.romaji import speech
 
 VOICE = "voicevox:30"  # No.7 (アナウンス): VOICEVOX's announcer-style voice
@@ -31,15 +31,24 @@ def key(text: str) -> str:
     return hashlib.sha1(raw.encode()).hexdigest()[:16]
 
 
-_LONG = (("ā", "aa"), ("ī", "ii"), ("ū", "uu"), ("ē", "ee"), ("ō", "oo"), ("ou", "oo"), ("ei", "ee"))
+_MACRONS = str.maketrans({"ā": "aa", "ī": "ii", "ū": "uu", "ē": "ee", "ō": "oo"})
+# ou and ei said long; but not after the same vowel, where the long vowel is
+# already spelt and the u or i starts the next sound (シツレエ|イタシマス).
+_LONG = ((re.compile(r"(?<!o)ou"), "oo"), (re.compile(r"(?<!e)ei"), "ee"))
 
 
 def sounds(kana: str) -> str:
     """Kana as a comparable sound string: romaji with long vowels spelt one way."""
-    out = romaji(kana)
-    for a, b in _LONG:
-        out = out.replace(a, b)
+    out = romaji(kana).translate(_MACRONS)
+    for long, spelt in _LONG:
+        out = long.sub(spelt, out)
     return re.sub(r"[^a-z0-9]", "", out)
+
+
+def engine_kana(text: str) -> str:
+    """Our reading as the voice engine is given it when it misreads the kanji:
+    in katakana, which it never takes for particles (はは read as ワワ)."""
+    return hira_to_kata(speech(text))
 
 
 _NO_READING = re.compile(r"[0-9０-９A-Za-zＡ-Ｚａ-ｚ]+")  # numbers and Latin: our text gives no reading
