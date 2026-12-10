@@ -6,7 +6,7 @@ description: Turn new class material in inbox/ (photos or screenshots of Minna n
 # Ingest
 
 Input is `inbox/` (gitignored), plus an optional note from the user ("today: で for place").
-Images are never committed. Leave them in `inbox/` after processing: the user cleans it up.
+Images are never committed. Once their content is pushed and live, delete them from `inbox/`.
 
 ## 1. Look at everything first
 
@@ -25,7 +25,7 @@ The lesson is the **MnN chapter**, from the page tab, page number or content, ne
 ## 2. Write content (formats are enforced by the loaders)
 
 - Japanese is always furigana notation: `会[かい]社[しゃ]`. The ruby base is the kanji run right before `[`.
-- Learner-facing text always has `en`, `ru`, `uk`, `es`. Draft RU/UK/ES yourself; tell the user they are drafts.
+- Learner-facing text always has `en`, `ru`, `uk`, `es`. Write RU/UK/ES yourself as finished text, not drafts: before shipping, reread each line against the Japanese for meaning, tense, register, gender and natural word order (楽しかった is "it was fun", not a calque).
 - **Teacher's notes**: verbatim, no names, `date = YYYY-MM-DD` set to today. Keep the layout with full-width spaces.
 - **Rules**: state the rule explicitly (what the slides only show by example). Add a `pattern` when there is a slot structure, a `table` for paradigms and verb pairs (cells are Japanese; head cells may be symbols like `Ⓐ → Ⓑ`). Add 1–2 `[[exercise]]`s (`choice` with `＿`, or `reorder`) per new point.
 - **Cover the whole lesson, not just the slides.** Before shipping a lesson, list what MnN teaches in it (文型, 例文, and the vocab's verbs and set phrases) and check each has a rule: a verb pair that works like one already covered still gets its own rule, table and drills (L7: あげます/もらいます was there, but 貸します/借ります and 教えます/習います were only named in passing until the user noticed). Keep `grammar` (the lesson's one-line list) in step with the rules.
@@ -60,7 +60,7 @@ Every new Japanese line (vocab, examples, rules, reading texts) needs a clip, or
     uv run voice --prune                # records what is missing, deletes clips no line uses
     docker stop voicevox
 
-`voice` skips a line when the engine's reading differs from our kana. 24 known skips stay on the device voice (〇〇 placeholders, 失礼いたします, the 母の日 sentence, the ages list); report any new skip and fix its kana or wording if it is ours. Commit `audio/` with the content.
+`voice` skips a line when neither the kanji text nor our kana (sent in katakana) makes the engine say our reading. Expect no skips; 〇〇 is said まるまる. A skip means our notation is wrong or the matcher has a gap: fix the content (a reading must cover its whole base: 七日[なのか], not ７日[なのか]) or the matcher in `audio.py`, with a test, and record again. Commit `audio/` with the content.
 
 ## 4. Validate, look, ship
 
@@ -70,6 +70,6 @@ Every new Japanese line (vocab, examples, rules, reading texts) needs a clip, or
 
 ## 5. Report
 
-List what changed (by lesson), what you guessed (unclear handwriting, chosen lesson), what is a draft (RU/UK/ES), which lines have no recorded clip, and anything you skipped and why.
+List what changed (by lesson), what you guessed (unclear handwriting, chosen lesson), which lines have no recorded clip, and anything you skipped and why.
 
 Search (kanji list, words list) and word pages need no work: they are built from the content.
