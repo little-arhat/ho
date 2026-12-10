@@ -44,9 +44,9 @@ explain.es = "Cada tipo de palabra tiene cuatro formas: sí y no, ahora (o futur
 example = [
   { ja = "昨日[きのう]は雨[あめ]でした。", en = "It rained yesterday.", ru = "Вчера был дождь.", uk = "Учора був дощ.", es = "Ayer llovió." },
   { ja = "奈[な]良[ら]はとてもきれいでした。", en = "Nara was very beautiful.", ru = "Нара была очень красивой.", uk = "Нара була дуже гарною.", es = "Nara era muy bonita." },
-  { ja = "昨日[きのう]は暖[あたた]かかったです。", en = "It was warm yesterday.", ru = "Вчера было тепло.", uk = "Учора було тепло.", es = "Ayer hizo calor." },
-  { ja = "旅[りょ]行[こう]は楽[たの]しかったです。", en = "The trip was fun.", ru = "Поездка была весёлой.", uk = "Подорож була веселою.", es = "El viaje fue divertido." },
-  { ja = "天[てん]気[き]はあまりよくなかったです。", en = "The weather wasn't very good.", ru = "Погода была не очень.", uk = "Погода була не дуже.", es = "No hizo muy buen tiempo." },
+  { ja = "昨日[きのう]は暖[あたた]かかったです。", en = "It was warm yesterday.", ru = "Вчера было тепло.", uk = "Учора було тепло.", es = "Ayer hizo un día templado." },
+  { ja = "旅[りょ]行[こう]は楽[たの]しかったです。", en = "The trip was fun.", ru = "В поездке было весело.", uk = "У подорожі було весело.", es = "El viaje fue divertido." },
+  { ja = "天[てん]気[き]はあまりよくなかったです。", en = "The weather wasn't very good.", ru = "Погода была не очень хорошая.", uk = "Погода була не дуже гарна.", es = "No hizo muy buen tiempo." },
 ]
 
 [[rule]]
@@ -111,7 +111,7 @@ example = [
   { ja = "日[に]本[ほん]の食[た]べ物[もの]はおいしいですが、高[たか]いです。", en = "Japanese food is tasty, but expensive.", ru = "Японская еда вкусная, но дорогая.", uk = "Японська їжа смачна, але дорога.", es = "La comida japonesa está rica, pero es cara." },
   { ja = "寮[りょう]の部[へ]屋[や]は狭[せま]いですが、快[かい]適[てき]です。", en = "The dormitory room is small, but comfortable.", ru = "Комната в общежитии тесная, но уютная.", uk = "Кімната в гуртожитку тісна, але затишна.", es = "La habitación de la residencia es pequeña, pero cómoda." },
   { ja = "奈[な]良[ら]は静[しず]かです。そして、きれいです。", en = "Nara is quiet. And it's beautiful.", ru = "Нара тихая. И красивая.", uk = "Нара тиха. І гарна.", es = "Nara es tranquila. Y bonita." },
-  { ja = "この部[へ]屋[や]はきれいじゃありません。そして、大[おお]きくないです。", en = "This room isn't clean. And it isn't big.", ru = "Эта комната нечистая. И небольшая.", uk = "Ця кімната не чиста. І невелика.", es = "Esta habitación no está limpia. Y no es grande." },
+  { ja = "この部[へ]屋[や]はきれいじゃありません。そして、大[おお]きくないです。", en = "This room isn't clean. And it isn't big.", ru = "Эта комната не чистая. И не большая.", uk = "Ця кімната не чиста. І не велика.", es = "Esta habitación no está limpia. Y no es grande." },
   { ja = "この部[へ]屋[や]は大[おお]きいですが、汚[きたな]いです。", en = "This room is big, but dirty.", ru = "Эта комната большая, но грязная.", uk = "Ця кімната велика, але брудна.", es = "Esta habitación es grande, pero está sucia." },
 ]
 
