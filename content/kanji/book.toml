@@ -1068,3 +1068,54 @@ example = { ja = "ひらがなは自[じ]分[ぶん]で勉[べん]強[きょう]
 ja = "分[わ]けます"
 tr = { en = "divide, share out", ru = "делить", uk = "ділити", es = "dividir, repartir" }
 example = { ja = "ケーキを半[はん]分[ぶん]に分[わ]けます。", en = "I cut the cake in half.", ru = "Делю торт пополам.", uk = "Ділю торт навпіл.", es = "Parto el pastel por la mitad." }
+
+[[kanji]]
+char = "起"
+number = 58
+level = 3
+readings = ["お-きます", "お-こします", "(キ)"]
+meaning = { en = "get up; happen; wake (someone)", ru = "вставать; происходить; будить", uk = "вставати; відбуватися; будити", es = "levantarse; ocurrir; despertar" }
+
+[[kanji.word]]
+ja = "起[お]きます"
+tr = { en = "get up", ru = "вставать", uk = "вставати", es = "levantarse" }
+example = { ja = "７時[じ]に起[お]きます。", en = "I get up at seven.", ru = "Я встаю в семь.", uk = "Я встаю о сьомій.", es = "Me levanto a las siete." }
+
+[[kanji.word]]
+ja = "起[お]きます"
+tr = { en = "happen", ru = "происходить, случаться", uk = "відбуватися, траплятися", es = "ocurrir, pasar" }
+example = { ja = "地[じ]震[しん]が起[お]きました。", en = "There was an earthquake.", ru = "Произошло землетрясение.", uk = "Стався землетрус.", es = "Hubo un terremoto." }
+
+[[kanji]]
+char = "働"
+number = 59
+level = 3
+readings = ["はたら-きます", "ドウ"]
+meaning = { en = "work", ru = "работать", uk = "працювати", es = "trabajar" }
+
+[[kanji.word]]
+ja = "働[はたら]きます"
+tr = { en = "work", ru = "работать", uk = "працювати", es = "trabajar" }
+example = { ja = "９時[じ]から５時[じ]まで働[はたら]きます。", en = "I work from nine to five.", ru = "Я работаю с девяти до пяти.", uk = "Я працюю з дев'ятої до п'ятої.", es = "Trabajo de nueve a cinco." }
+
+[[kanji.word]]
+ja = "労[ろう]働[どう]"
+tr = { en = "labor, work", ru = "труд, работа", uk = "праця, робота", es = "trabajo, labor" }
+example = { ja = "労[ろう]働[どう]時[じ]間[かん]は８時[じ]間[かん]です。", en = "Working hours are eight hours.", ru = "Рабочий день — восемь часов.", uk = "Робочий день — вісім годин.", es = "La jornada laboral es de ocho horas." }
+
+[[kanji]]
+char = "休"
+number = 60
+level = 5
+readings = ["やす-みます", "キュウ"]
+meaning = { en = "rest; day off", ru = "отдыхать; выходной", uk = "відпочивати; вихідний", es = "descansar; día libre" }
+
+[[kanji.word]]
+ja = "休[やす]みます"
+tr = { en = "take a break, rest", ru = "отдыхать, делать перерыв", uk = "відпочивати, робити перерву", es = "descansar, hacer una pausa" }
+example = { ja = "１２時[じ]から１時[じ]まで休[やす]みます。", en = "I take a break from twelve to one.", ru = "С двенадцати до часу у меня перерыв.", uk = "З дванадцятої до першої в мене перерва.", es = "Descanso de doce a una." }
+
+[[kanji.word]]
+ja = "休[きゅう]日[じつ]"
+tr = { en = "holiday, day off", ru = "выходной день", uk = "вихідний день", es = "día festivo, día libre" }
+example = { ja = "４月[がつ]２９日[にち]は休[きゅう]日[じつ]です。", en = "April 29 is a holiday.", ru = "29 апреля — выходной.", uk = "29 квітня — вихідний.", es = "El 29 de abril es festivo." }

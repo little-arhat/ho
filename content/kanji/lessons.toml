@@ -582,24 +582,9 @@ meaning = { en = "to stay, to park", ru = "стоять, парковаться"
 # Lesson 4
 
 [[kanji]]
-char = "起"
-readings = ["お-きます", "キ"]
-meaning = { en = "to get up; to happen", ru = "вставать; происходить", uk = "вставати; відбуватися", es = "levantarse; ocurrir" }
-
-[[kanji]]
 char = "寝"
 readings = ["ね-ます", "シン"]
 meaning = { en = "to sleep, to go to bed", ru = "спать, ложиться спать", uk = "спати, лягати спати", es = "dormir, acostarse" }
-
-[[kanji]]
-char = "働"
-readings = ["はたら-きます", "ドウ"]
-meaning = { en = "to work", ru = "работать", uk = "працювати", es = "trabajar" }
-
-[[kanji]]
-char = "休"
-readings = ["やす-みます", "キュウ"]
-meaning = { en = "to rest; holiday", ru = "отдыхать; выходной", uk = "відпочивати; вихідний", es = "descansar; día libre" }
 
 [[kanji]]
 char = "勉"
