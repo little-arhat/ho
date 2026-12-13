@@ -37,7 +37,8 @@ class _Unit:
 
 
 @cache
-def _tagger() -> fugashi.Tagger:
+def tagger() -> fugashi.Tagger:
+    """The one MeCab tagger (fugashi + unidic-lite); loading it is slow."""
     return fugashi.Tagger()
 
 
@@ -90,7 +91,7 @@ class _Token:
 
 def _tokens(plain: str) -> tuple[_Token, ...]:
     out, pos = [], 0
-    for node in _tagger()(plain):
+    for node in tagger()(plain):
         start = plain.index(node.surface, pos)
         pos = start + len(node.surface)
         out.append(_Token(start, pos, node))

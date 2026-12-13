@@ -1,7 +1,8 @@
-{# Search, romaji and group filter for a list page (kanji, words); web/js/list-filter.js drives it.
-   Items are li[data-s][data-f] inside section.ix-sec; romaji lines carry .ix-ro.
-   filters: [(key, label)], "all" first. #}
-{% macro list_tools(store, filters, placeholder) -%}
+{# Search, romaji and filters for a list page (kanji, words); web/js/list-filter.js drives it.
+   Items are li[data-s][data-f] (and li[data-t] with kinds) inside section.ix-sec; romaji lines carry .ix-ro.
+   filters: [(key, label)] by group, "all" first; kinds: the same by kind of word, or none.
+   An item shows when it matches every row. #}
+{% macro list_tools(store, filters, placeholder, kinds=()) -%}
 <div class="ix-tools" id="ixtools" data-store="{{ store }}">
   <label class="search ix-search">
     <span class="sr">Search</span>
@@ -9,8 +10,11 @@
   </label>
   <div class="seg" role="group" aria-label="Options"><button type="button" id="ixro">ROMAJI</button></div>
 </div>
-<div class="seg ix-filter" id="ixfilter" role="group" aria-label="Show">
-  {% for key, label in filters %}<button type="button" data-f="{{ key }}">{{ label }}</button>{% endfor %}
+<div class="seg ix-filter" data-by="f" role="group" aria-label="Show">
+  {% for key, label in filters %}<button type="button" data-v="{{ key }}">{{ label }}</button>{% endfor %}
 </div>
-<p class="empty" id="ixnone" hidden>Nothing matches. Try another word, or switch the filter to ALL.</p>
+{% if kinds %}<div class="seg ix-filter" data-by="t" role="group" aria-label="Kind of word">
+  {% for key, label in kinds %}<button type="button" data-v="{{ key }}">{{ label }}</button>{% endfor %}
+</div>{% endif %}
+<p class="empty" id="ixnone" hidden>Nothing matches. Try another word, or switch the filters to ALL.</p>
 {%- endmacro %}

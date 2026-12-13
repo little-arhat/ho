@@ -19,6 +19,7 @@ from ho import (
     katakana,
     lessons,
     phrasebook,
+    pos,
     reading,
     romaji,
     words,
@@ -132,6 +133,8 @@ def _words_page(content: Content) -> Page:
         "decks": {p.group: p.file for p in anki_packages(content) if p.group},
         "all_deck": anki.ALL_FILE,
         "filters": [("all", "ALL"), *((g.id, g.label) for g in groups)],
+        "kinds": [("all", "ALL"), *((t.key, t.label) for t in pos.Tag
+                                    if any(t in pos.tags(e.ja) for g in groups for e in g.entries))],
         "carded": {c.char for c in content.kanji},
     })
 
@@ -269,6 +272,7 @@ def render_site(content: Content, templates: Path) -> dict[str, str]:
     env.filters["reading_romaji"] = kanji.reading_romaji
     env.filters["word_search"] = words.search_index
     env.filters["word_slug"] = words.slug
+    env.filters["word_tags"] = lambda ja: " ".join(t.key for t in pos.tags(ja))
     env.filters["plain"] = furigana.plain
     env.filters["romanize"] = romaji.romanize
     render: Callable[[Page], str] = lambda p: env.get_template(p.template).render(
