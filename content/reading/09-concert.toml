@@ -1,0 +1,201 @@
+lesson = 9
+title = { en = "Two tickets", ru = "Два билета", uk = "Два квитки", es = "Dos entradas" }
+scene = "Evening in a small Japanese apartment: a young Chinese man sits on a sofa talking on a smartphone, two plain concert tickets on the low table in front of him, a window showing city lights."
+
+[[prose]]
+ja = "ワン|さん|は|コンサート|の|チケット|が|二[に]枚[まい]|あります|。|土[ど]曜[よう]日[び]|の|夜[よる]|の|ジャズ|の|コンサート|です|。"
+en = "Wang has two concert tickets. It's a jazz concert on Saturday night."
+ru = "У Вана два билета на концерт. Это джазовый концерт в субботу вечером."
+uk = "У Вана два квитки на концерт. Це джазовий концерт у суботу ввечері."
+es = "Wang tiene dos entradas para un concierto. Es un concierto de jazz el sábado por la noche."
+
+[[prose]]
+ja = "ワン|さん|は|カリナ|さん|に|電[でん]話[わ]|を|かけました=かけます|。|カリナ|さん|も|ジャズ|が|好[す]き|です|。"
+en = "Wang called Karina. Karina likes jazz, too."
+ru = "Ван позвонил Карине. Карина тоже любит джаз."
+uk = "Ван зателефонував Каріні. Каріна теж любить джаз."
+es = "Wang llamó a Karina. A Karina también le gusta el jazz."
+
+[[prose]]
+ja = "でも|、|カリナ|さん|は|土[ど]曜[よう]日[び]|に|友[とも]達[だち]|と|約[やく]束[そく]|が|あります|。|コンサート|へ|行[い]きません=行[い]きます|。"
+en = "But Karina is meeting a friend on Saturday. She isn't going to the concert."
+ru = "Но в субботу у Карины встреча с подругой. На концерт она не пойдёт."
+uk = "Але в суботу в Каріни зустріч із подругою. На концерт вона не піде."
+es = "Pero Karina ha quedado con una amiga el sábado. No irá al concierto."
+
+[[prose]]
+ja = "次[つぎ]|に|、|ワン|さん|は|アンナ|さん|に|電[でん]話[わ]|を|かけました=かけます|。|アンナ|さん|は|土[ど]曜[よう]日[び]|に|用[よう]事[じ]|が|ありません=あります|。"
+en = "Next, Wang called Anna. Anna has nothing on on Saturday."
+ru = "Потом Ван позвонил Анне. В субботу у Анны нет никаких дел."
+uk = "Потім Ван зателефонував Анні. У суботу в Анни немає жодних справ."
+es = "Después, Wang llamó a Anna. Anna no tiene nada que hacer el sábado."
+
+[[prose]]
+ja = "アンナ|さん|は|ジャズ|が|あまり|分[わ]かりません=分[わ]かります|が|、|音[おん]楽[がく]|が|好[す]き|です|から|、|行[い]きます|。"
+en = "Anna doesn't know much about jazz, but she likes music, so she's going."
+ru = "Анна плохо разбирается в джазе, но любит музыку, поэтому пойдёт."
+uk = "Анна погано знається на джазі, але любить музику, тому піде."
+es = "Anna no sabe mucho de jazz, pero le gusta la música, así que irá."
+
+[[prose]]
+ja = "土[ど]曜[よう]日[び]|の|コンサート|は|とても|よかったです=いい|。|ワン|さん|と|アンナ|さん|は|コンサート|の|後[あと]で|、|レストラン|で|晩[ばん]ご飯[はん]|を|食[た]べました=食[た]べます|。"
+en = "Saturday's concert was very good. After the concert, Wang and Anna had dinner at a restaurant."
+ru = "Концерт в субботу был очень хорошим. После концерта Ван и Анна поужинали в ресторане."
+uk = "Концерт у суботу був дуже гарним. Після концерту Ван і Анна повечеряли в ресторані."
+es = "El concierto del sábado estuvo muy bien. Después, Wang y Anna cenaron en un restaurante."
+
+[[prose]]
+ja = "カリナ|さん|も|ジャズ|が|好[す]き|です|から|、|次[つぎ]|の|コンサート|は|一[いっ]緒[しょ]に|行[い]きます|。"
+en = "Karina likes jazz too, so she'll come along to the next concert."
+ru = "Карина тоже любит джаз, так что на следующий концерт пойдёт вместе с ними."
+uk = "Каріна теж любить джаз, тож на наступний концерт піде разом із ними."
+es = "A Karina también le gusta el jazz, así que al próximo concierto irá con ellos."
+
+[[dialog]]
+speaker = "ワン"
+ja = "もしもし|、|カリナ|さん|。|ワン|です|。"
+en = "Hello, Karina? It's Wang."
+ru = "Алло, Карина? Это Ван."
+uk = "Алло, Каріно? Це Ван."
+es = "¿Hola, Karina? Soy Wang."
+
+[[dialog]]
+speaker = "カリナ"
+ja = "あ|、|ワン|さん|。|こんばんは|。"
+en = "Oh, Wang. Good evening."
+ru = "А, Ван. Добрый вечер."
+uk = "А, Ване. Добрий вечір."
+es = "Ah, Wang. Buenas noches."
+
+[[dialog]]
+speaker = "ワン"
+ja = "カリナ|さん|は|ジャズ|が|好[す]き|です|か|。"
+en = "Karina, do you like jazz?"
+ru = "Карина, ты любишь джаз?"
+uk = "Каріно, ти любиш джаз?"
+es = "Karina, ¿te gusta el jazz?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "ええ|、|好[す]き|です|。"
+en = "Yes, I do."
+ru = "Да, люблю."
+uk = "Так, люблю."
+es = "Sí, me gusta."
+
+[[dialog]]
+speaker = "ワン"
+ja = "土[ど]曜[よう]日[び]|の|夜[よる]|、|ジャズ|の|コンサート|が|あります|。|チケット|が|二[に]枚[まい]|あります|。|一[いっ]緒[しょ]にいかがですか。"
+en = "There's a jazz concert on Saturday night. I have two tickets. Would you like to come?"
+ru = "В субботу вечером джазовый концерт. У меня два билета. Пойдёшь со мной?"
+uk = "У суботу ввечері джазовий концерт. У мене два квитки. Підеш зі мною?"
+es = "El sábado por la noche hay un concierto de jazz. Tengo dos entradas. ¿Te apuntas?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "土[ど]曜[よう]日[び]|です|か|。|土[ど]曜[よう]日[び]|は ちょっと……。=～は ちょっと……。"
+uses = ["ちょっと…"]
+en = "Saturday? Saturday is a bit difficult…"
+ru = "В субботу? В субботу не очень получается…"
+uk = "У суботу? У суботу не дуже виходить…"
+es = "¿El sábado? El sábado me viene un poco mal…"
+
+[[dialog]]
+speaker = "ワン"
+ja = "だめですか。"
+en = "So you can't?"
+ru = "Значит, не получится?"
+uk = "Отже, не вийде?"
+es = "¿Entonces no puedes?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "すみません|。|友[とも]達[だち]|と|約[やく]束[そく]|が|あります|から|。|また今[こん]度[ど]お願[ねが]いします。"
+uses = ["また今度[こんど]お願[ねが]いします"]
+en = "Sorry. I'm meeting a friend. Please ask me again some time."
+ru = "Извини. У меня встреча с подругой. Пригласи в другой раз."
+uk = "Вибач. У мене зустріч із подругою. Запроси іншим разом."
+es = "Lo siento. He quedado con una amiga. Invítame otro día."
+
+[[dialog]]
+speaker = "ワン"
+ja = "分[わ]かりました。"
+en = "OK, I see."
+ru = "Понятно."
+uk = "Зрозуміло."
+es = "Vale, entendido."
+
+[[dialog]]
+speaker = "ワン"
+ja = "アンナ|さん|、|土[ど]曜[よう]日[び]|に|ジャズ|の|コンサート|へ|行[い]きません=行[い]きます|か|。"
+en = "Anna, would you like to go to a jazz concert on Saturday?"
+ru = "Анна, не хочешь пойти в субботу на джазовый концерт?"
+uk = "Анно, не хочеш піти в суботу на джазовий концерт?"
+es = "Anna, ¿quieres venir a un concierto de jazz el sábado?"
+
+[[dialog]]
+speaker = "アンナ"
+ja = "いい|です|ね|。|ジャズ|は|あまり|分[わ]かりません=分[わ]かります|が|、|音[おん]楽[がく]|は|好[す]き|です|。"
+en = "Sounds good. I don't know much about jazz, but I like music."
+ru = "Отлично. В джазе я не очень разбираюсь, но музыку люблю."
+uk = "Чудово. На джазі я не дуже знаюся, але музику люблю."
+es = "¡Genial! No sé mucho de jazz, pero me gusta la música."
+
+[[dialog]]
+speaker = "アンナ"
+ja = "何[なん]時[じ]|から|です|か|。"
+en = "What time does it start?"
+ru = "Во сколько начало?"
+uk = "О котрій початок?"
+es = "¿A qué hora empieza?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "七[しち]時[じ]|から|です|。|駅[えき]|で|会[あ]いましょう=会[あ]います|。"
+en = "At seven. Let's meet at the station."
+ru = "В семь. Давай встретимся на станции."
+uk = "О сьомій. Зустріньмося на станції."
+es = "A las siete. Quedamos en la estación."
+
+[[dialog]]
+speaker = "アンナ"
+ja = "分[わ]かりました。|じゃ|、|土[ど]曜[よう]日[び]|に|。"
+en = "Got it. See you on Saturday, then."
+ru = "Хорошо. Тогда до субботы."
+uk = "Добре. Тоді до суботи."
+es = "Entendido. Pues hasta el sábado."
+
+[[new]]
+ja = "ワン"
+en = "Wang (a name)"
+ru = "Ван (имя)"
+uk = "Ван (ім'я)"
+es = "Wang (nombre)"
+
+[[new]]
+ja = "カリナ"
+en = "Karina (a name)"
+ru = "Карина (имя)"
+uk = "Каріна (ім'я)"
+es = "Karina (nombre)"
+
+[[new]]
+ja = "アンナ"
+en = "Anna (a name)"
+ru = "Анна (имя)"
+uk = "Анна (ім'я)"
+es = "Anna (nombre)"
+
+[[new]]
+ja = "二[に]枚[まい]"
+en = "two (flat things: tickets, sheets)"
+ru = "два (о плоских предметах: билеты, листы)"
+uk = "два (про пласкі предмети: квитки, аркуші)"
+es = "dos (cosas planas: entradas, hojas)"
+
+[[new]]
+ja = "もしもし"
+en = "hello (on the phone)"
+ru = "алло"
+uk = "алло"
+es = "¿diga? (al teléfono)"

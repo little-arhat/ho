@@ -1,0 +1,194 @@
+lesson = 9
+title = { en = "What do you like?", ru = "Что ты любишь?", uk = "Що ти любиш?", es = "¿Qué te gusta?" }
+scene = "A bright university cafeteria at lunchtime: a young Latina woman with earphones around her neck and a young Japanese man sit at a table with lunch trays; a baseball glove lies on his bag."
+
+[[prose]]
+ja = "昼[ひる]休[やす]み|、|マリア|さん|と|田[た]中[なか]|さん|は|食[しょく]堂[どう]|で|ご飯[はん]|を|食[た]べました=食[た]べます|。"
+en = "At lunch break, Maria and Tanaka ate in the cafeteria."
+ru = "В обеденный перерыв Мария и Танака ели в столовой."
+uk = "В обідню перерву Марія й Танака їли в їдальні."
+es = "En la pausa del almuerzo, María y Tanaka comieron en el comedor."
+
+[[prose]]
+ja = "マリア|さん|は|音[おん]楽[がく]|が|好[す]き|です|。|ジャズ|が|とても|好[す]き|です|。|毎[まい]日[にち]|ジャズ|を|聞[き]きます|。"
+en = "Maria likes music. She loves jazz. She listens to jazz every day."
+ru = "Мария любит музыку. Особенно джаз. Она слушает джаз каждый день."
+uk = "Марія любить музику. Особливо джаз. Вона слухає джаз щодня."
+es = "A María le gusta la música. Le encanta el jazz. Escucha jazz todos los días."
+
+[[prose]]
+ja = "マリア|さん|は|ダンス|も|上[じょう]手[ず]|です|。|毎[まい]週[しゅう]|金[きん]曜[よう]日[び]|に|ダンス|を|します|。"
+en = "Maria is a good dancer, too. She dances every Friday."
+ru = "Мария ещё и хорошо танцует. Каждую пятницу она ходит на танцы."
+uk = "Марія ще й добре танцює. Щоп'ятниці вона ходить на танці."
+es = "María también baila bien. Todos los viernes va a bailar."
+
+[[prose]]
+ja = "田[た]中[なか]|さん|は|スポーツ|が|好[す]き|です|。|日[にち]曜[よう]日[び]|に|友[とも]達[だち]|と|野[や]球[きゅう]|を|します|。"
+en = "Tanaka likes sports. On Sundays he plays baseball with friends."
+ru = "Танака любит спорт. По воскресеньям он играет с друзьями в бейсбол."
+uk = "Танака любить спорт. У неділю він грає з друзями в бейсбол."
+es = "A Tanaka le gusta el deporte. Los domingos juega al béisbol con sus amigos."
+
+[[prose]]
+ja = "田[た]中[なか]|さん|は|音[おん]楽[がく]|が|あまり|分[わ]かりません=分[わ]かります|。|歌[うた]|も|下[へ]手[た]|です|。|でも|、|カラオケ|は|好[す]き|です|。"
+en = "Tanaka doesn't know much about music. He's bad at singing, too. But he likes karaoke."
+ru = "Танака плохо разбирается в музыке. И поёт плохо. Но караоке любит."
+uk = "Танака погано знається на музиці. І співає погано. Але караоке любить."
+es = "Tanaka no entiende mucho de música. Y canta mal. Pero le gusta el karaoke."
+
+[[prose]]
+ja = "マリア|さん|は|野[や]球[きゅう]|が|全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります|。|田[た]中[なか]|さん|は|マリア|さん|に|野[や]球[きゅう]|を|教[おし]えました=教[おし]えます|。"
+en = "Maria doesn't understand baseball at all. Tanaka explained baseball to her."
+ru = "Мария совсем не понимает бейсбол. Танака объяснил ей правила."
+uk = "Марія зовсім не розуміє бейсбол. Танака пояснив їй правила."
+es = "María no entiende nada de béisbol. Tanaka se lo explicó."
+
+[[prose]]
+ja = "マリア|さん|と|田[た]中[なか]|さん|は|土[ど]曜[よう]日[び]|に|一[いっ]緒[しょ]に|カラオケ|へ|行[い]きます|。"
+en = "On Saturday Maria and Tanaka are going to karaoke together."
+ru = "В субботу Мария и Танака вместе пойдут в караоке."
+uk = "У суботу Марія й Танака разом підуть у караоке."
+es = "El sábado María y Tanaka irán juntos al karaoke."
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "マリア|さん|は|音[おん]楽[がく]|が|好[す]き|です|か|。"
+en = "Maria, do you like music?"
+ru = "Мария, ты любишь музыку?"
+uk = "Маріє, ти любиш музику?"
+es = "María, ¿te gusta la música?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "ええ|、|とても|好[す]き|です|。"
+en = "Yes, I love it."
+ru = "Да, очень люблю."
+uk = "Так, дуже люблю."
+es = "Sí, me encanta."
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "どんな|音[おん]楽[がく]|が|好[す]き|です|か|。"
+en = "What kind of music do you like?"
+ru = "А какую музыку?"
+uk = "А яку музику?"
+es = "¿Qué tipo de música te gusta?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "ジャズ|が|好[す]き|です|。|田[た]中[なか]|さん|は|？"
+en = "I like jazz. And you, Tanaka?"
+ru = "Джаз. А ты, Танака?"
+uk = "Джаз. А ти, Танако?"
+es = "Me gusta el jazz. ¿Y tú, Tanaka?"
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "私[わたし]|は|音[おん]楽[がく]|が|あまり|分[わ]かりません=分[わ]かります|。|歌[うた]|も|下[へ]手[た]|です|。"
+en = "I don't know much about music. And I'm a bad singer."
+ru = "Я плохо разбираюсь в музыке. И пою плохо."
+uk = "Я погано знаюся на музиці. І співаю погано."
+es = "Yo no entiendo mucho de música. Y canto mal."
+
+[[dialog]]
+speaker = "マリア"
+ja = "じゃ|、|どんな|スポーツ|が|好[す]き|です|か|。"
+en = "Then what sports do you like?"
+ru = "Тогда какой спорт ты любишь?"
+uk = "Тоді який спорт ти любиш?"
+es = "Entonces, ¿qué deportes te gustan?"
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "野[や]球[きゅう]|が|好[す]き|です|。|日[にち]曜[よう]日[び]|に|友[とも]達[だち]|と|野[や]球[きゅう]|を|します|。"
+en = "I like baseball. I play with friends on Sundays."
+ru = "Бейсбол. По воскресеньям играю с друзьями."
+uk = "Бейсбол. У неділю граю з друзями."
+es = "Me gusta el béisbol. Juego con mis amigos los domingos."
+
+[[dialog]]
+speaker = "マリア"
+ja = "私[わたし]|は|野[や]球[きゅう]|が|全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります|。"
+en = "I don't understand baseball at all."
+ru = "А я в бейсболе совсем ничего не понимаю."
+uk = "А я в бейсболі зовсім нічого не розумію."
+es = "Yo no entiendo nada de béisbol."
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "じゃ|、|私[わたし]|が|教[おし]えます|。"
+en = "Then I'll teach you."
+ru = "Тогда я тебе объясню."
+uk = "Тоді я тобі поясню."
+es = "Pues te lo explico yo."
+
+[[dialog]]
+speaker = "マリア"
+ja = "お願[ねが]いします。"
+en = "Yes, please."
+ru = "Давай."
+uk = "Давай."
+es = "Sí, por favor."
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "マリア|さん|は|ダンス|が|上[じょう]手[ず]|です|ね|。"
+en = "You're a good dancer, Maria."
+ru = "Мария, ты ведь хорошо танцуешь."
+uk = "Маріє, ти ж добре танцюєш."
+es = "María, tú bailas bien, ¿verdad?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "いいえ|、|まだ|下[へ]手[た]|です|。|でも|、|ダンス|は|楽[たの]しい|です|。"
+en = "No, I'm still bad at it. But dancing is fun."
+ru = "Нет, пока плохо. Но танцевать весело."
+uk = "Ні, поки погано. Але танцювати весело."
+es = "No, todavía bailo mal. Pero bailar es divertido."
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "カラオケ|は|好[す]き|です|か|。"
+en = "Do you like karaoke?"
+ru = "А караоке любишь?"
+uk = "А караоке любиш?"
+es = "¿Y el karaoke te gusta?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "ええ|、|好[す]き|です|。"
+en = "Yes, I do."
+ru = "Да, люблю."
+uk = "Так, люблю."
+es = "Sí, me gusta."
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "土[ど]曜[よう]日[び]|に|一[いっ]緒[しょ]に|カラオケ|へ|行[い]きません=行[い]きます|か|。"
+en = "Shall we go to karaoke together on Saturday?"
+ru = "Может, сходим вместе в караоке в субботу?"
+uk = "Може, сходимо разом у караоке в суботу?"
+es = "¿Vamos juntos al karaoke el sábado?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "いい|です|ね|。|行[い]きましょう=行[い]きます|。"
+en = "Sounds good. Let's go."
+ru = "Отличная идея. Пойдём."
+uk = "Чудова ідея. Ходімо."
+es = "¡Buena idea! Vamos."
+
+[[new]]
+ja = "マリア"
+en = "Maria (a name)"
+ru = "Мария (имя)"
+uk = "Марія (ім'я)"
+es = "Maria (nombre)"
+
+[[new]]
+ja = "田[た]中[なか]"
+en = "Tanaka (a surname)"
+ru = "Танака (фамилия)"
+uk = "Танака (прізвище)"
+es = "Tanaka (apellido)"

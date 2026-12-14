@@ -1,0 +1,192 @@
+lesson = 9
+title = { en = "Kanji are hard", ru = "Кандзи — это трудно", uk = "Кандзі — це складно", es = "Los kanji son difíciles" }
+scene = "A small Japanese language classroom in the morning: an older Japanese woman teacher stands by a wiped-clean whiteboard, a blonde young woman and a young Chinese man sit at desks with open notebooks and pencils."
+
+[[prose]]
+ja = "月[げつ]曜[よう]日[び]|の|授[じゅ]業[ぎょう]|で|、|山[やま]田[だ]|先[せん]生[せい]|は|学[がく]生[せい]|に|質[しつ]問[もん]|を|しました=します|。"
+en = "In Monday's class, Professor Yamada asked the students some questions."
+ru = "На занятии в понедельник Ямада-сэнсэй задавала студентам вопросы."
+uk = "На занятті в понеділок Ямада-сенсей ставила студентам запитання."
+es = "En la clase del lunes, la profesora Yamada hizo preguntas a los alumnos."
+
+[[prose]]
+ja = "アンナ|さん|は|ひらがな|が|よく|分[わ]かります|。|かたかな|も|だいたい|分[わ]かります|。|でも|、|漢[かん]字[じ]|は|少[すこ]し|分[わ]かります|。"
+en = "Anna knows hiragana well. She mostly knows katakana, too. But kanji, she knows only a little."
+ru = "Анна хорошо знает хирагану. Катакану тоже в основном знает. А вот кандзи — совсем немного."
+uk = "Анна добре знає хірагану. Катакану теж здебільшого знає. А от кандзі — зовсім трохи."
+es = "Anna se sabe bien el hiragana. El katakana, casi todo. Pero de kanji sabe solo un poco."
+
+[[prose]]
+ja = "ワン|さん|は|中[ちゅう]国[ごく]人[じん]|です|から|、|漢[かん]字[じ]|が|よく|分[わ]かります|。|でも|、|かたかな|は|あまり|分[わ]かりません=分[わ]かります|。"
+en = "Wang is Chinese, so he knows kanji well. But he doesn't know katakana very well."
+ru = "Ван китаец, поэтому хорошо знает кандзи. А вот катакану знает не очень."
+uk = "Ван китаєць, тому добре знає кандзі. А от катакану знає не дуже."
+es = "Wang es chino, así que se sabe bien los kanji. Pero el katakana no mucho."
+
+[[prose]]
+ja = "ワン|さん|は|字[じ]|が|きれい|です|。|アンナ|さん|の|字[じ]|は|まだ|下[へ]手[た]|です|。"
+en = "Wang has beautiful handwriting. Anna's is still clumsy."
+ru = "У Вана красивый почерк. А у Анны почерк пока неуклюжий."
+uk = "У Вана гарний почерк. А в Анни почерк поки незграбний."
+es = "Wang tiene una letra preciosa. La de Anna todavía es torpe."
+
+[[prose]]
+ja = "アンナ|さん|は|歌[か]舞[ぶ]伎[き]|が|好[す]き|です|から|、|日[に]本[ほん]語[ご]|を|勉[べん]強[きょう]します|。"
+en = "Anna studies Japanese because she likes Kabuki."
+ru = "Анна учит японский, потому что любит кабуки."
+uk = "Анна вчить японську, бо любить кабукі."
+es = "Anna estudia japonés porque le gusta el kabuki."
+
+[[prose]]
+ja = "授[じゅ]業[ぎょう]|の|後[あと]で|、|ワン|さん|は|アンナ|さん|に|漢[かん]字[じ]|を|教[おし]えました=教[おし]えます|。|アンナ|さん|は|ワン|さん|に|かたかな|を|教[おし]えました=教[おし]えます|。"
+en = "After class, Wang taught Anna kanji. Anna taught Wang katakana."
+ru = "После занятия Ван помогал Анне с кандзи, а Анна ему — с катаканой."
+uk = "Після заняття Ван допомагав Анні з кандзі, а Анна йому — з катаканою."
+es = "Después de clase, Wang le enseñó kanji a Anna, y Anna le enseñó katakana a Wang."
+
+[[prose]]
+ja = "宿[しゅく]題[だい]|が|たくさん|あります|。|でも|、|楽[たの]しい|です|。"
+en = "There's a lot of homework. But it's fun."
+ru = "Домашней работы много. Но это интересно."
+uk = "Домашнього завдання багато. Але це цікаво."
+es = "Hay muchos deberes. Pero es divertido."
+
+[[dialog]]
+speaker = "先[せん]生[せい]"
+ja = "アンナ|さん|、|漢[かん]字[じ]|が|分[わ]かります|か|。"
+en = "Anna, do you understand kanji?"
+ru = "Анна, вы понимаете кандзи?"
+uk = "Анно, ви розумієте кандзі?"
+es = "Anna, ¿entiendes los kanji?"
+
+[[dialog]]
+speaker = "アンナ"
+ja = "少[すこ]し|分[わ]かります|。|ひらがな|は|よく|分[わ]かります|。"
+en = "A little. Hiragana I know well."
+ru = "Немного. Хирагану знаю хорошо."
+uk = "Трохи. Хірагану знаю добре."
+es = "Un poco. El hiragana me lo sé bien."
+
+[[dialog]]
+speaker = "先[せん]生[せい]"
+ja = "かたかな|は|どう|です|か|。"
+en = "And katakana?"
+ru = "А катакану?"
+uk = "А катакану?"
+es = "¿Y el katakana?"
+
+[[dialog]]
+speaker = "アンナ"
+ja = "だいたい|分[わ]かります|。"
+en = "I mostly know it."
+ru = "В основном знаю."
+uk = "Здебільшого знаю."
+es = "Casi todo."
+
+[[dialog]]
+speaker = "先[せん]生[せい]"
+ja = "ワン|さん|は|どう|です|か|。"
+en = "How about you, Wang?"
+ru = "А вы, Ван?"
+uk = "А ви, Ване?"
+es = "¿Y tú, Wang?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "漢[かん]字[じ]|は|よく|分[わ]かります|。|でも|、|かたかな|は|全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります|。"
+en = "Kanji I know well. But I don't know katakana at all."
+ru = "Кандзи знаю хорошо. А вот катакану совсем не знаю."
+uk = "Кандзі знаю добре. А от катакану зовсім не знаю."
+es = "Los kanji me los sé bien. Pero el katakana, nada."
+
+[[dialog]]
+speaker = "先[せん]生[せい]"
+ja = "アンナ|さん|、|どうして|日[に]本[ほん]語[ご]|を|勉[べん]強[きょう]します|か|。"
+en = "Anna, why are you studying Japanese?"
+ru = "Анна, почему вы учите японский?"
+uk = "Анно, чому ви вчите японську?"
+es = "Anna, ¿por qué estudias japonés?"
+
+[[dialog]]
+speaker = "アンナ"
+ja = "歌[か]舞[ぶ]伎[き]|が|好[す]き|です|から|。"
+en = "Because I like Kabuki."
+ru = "Потому что люблю кабуки."
+uk = "Бо люблю кабукі."
+es = "Porque me gusta el kabuki."
+
+[[dialog]]
+speaker = "先[せん]生[せい]"
+ja = "ワン|さん|は|字[じ]|が|上[じょう]手[ず]|です|ね|。"
+en = "Wang, your handwriting is very good."
+ru = "Ван, у вас прекрасный почерк."
+uk = "Ване, у вас чудовий почерк."
+es = "Wang, tienes muy buena letra."
+
+[[dialog]]
+speaker = "ワン"
+ja = "いいえ|、|まだ|下[へ]手[た]|です|。"
+en = "Oh no, it's still poor."
+ru = "Что вы, пока плохо."
+uk = "Що ви, поки погано."
+es = "No, todavía es mala."
+
+[[dialog]]
+speaker = "アンナ"
+ja = "ワン|さん|、|この|漢[かん]字[じ]|は|何[なん]|です|か|。"
+en = "Wang, what's this kanji?"
+ru = "Ван, а что это за кандзи?"
+uk = "Ване, а що це за кандзі?"
+es = "Wang, ¿qué kanji es este?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "休[やす]み|です|。"
+en = "It's 'rest', 休み."
+ru = "Это 休み — «отдых»."
+uk = "Це 休み — «відпочинок»."
+es = "Es 休み, «descanso»."
+
+[[dialog]]
+speaker = "アンナ"
+ja = "ありがとう。"
+en = "Thanks."
+ru = "Спасибо."
+uk = "Дякую."
+es = "Gracias."
+
+[[dialog]]
+speaker = "ワン"
+ja = "私[わたし]|は|かたかな|が|下[へ]手[た]|です|から|、|アンナ|さん|、|お願[ねが]いします。"
+en = "I'm bad at katakana, so, Anna, please help me."
+ru = "А я плохо знаю катакану, так что, Анна, помоги, пожалуйста."
+uk = "А я погано знаю катакану, тож, Анно, допоможи, будь ласка."
+es = "Yo voy mal con el katakana, así que, Anna, ayúdame, por favor."
+
+[[new]]
+ja = "ワン"
+en = "Wang (a name)"
+ru = "Ван (имя)"
+uk = "Ван (ім'я)"
+es = "Wang (nombre)"
+
+[[new]]
+ja = "アンナ"
+en = "Anna (a name)"
+ru = "Анна (имя)"
+uk = "Анна (ім'я)"
+es = "Anna (nombre)"
+
+[[new]]
+ja = "中[ちゅう]国[ごく]人[じん]"
+en = "Chinese (person)"
+ru = "китаец, китаянка"
+uk = "китаєць, китаянка"
+es = "chino, china"
+
+[[new]]
+ja = "山[やま]田[だ]"
+en = "Yamada (a surname)"
+ru = "Ямада (фамилия)"
+uk = "Ямада (прізвище)"
+es = "Yamada (apellido)"
