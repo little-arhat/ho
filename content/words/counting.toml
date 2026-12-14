@@ -1,0 +1,4 @@
+# Reference words: counting things, months and dates, with the forms whose
+# sound changes (いっぽん, さんびき, はつか). The words are in counting.csv.
+title = { en = "Counting", ru = "Счёт", uk = "Лічба", es = "Contar" }
+lesson = 5  # counting things and dates come in lesson 5

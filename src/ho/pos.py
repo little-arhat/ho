@@ -48,12 +48,13 @@ OVERRIDES: dict[str, Tag] = {
     "少[しょう]々[しょう]": Tag.ADVERB,
     "ごめん": Tag.EXPRESSION,
     "お疲[つか]れ様[さま]": Tag.EXPRESSION,
-    "円[えん]": Tag.NUMBER,  # counters on their own
     "千[せん]": Tag.NUMBER,
+    "円[えん]": Tag.NUMBER,  # counters written on their own; with the slot mark see COUNTERS
     "個[こ]": Tag.NUMBER,
     "階[かい]": Tag.NUMBER,
     "歳[さい]": Tag.NUMBER,
     "分[ふん]": Tag.NUMBER,
+    "時[じ]": Tag.NUMBER,  # MeCab has no class for the lone kanji
     "様[さま]": Tag.NOUN,  # the honorific suffix (お客様); MeCab: a な-adjective
     "どんな": Tag.PRONOUN,  # the ど of こそあど (この・その・あの・どの, こんな…どんな); MeCab: a な-adjective
     "かに": Tag.NOUN,  # crab; MeCab: か + に
@@ -66,8 +67,17 @@ OVERRIDES: dict[str, Tag] = {
     "たら": Tag.NOUN,  # cod; MeCab: the conjunction
     "お守[まも]り": Tag.NOUN,  # an amulet; MeCab: お + the verb stem
     "カリナ": Tag.NOUN,  # a name, unknown to MeCab
-    "時[じ]": Tag.NUMBER,  # the o'clock counter; MeCab has no class for the lone kanji
 }
+
+# Counters, by their furigana. After the slot mark (～本[ほん]) one is a counting
+# word, though MeCab files most as plain nouns: alone, 本[ほん] is "book".
+COUNTERS = {"本[ほん]", "枚[まい]", "個[こ]", "台[だい]", "冊[さつ]", "匹[ひき]", "杯[はい]", "人[にん]", "回[かい]"}
+
+# A numeral and a counter, read as one word by MeCab now and then (三本 as a
+# surname, 二人): numbers whatever MeCab says.
+_COUNTED = re.compile("^[何〇一二三四五六七八九十百千万０-９0-9]+(?:{})$".format("|".join(
+    [furigana.plain(c) for c in sorted(COUNTERS)]
+    + ["階", "歳", "円", "分", "時", "日", "月", "つ", "度", "曲", "膳", "週間", "時間", "か月"])))
 
 # Asking words, on top of their class: exact words, and 何 with a counter (何歳, 何階).
 _QUESTION_WORDS = {"何", "誰", "どなた", "どこ", "どちら", "どっち", "どれ", "どの", "どんな", "どう",
@@ -93,6 +103,8 @@ def derive(ja: str) -> Tag:
         return Tag.EXPRESSION
     nodes = [t for t in tagger()(plain) if t.feature.pos1 not in _NOT_A_PART]
     parts = [t.feature for t in nodes]
+    if _COUNTED.match(plain):
+        return Tag.NUMBER
     if not parts:
         raise ContentError(f"word {ja!r}: no part of speech; add it to ho.pos.OVERRIDES")
     if plain.endswith("ます") and len(parts) >= 2 and parts[-2].pos1 == "動詞":  # 起きます, 勉強します
@@ -117,7 +129,9 @@ def derive(ja: str) -> Tag:
 @cache  # the build asks for each word several times; MeCab is the slow part
 def tags(ja: str) -> tuple[Tag, ...]:
     """A word's tags: its part of speech, then QUESTION for an asking word."""
-    pos = OVERRIDES.get(word_key(ja)) or derive(ja)
+    key = word_key(ja)
+    counter = ja.lstrip().startswith(("～", "~")) and key in COUNTERS
+    pos = OVERRIDES.get(key) or (Tag.NUMBER if counter else derive(ja))
     plain = furigana.plain(word_key(ja))
     asks = plain in _QUESTION_WORDS or (pos is Tag.NUMBER and plain.startswith(("何", "おいくつ")))
     return (pos, Tag.QUESTION) if asks else (pos,)

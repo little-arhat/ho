@@ -16,6 +16,7 @@ from ho.pos import OVERRIDES, Tag, derive, tags
     ("とても", Tag.ADVERB),
     ("一[いっ]緒[しょ]に", Tag.ADVERB),  # a word + に・で・も
     ("一[いち]度[ど]も", Tag.ADVERB),
+    ("一[いち]番[ばん]", Tag.ADVERB),  # the most; not a numbered thing
     ("そして", Tag.CONJUNCTION),
     ("えーと", Tag.INTERJECTION),
     ("三[さん]階[がい]", Tag.NUMBER),
@@ -54,3 +55,18 @@ def test_overrides_are_needed_and_hold(ja, tag):
 def test_unclassifiable_word_is_an_error():
     with pytest.raises(ContentError, match="OVERRIDES"):
         tags("〆")
+
+
+@pytest.mark.parametrize("ja", ["～本[ほん]", "～枚[まい]", "～匹[ひき]", "～人[にん]"])
+def test_counter_after_the_slot_mark(ja):
+    assert tags(ja)[0] is Tag.NUMBER
+
+
+def test_counter_kanji_alone_is_its_own_word():
+    assert tags("本[ほん]")[0] is Tag.NOUN  # a book
+    assert tags("～人[じん]")[0] is Tag.NOUN  # the nationality suffix: not a counter
+
+
+@pytest.mark.parametrize("ja", ["三[さん]本[ぼん]", "二[ふた]人[り]", "一[ひと]つ", "何[なん]日[にち]", "十[じゅう]二[に]月[がつ]"])
+def test_numeral_and_counter_is_a_number_whatever_mecab_says(ja):
+    assert tags(ja)[0] is Tag.NUMBER  # MeCab: 三本 a surname, 二人 a plain noun
