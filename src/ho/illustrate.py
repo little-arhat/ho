@@ -24,7 +24,7 @@ from pathlib import Path
 from PIL import Image
 
 DRAW = "google/gemini-3.1-flash-image"
-CHECK = "google/gemini-2.5-flash"
+CHECK = "google/gemini-3.5-flash"
 ATTEMPTS = 2
 SIDE = 960  # px, longest side of the shipped JPEG
 
