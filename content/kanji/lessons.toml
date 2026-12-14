@@ -587,21 +587,6 @@ readings = ["ね-ます", "シン"]
 meaning = { en = "to sleep, to go to bed", ru = "спать, ложиться спать", uk = "спати, лягати спати", es = "dormir, acostarse" }
 
 [[kanji]]
-char = "勉"
-readings = ["ベン"]
-meaning = { en = "effort", ru = "усердие", uk = "старанність", es = "esfuerzo" }
-
-[[kanji]]
-char = "強"
-readings = ["つよ-い", "キョウ"]
-meaning = { en = "strong", ru = "сильный", uk = "сильний", es = "fuerte" }
-
-[[kanji]]
-char = "終"
-readings = ["お-わります", "シュウ"]
-meaning = { en = "to end", ru = "заканчиваться", uk = "закінчуватися", es = "terminar" }
-
-[[kanji]]
 char = "郵"
 readings = ["ユウ"]
 meaning = { en = "mail", ru = "почта", uk = "пошта", es = "correo" }
@@ -1333,3 +1318,50 @@ meaning = { en = "tower, tall building", ru = "башня, высокое зда
 char = "命"
 readings = ["いのち", "メイ"]
 meaning = { en = "life; command", ru = "жизнь; приказ", uk = "життя; наказ", es = "vida; orden" }
+
+# Lesson 9
+
+[[kanji]]
+char = "主"
+readings = ["ぬし", "おも", "シュ"]
+meaning = { en = "master; main", ru = "хозяин; главный", uk = "господар; головний", es = "dueño; principal" }
+
+[[kanji]]
+char = "奥"
+readings = ["おく", "オウ"]
+meaning = { en = "inner part, interior", ru = "глубина, внутренняя часть", uk = "глибина, внутрішня частина", es = "fondo, interior" }
+
+[[kanji]]
+char = "絵"
+readings = ["エ", "カイ"]
+meaning = { en = "picture, drawing", ru = "картина, рисунок", uk = "картина, малюнок", es = "cuadro, dibujo" }
+
+[[kanji]]
+char = "舞"
+readings = ["ま-う", "まい", "ブ"]
+meaning = { en = "dance", ru = "танец, танцевать", uk = "танець, танцювати", es = "danza, bailar" }
+
+[[kanji]]
+char = "伎"
+readings = ["キ", "ギ"]
+meaning = { en = "skill; performer", ru = "искусство; артист", uk = "мистецтво; артист", es = "arte; artista" }
+
+[[kanji]]
+char = "球"
+readings = ["たま", "キュウ"]
+meaning = { en = "ball, sphere", ru = "мяч, шар", uk = "м'яч, куля", es = "pelota, esfera" }
+
+[[kanji]]
+char = "細"
+readings = ["ほそ-い", "こま-かい", "サイ"]
+meaning = { en = "thin; fine, detailed", ru = "тонкий; мелкий, подробный", uk = "тонкий; дрібний, докладний", es = "fino; menudo, detallado" }
+
+[[kanji]]
+char = "束"
+readings = ["たば", "ソク"]
+meaning = { en = "bundle; bind", ru = "пучок; связывать", uk = "пучок; зв'язувати", es = "manojo; atar" }
+
+[[kanji]]
+char = "然"
+readings = ["ゼン", "ネン"]
+meaning = { en = "so, in that way", ru = "так, таким образом", uk = "так, таким чином", es = "así, de ese modo" }

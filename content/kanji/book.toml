@@ -1119,3 +1119,49 @@ example = { ja = "１２時[じ]から１時[じ]まで休[やす]みます。",
 ja = "休[きゅう]日[じつ]"
 tr = { en = "holiday, day off", ru = "выходной день", uk = "вихідний день", es = "día festivo, día libre" }
 example = { ja = "４月[がつ]２９日[にち]は休[きゅう]日[じつ]です。", en = "April 29 is a holiday.", ru = "29 апреля — выходной.", uk = "29 квітня — вихідний.", es = "El 29 de abril es festivo." }
+
+[[kanji]]
+char = "終"
+number = 61
+level = 3
+readings = ["お-わります", "お-えます", "シュウ"]
+meaning = { en = "end, finish", ru = "конец, заканчивать", uk = "кінець, закінчувати", es = "fin, terminar" }
+
+[[kanji.word]]
+ja = "終[お]わります"
+tr = { en = "finish, end", ru = "заканчиваться", uk = "закінчуватися", es = "terminar, acabar" }
+example = { ja = "会[かい]社[しゃ]は５時[じ]に終[お]わります。", en = "Work finishes at five.", ru = "Работа заканчивается в пять.", uk = "Робота закінчується о п'ятій.", es = "El trabajo termina a las cinco." }
+
+[[kanji.word]]
+ja = "終[しゅう]電[でん]車[しゃ]"
+tr = { en = "the last train", ru = "последний поезд", uk = "останній потяг", es = "el último tren" }
+example = { ja = "終[しゅう]電[でん]車[しゃ]は１２時[じ]３５分[ふん]です。", en = "The last train is at 12:35.", ru = "Последний поезд — в 12:35.", uk = "Останній потяг — о 12:35.", es = "El último tren sale a las 12:35." }
+
+[[kanji]]
+char = "勉"
+number = 62
+level = 3
+readings = ["ベン"]
+meaning = { en = "effort, study", ru = "усердие, учёба", uk = "старанність, навчання", es = "esfuerzo, estudio" }
+
+[[kanji.word]]
+ja = "勉[べん]強[きょう]します"
+tr = { en = "study", ru = "учиться, заниматься", uk = "вчитися, займатися", es = "estudiar" }
+example = { ja = "きのうの晩[ばん]１１時[じ]まで勉[べん]強[きょう]しました。", en = "Last night I studied until eleven.", ru = "Вчера вечером я занимался до одиннадцати.", uk = "Учора ввечері я вчився до одинадцятої.", es = "Anoche estudié hasta las once." }
+
+[[kanji]]
+char = "強"
+number = 63
+level = 4
+readings = ["つよ-い", "(キョウ)"]
+meaning = { en = "strong", ru = "сильный", uk = "сильний", es = "fuerte" }
+
+[[kanji.word]]
+ja = "強[つよ]い"
+tr = { en = "strong, tough", ru = "сильный, крепкий", uk = "сильний, міцний", es = "fuerte, resistente" }
+example = { ja = "キムさんは力[ちから]が強[つよ]いです。", en = "Kim is strong.", ru = "Ким сильный.", uk = "Кім сильний.", es = "Kim es fuerte." }
+
+[[kanji.word]]
+ja = "力[ちから]が強[つよ]い"
+tr = { en = "physically strong", ru = "сильный (физически)", uk = "сильний (фізично)", es = "fuerte (físicamente)" }
+example = { ja = "兄[あに]は力[ちから]が強[つよ]いです。", en = "My older brother is strong.", ru = "Мой старший брат сильный.", uk = "Мій старший брат сильний.", es = "Mi hermano mayor es fuerte." }
