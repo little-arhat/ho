@@ -1,0 +1,4 @@
+# Reference words from the book, printed with lesson 9: music, films, sports.
+# The words are in leisure.csv, vocabulary columns.
+title = { en = "Music, sports, films", ru = "Музыка, спорт, кино", uk = "Музика, спорт, кіно", es = "Música, deporte, cine" }
+lesson = 9

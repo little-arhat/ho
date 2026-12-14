@@ -67,6 +67,12 @@ OVERRIDES: dict[str, Tag] = {
     "たら": Tag.NOUN,  # cod; MeCab: the conjunction
     "お守[まも]り": Tag.NOUN,  # an amulet; MeCab: お + the verb stem
     "カリナ": Tag.NOUN,  # a name, unknown to MeCab
+    "下[へ]手[た]": Tag.ADJ_NA,  # poor at; MeCab: a plain noun
+    "クラシック": Tag.NOUN,  # classical music; MeCab: a な-adjective
+    "だいたい": Tag.ADVERB,  # mostly; MeCab: a noun that may be used as an adverb
+    "たくさん": Tag.ADVERB,  # many, much; MeCab: a な-adjective
+    "早[はや]く": Tag.ADVERB,  # the book's adverb; MeCab: the い-adjective 早い
+    "どうして": Tag.ADVERB,  # why; MeCab: どう + して
 }
 
 # Counters, by their furigana. After the slot mark (～本[ほん]) one is a counting

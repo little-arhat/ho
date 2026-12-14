@@ -1,0 +1,212 @@
+number = 9
+title = { en = "Likes, skills and reasons", ru = "Что нравится, что умеешь, почему", uk = "Що подобається, що вмієш, чому", es = "Gustos, habilidades y motivos" }
+grammar = "Ｎが好[す]き／嫌[きら]い／上[じょう]手[ず]／下[へ]手[た]です・Ｎが分[わ]かります／あります・よく／だいたい／たくさん／少[すこ]し／あまり／全[ぜん]然[ぜん]・～から・どうして・～はちょっと……・夫[おっと]／ご主[しゅ]人[じん]"
+
+[[rule]]
+title = { en = "N が 好き / 嫌い / 上手 / 下手 です: likes and skills", ru = "N が 好き / 嫌い / 上手 / 下手 です: что нравится и что получается", uk = "N が 好き / 嫌い / 上手 / 下手 です: що подобається і що вдається", es = "N が 好き / 嫌い / 上手 / 下手 です: gustos y habilidades" }
+pattern = [
+  { slot = "person", en = "person", ru = "человек", uk = "людина", es = "persona" },
+  { ja = "は" },
+  { slot = "thing", en = "thing, activity", ru = "предмет, занятие", uk = "предмет, заняття", es = "cosa, actividad" },
+  { ja = "が" },
+  { slot = "adjective", en = "好き / 嫌い / 上手 / 下手", ru = "好き / 嫌い / 上手 / 下手", uk = "好き / 嫌い / 上手 / 下手", es = "好き / 嫌い / 上手 / 下手" },
+  { ja = "です" },
+]
+explain.en = "What you like or dislike, and what you are good or bad at, takes が, not を: 私は 音楽が 好きです. 好き, 嫌い, 上手 and 下手 are な-adjectives, so they behave like the others: 好きじゃ ありません, 好きでした, 好きな 食べ物. 上手 is praise for someone else; about yourself say 下手です or あまり 上手じゃ ありません. To ask what kind, use どんな: どんな スポーツが 好きですか."
+explain.ru = "То, что нравится или не нравится, и то, что хорошо или плохо получается, отмечают が, а не を: 私は 音楽が 好きです. 好き, 嫌い, 上手 и 下手 — な-прилагательные и ведут себя как остальные: 好きじゃ ありません, 好きでした, 好きな 食べ物. 上手 — похвала другому; о себе говорят 下手です или あまり 上手じゃ ありません. Чтобы спросить, какой именно, — どんな: どんな スポーツが 好きですか."
+explain.uk = "Те, що подобається чи не подобається, і те, що добре чи погано вдається, позначають が, а не を: 私は 音楽が 好きです. 好き, 嫌い, 上手 і 下手 — な-прикметники й поводяться як інші: 好きじゃ ありません, 好きでした, 好きな 食べ物. 上手 — похвала іншому; про себе кажуть 下手です або あまり 上手じゃ ありません. Щоб спитати, який саме, — どんな: どんな スポーツが 好きですか."
+explain.es = "Lo que te gusta o no, y lo que se te da bien o mal, lleva が, no を: 私は 音楽が 好きです. 好き, 嫌い, 上手 y 下手 son adjetivos en な y funcionan como los demás: 好きじゃ ありません, 好きでした, 好きな 食べ物. 上手 es un elogio para otra persona; de ti mismo di 下手です o あまり 上手じゃ ありません. Para preguntar de qué tipo, usa どんな: どんな スポーツが 好きですか."
+table = { head = ["", "＋", "−", "＋ N"], rows = [
+  ["好[す]き", "好[す]きです", "好[す]きじゃありません", "好[す]きな歌[うた]"],
+  ["嫌[きら]い", "嫌[きら]いです", "嫌[きら]いじゃありません", "嫌[きら]いな野[や]菜[さい]"],
+  ["上[じょう]手[ず]", "上[じょう]手[ず]です", "上[じょう]手[ず]じゃありません", "上[じょう]手[ず]な絵[え]"],
+  ["下[へ]手[た]", "下[へ]手[た]です", "下[へ]手[た]じゃありません", "下[へ]手[た]な字[じ]"],
+] }
+example = [
+  { ja = "私[わたし]はイタリア料[りょう]理[り]が好[す]きです。", en = "I like Italian food.", ru = "Я люблю итальянскую кухню.", uk = "Я люблю італійську кухню.", es = "Me gusta la comida italiana." },
+  { ja = "マリアさんは歌[うた]が上[じょう]手[ず]です。", en = "Maria sings well.", ru = "Мария хорошо поёт.", uk = "Марія добре співає.", es = "María canta bien." },
+  { ja = "私[わたし]は絵[え]が下[へ]手[た]です。", en = "I'm bad at drawing.", ru = "Я плохо рисую.", uk = "Я погано малюю.", es = "Dibujo mal." },
+  { ja = "どんなスポーツが好[す]きですか。", en = "What sports do you like?", ru = "Какой спорт вы любите?", uk = "Який спорт ви любите?", es = "¿Qué deportes te gustan?" },
+  { ja = "サッカーが好[す]きです。", en = "I like football.", ru = "Я люблю футбол.", uk = "Я люблю футбол.", es = "Me gusta el fútbol." },
+]
+
+[[rule]]
+title = { en = "N が 分かります / あります: understand, have", ru = "N が 分かります / あります: понимать, иметь", uk = "N が 分かります / あります: розуміти, мати", es = "N が 分かります / あります: entender, tener" }
+pattern = [
+  { slot = "thing", en = "language, money, time…", ru = "язык, деньги, время…", uk = "мова, гроші, час…", es = "idioma, dinero, tiempo…" },
+  { ja = "が" },
+  { slot = "verb", en = "分かります / あります", ru = "分かります / あります", uk = "分かります / あります", es = "分かります / あります" },
+]
+explain.en = "分かります (understand) and あります (have) take が for the thing too: 日本語が 分かります, お金が あります, 時間が ありません. あります here is having: a car, time, small change, and also plans: 約束が あります (I'm meeting someone), 用事が あります (I have something to do)."
+explain.ru = "分かります (понимать) и あります (иметь) тоже отмечают предмет через が: 日本語が 分かります, お金が あります, 時間が ありません. あります здесь — «у меня есть»: машина, время, мелочь, а также планы: 約束が あります (у меня встреча), 用事が あります (у меня дела)."
+explain.uk = "分かります (розуміти) і あります (мати) теж позначають предмет через が: 日本語が 分かります, お金が あります, 時間が ありません. あります тут — «у мене є»: машина, час, дрібні, а також плани: 約束が あります (у мене зустріч), 用事が あります (у мене справи)."
+explain.es = "分かります (entender) y あります (tener) también marcan la cosa con が: 日本語が 分かります, お金が あります, 時間が ありません. Aquí あります es tener: un coche, tiempo, suelto, y también planes: 約束が あります (he quedado con alguien), 用事が あります (tengo algo que hacer)."
+example = [
+  { ja = "英[えい]語[ご]が分[わ]かります。", en = "I understand English.", ru = "Я понимаю по-английски.", uk = "Я розумію англійську.", es = "Entiendo inglés." },
+  { ja = "細[こま]かいお金[かね]がありますか。", en = "Do you have small change?", ru = "У вас есть мелочь?", uk = "У вас є дрібні?", es = "¿Tienes suelto?" },
+  { ja = "いいえ、ありません。", en = "No, I don't.", ru = "Нет.", uk = "Ні, немає.", es = "No, no tengo." },
+  { ja = "今[こん]晩[ばん]は約[やく]束[そく]があります。", en = "I'm meeting someone tonight.", ru = "Сегодня вечером у меня встреча.", uk = "Сьогодні ввечері в мене зустріч.", es = "Esta noche he quedado." },
+]
+
+[[rule]]
+title = { en = "How much: よく, だいたい, たくさん, 少し, あまり, 全然", ru = "Насколько: よく, だいたい, たくさん, 少し, あまり, 全然", uk = "Наскільки: よく, だいたい, たくさん, 少し, あまり, 全然", es = "Cuánto: よく, だいたい, たくさん, 少し, あまり, 全然" }
+explain.en = "These adverbs say how much and come right before the verb. With 分かります: よく (well), だいたい (mostly) and 少し (a little) take the positive; あまり (not much) and 全然 (not at all) need the negative. With あります: たくさん (a lot) and 少し (a little); あまり and 全然 with ありません. 全然 with a positive verb is wrong, just like あまり."
+explain.ru = "Эти наречия говорят «насколько» и стоят прямо перед глаголом. С 分かります: よく (хорошо), だいたい (в основном) и 少し (немного) — с утверждением; あまり (не очень) и 全然 (совсем не) — только с отрицанием. С あります: たくさん (много) и 少し (немного); あまり и 全然 — с ありません. 全然 с утвердительным глаголом — ошибка, как и あまり."
+explain.uk = "Ці прислівники кажуть «наскільки» й стоять просто перед дієсловом. З 分かります: よく (добре), だいたい (здебільшого) і 少し (трохи) — зі ствердженням; あまり (не дуже) і 全然 (зовсім не) — лише із запереченням. З あります: たくさん (багато) і 少し (трохи); あまり і 全然 — з ありません. 全然 зі стверджувальним дієсловом — помилка, як і あまり."
+explain.es = "Estos adverbios dicen cuánto y van justo delante del verbo. Con 分かります: よく (bien), だいたい (casi todo) y 少し (un poco) van en afirmativa; あまり (no mucho) y 全然 (nada) necesitan la negativa. Con あります: たくさん (mucho) y 少し (un poco); あまり y 全然 con ありません. 全然 con un verbo afirmativo es un error, igual que あまり."
+table = { head = ["", "分[わ]かります", "あります"], rows = [
+  ["＋", "よく／だいたい／少[すこ]し 分[わ]かります", "たくさん／少[すこ]し あります"],
+  ["−", "あまり／全[ぜん]然[ぜん] 分[わ]かりません", "あまり／全[ぜん]然[ぜん] ありません"],
+] }
+example = [
+  { ja = "日[に]本[ほん]語[ご]がだいたい分[わ]かります。", en = "I understand most Japanese.", ru = "Я в основном понимаю по-японски.", uk = "Я здебільшого розумію японську.", es = "Entiendo casi todo en japonés." },
+  { ja = "漢[かん]字[じ]は全[ぜん]然[ぜん]分[わ]かりません。", en = "I don't understand kanji at all.", ru = "Кандзи я совсем не понимаю.", uk = "Кандзі я зовсім не розумію.", es = "No entiendo nada de kanji." },
+  { ja = "宿[しゅく]題[だい]がたくさんあります。", en = "I have a lot of homework.", ru = "У меня много домашней работы.", uk = "У мене багато домашнього завдання.", es = "Tengo muchos deberes." },
+  { ja = "時[じ]間[かん]があまりありません。", en = "I don't have much time.", ru = "У меня мало времени.", uk = "У мене мало часу.", es = "No tengo mucho tiempo." },
+]
+
+[[rule]]
+title = { en = "S1 から、S2: because; どうして: why", ru = "S1 から、S2: потому что; どうして: почему", uk = "S1 から、S2: тому що; どうして: чому", es = "S1 から、S2: porque; どうして: por qué" }
+pattern = [
+  { slot = "reason", en = "reason", ru = "причина", uk = "причина", es = "motivo" },
+  { ja = "から、" },
+  { slot = "result", en = "what follows", ru = "следствие", uk = "наслідок", es = "consecuencia" },
+]
+explain.en = "から after a sentence gives the reason, and the reason comes first: 時間が ありませんから、新聞を 読みません (I don't read the paper because I have no time). どうして asks why; the answer can be the reason alone, ending in から: どうして 早く 帰りましたか — 用事が ありましたから. This から follows a sentence (です, ます); the から of lesson 4 (9時から, from nine) follows a noun."
+explain.ru = "から после предложения называет причину, и причина идёт первой: 時間が ありませんから、新聞を 読みません (я не читаю газету, потому что нет времени). どうして спрашивает «почему»; ответ может быть одной причиной с から в конце: どうして 早く 帰りましたか — 用事が ありましたから. Это から стоит после предложения (です, ます); から из урока 4 (9時から, с девяти) — после существительного."
+explain.uk = "から після речення називає причину, і причина йде першою: 時間が ありませんから、新聞を 読みません (я не читаю газету, бо немає часу). どうして питає «чому»; відповідь може бути самою причиною з から наприкінці: どうして 早く 帰りましたか — 用事が ありましたから. Це から стоїть після речення (です, ます); から з уроку 4 (9時から, з дев'ятої) — після іменника."
+explain.es = "から tras una oración da el motivo, y el motivo va primero: 時間が ありませんから、新聞を 読みません (no leo el periódico porque no tengo tiempo). どうして pregunta por qué; la respuesta puede ser solo el motivo, terminado en から: どうして 早く 帰りましたか — 用事が ありましたから. Este から va tras una oración (です, ます); el から de la lección 4 (9時から, desde las nueve) va tras un sustantivo."
+example = [
+  { ja = "時[じ]間[かん]がありませんから、新[しん]聞[ぶん]を読[よ]みません。", en = "I don't read the paper because I have no time.", ru = "Я не читаю газету, потому что нет времени.", uk = "Я не читаю газету, бо немає часу.", es = "No leo el periódico porque no tengo tiempo." },
+  { ja = "どうして早[はや]く帰[かえ]りましたか。", en = "Why did you go home early?", ru = "Почему вы ушли домой рано?", uk = "Чому ви пішли додому рано?", es = "¿Por qué volviste pronto a casa?" },
+  { ja = "用[よう]事[じ]がありましたから。", en = "Because I had something to do.", ru = "Потому что у меня были дела.", uk = "Бо в мене були справи.", es = "Porque tenía algo que hacer." },
+]
+
+[[rule]]
+title = { en = "Saying no to an invitation, nicely", ru = "Как вежливо отказаться от приглашения", uk = "Як увічливо відмовитися від запрошення", es = "Rechazar una invitación con tacto" }
+explain.en = "A flat いいえ sounds rude. Instead: regret it (残念ですが), name the day and trail off with ちょっと…… (日曜日は ちょっと……), give a reason with から if you like, and close with また 今度 お願いします (please ask me again some time). The one inviting answers だめですか (so you can't?) and lets it go. The invitation itself: 一緒に いかがですか (won't you join us?). Casually, 行けたら 行く (I'll go if I can) is often a polite no too."
+explain.ru = "Прямое いいえ звучит грубо. Вместо этого: пожалейте (残念ですが), назовите день и оборвите фразу на ちょっと…… (日曜日は ちょっと……), при желании дайте причину с から и закончите словами また 今度 お願いします (пригласите в другой раз). Приглашающий отвечает だめですか (значит, не получится?) и не настаивает. Само приглашение: 一緒に いかがですか (не хотите присоединиться?). В разговоре 行けたら 行く (если смогу, приду) — тоже часто вежливое «нет»."
+explain.uk = "Пряме いいえ звучить грубо. Натомість: пошкодуйте (残念ですが), назвіть день і обірвіть фразу на ちょっと…… (日曜日は ちょっと……), за бажання дайте причину з から й завершіть словами また 今度 お願いします (запросіть іншим разом). Той, хто запрошує, відповідає だめですか (отже, не вийде?) і не наполягає. Саме запрошення: 一緒に いかがですか (не хочете приєднатися?). У розмові 行けたら 行く (якщо зможу, прийду) — теж часто ввічливе «ні»."
+explain.es = "Un いいえ seco suena brusco. En su lugar: lamentarlo (残念ですが), decir el día y dejar la frase en ちょっと…… (日曜日は ちょっと……), dar un motivo con から si quieres, y cerrar con また 今度 お願いします (invítame otra vez). Quien invita responde だめですか (¿entonces no puedes?) y no insiste. La invitación misma: 一緒に いかがですか (¿te apuntas?). En confianza, 行けたら 行く (si puedo, voy) también suele ser un «no» amable."
+example = [
+  { ja = "土[ど]曜[よう]日[び]にコンサートへ行[い]きます。一[いっ]緒[しょ]にいかがですか。", en = "I'm going to a concert on Saturday. Won't you join me?", ru = "В субботу я иду на концерт. Не хотите со мной?", uk = "У суботу я йду на концерт. Не хочете зі мною?", es = "El sábado voy a un concierto. ¿Te apuntas?" },
+  { ja = "土[ど]曜[よう]日[び]はちょっと……。", en = "Saturday is a bit difficult…", ru = "Суббота — не очень удобно…", uk = "Субота — не дуже зручно…", es = "El sábado me viene un poco mal…" },
+  { ja = "だめですか。", en = "So you can't?", ru = "Значит, не получится?", uk = "Отже, не вийде?", es = "¿Entonces no puedes?" },
+  { ja = "ええ、約[やく]束[そく]がありますから。また今[こん]度[ど]お願[ねが]いします。", en = "No, I'm meeting someone. Please ask me again some time.", ru = "Да, у меня встреча. Пригласите в другой раз.", uk = "Так, у мене зустріч. Запросіть іншим разом.", es = "No, he quedado con alguien. Invítame otro día." },
+]
+
+[[rule]]
+title = { en = "My family, your family: 夫 / ご主人, 妻 / 奥さん", ru = "Моя семья и чужая: 夫 / ご主人, 妻 / 奥さん", uk = "Моя родина й чужа: 夫 / ご主人, 妻 / 奥さん", es = "Mi familia, tu familia: 夫 / ご主人, 妻 / 奥さん" }
+explain.en = "About your own family you use plain words; about someone else's, polite ones. Husband: 夫 or 主人 (mine), ご主人 (yours, theirs). Wife: 妻 or 家内 (mine), 奥さん (yours). Child: 子ども (mine), お子さん (yours). It is the same split as 父 / お父さん."
+explain.ru = "О своей семье говорят простыми словами, о чужой — вежливыми. Муж: 夫 или 主人 (мой), ご主人 (ваш, чей-то). Жена: 妻 или 家内 (моя), 奥さん (ваша). Ребёнок: 子ども (мой), お子さん (ваш). То же деление, что 父 / お父さん."
+explain.uk = "Про свою родину кажуть простими словами, про чужу — ввічливими. Чоловік: 夫 або 主人 (мій), ご主人 (ваш, чийсь). Дружина: 妻 або 家内 (моя), 奥さん (ваша). Дитина: 子ども (моя), お子さん (ваша). Той самий поділ, що 父 / お父さん."
+explain.es = "De tu propia familia se habla con palabras sencillas; de la de otros, con palabras corteses. Marido: 夫 o 主人 (el mío), ご主人 (el suyo, el de otro). Esposa: 妻 o 家内 (la mía), 奥さん (la suya). Hijo: 子ども (el mío), お子さん (el suyo). Es la misma división que 父 / お父さん."
+table = { head = ["私[わたし]の", "～さんの"], rows = [
+  ["夫[おっと]・主[しゅ]人[じん]", "ご主[しゅ]人[じん]"],
+  ["妻[つま]・家[か]内[ない]", "奥[おく]さん"],
+  ["子[こ]ども", "お子[こ]さん"],
+  ["父[ちち]・母[はは]", "お父[とう]さん・お母[かあ]さん"],
+] }
+example = [
+  { ja = "夫[おっと]は会[かい]社[しゃ]員[いん]です。", en = "My husband is an office worker.", ru = "Мой муж — служащий компании.", uk = "Мій чоловік — службовець компанії.", es = "Mi marido trabaja en una empresa." },
+  { ja = "ご主[しゅ]人[じん]はお元[げん]気[き]ですか。", en = "How is your husband?", ru = "Как поживает ваш муж?", uk = "Як ваш чоловік?", es = "¿Qué tal su marido?" },
+  { ja = "田[た]中[なか]さんの奥[おく]さんは料[りょう]理[り]が上[じょう]手[ず]です。", en = "Mr Tanaka's wife is a good cook.", ru = "Жена Танаки хорошо готовит.", uk = "Дружина Танаки добре готує.", es = "La esposa del señor Tanaka cocina bien." },
+]
+
+[[exercise]]
+kind = "choice"
+ja = "私[わたし]は音[おん]楽[がく]＿好[す]きです。"
+options = ["が", "を", "で", "に"]
+answer = "が"
+en = "I like music."
+ru = "Я люблю музыку."
+uk = "Я люблю музику."
+es = "Me gusta la música."
+
+[[exercise]]
+kind = "choice"
+ja = "マリアさんは料[りょう]理[り]が＿です。"
+options = ["上[じょう]手[ず]", "上[じょう]手[ず]な", "下[へ]手[た]い"]
+answer = "上[じょう]手[ず]"
+en = "Maria is a good cook."
+ru = "Мария хорошо готовит."
+uk = "Марія добре готує."
+es = "María cocina bien."
+
+[[exercise]]
+kind = "reorder"
+parts = ["どんな", "スポーツが", "好[す]き", "ですか。"]
+en = "What sports do you like?"
+ru = "Какой спорт вы любите?"
+uk = "Який спорт ви любите?"
+es = "¿Qué deportes te gustan?"
+
+[[exercise]]
+kind = "choice"
+ja = "漢[かん]字[じ]は＿分[わ]かりません。"
+options = ["全[ぜん]然[ぜん]", "よく", "だいたい"]
+answer = "全[ぜん]然[ぜん]"
+en = "I don't understand kanji at all."
+ru = "Кандзи я совсем не понимаю."
+uk = "Кандзі я зовсім не розумію."
+es = "No entiendo nada de kanji."
+
+[[exercise]]
+kind = "choice"
+ja = "宿[しゅく]題[だい]が＿あります。"
+options = ["たくさん", "あまり", "全[ぜん]然[ぜん]"]
+answer = "たくさん"
+en = "I have a lot of homework."
+ru = "У меня много домашней работы."
+uk = "У мене багато домашнього завдання."
+es = "Tengo muchos deberes."
+
+[[exercise]]
+kind = "choice"
+ja = "時[じ]間[かん]がありません＿、新[しん]聞[ぶん]を読[よ]みません。"
+options = ["から", "が", "まで", "を"]
+answer = "から"
+en = "I don't read the paper because I have no time."
+ru = "Я не читаю газету, потому что нет времени."
+uk = "Я не читаю газету, бо немає часу."
+es = "No leo el periódico porque no tengo tiempo."
+
+[[exercise]]
+kind = "reorder"
+parts = ["どうして", "早[はや]く", "帰[かえ]りました", "か。"]
+en = "Why did you go home early?"
+ru = "Почему вы ушли домой рано?"
+uk = "Чому ви пішли додому рано?"
+es = "¿Por qué volviste pronto a casa?"
+
+[[exercise]]
+kind = "choice"
+ja = "日[にち]曜[よう]日[び]は＿……。"
+options = ["ちょっと", "とても", "よく"]
+answer = "ちょっと"
+en = "Sunday is a bit difficult…"
+ru = "Воскресенье — не очень удобно…"
+uk = "Неділя — не дуже зручно…"
+es = "El domingo me viene un poco mal…"
+
+[[exercise]]
+kind = "choice"
+ja = "＿はお元[げん]気[き]ですか。"
+options = ["ご主[しゅ]人[じん]", "夫[おっと]", "家[か]内[ない]"]
+answer = "ご主[しゅ]人[じん]"
+en = "How is your husband?"
+ru = "Как поживает ваш муж?"
+uk = "Як ваш чоловік?"
+es = "¿Qué tal su marido?"
+
+[[note]]
+date = 2026-12-14
+text = """
+～が　わかります
+～が　あります
+だいたい　　たいてい
+やくそく　　よてい
+また　今度　お願いします。
+　　できたら　できる
+　　行けたら　行く
+"""

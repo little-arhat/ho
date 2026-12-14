@@ -138,13 +138,6 @@ uk = "Танака (прізвище)"
 es = "Tanaka (apellido)"
 
 [[new]]
-ja = "カラオケ"
-en = "karaoke"
-ru = "караоке"
-uk = "караоке"
-es = "karaoke"
-
-[[new]]
 ja = "三[さん]時[じ]間[かん]"
 en = "three hours"
 ru = "три часа"
@@ -166,25 +159,11 @@ uk = "Японія"
 es = "Japón"
 
 [[new]]
-ja = "歌[うた]"
-en = "song"
-ru = "песня"
-uk = "пісня"
-es = "canción"
-
-[[new]]
 ja = "アニメ"
 en = "anime"
 ru = "аниме"
 uk = "аніме"
 es = "anime"
-
-[[new]]
-ja = "好[す]き"
-en = "liked, favourite"
-ru = "любимый, нравится"
-uk = "улюблений, подобається"
-es = "favorito, que gusta"
 
 [[new]]
 ja = "一[いっ]曲[きょく]"
@@ -215,25 +194,11 @@ uk = "четверо (ввічливо)"
 es = "cuatro personas (cortés)"
 
 [[new]]
-ja = "時[じ]間[かん]"
-en = "time"
-ru = "время"
-uk = "час"
-es = "tiempo"
-
-[[new]]
 ja = "フリータイム"
 en = "unlimited time (karaoke plan)"
 ru = "безлимит по времени (тариф караоке)"
 uk = "безліміт за часом (тариф караоке)"
 es = "tiempo libre (tarifa de karaoke)"
-
-[[new]]
-ja = "音[おん]楽[がく]"
-en = "music"
-ru = "музыка"
-uk = "музика"
-es = "música"
 
 [[new]]
 ja = "聴[き]きます"
