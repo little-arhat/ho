@@ -391,6 +391,8 @@ a.rd-tag:hover { border-color: var(--accent); color: var(--accent); }
 /* Kanji index filter, book numbers; drill controls */
 /* List pages (kanji, words): search, romaji, group filter */
 .ix-filter { flex-wrap: wrap; width: fit-content; margin: 8px 0 4px; }
+.ix-filter .ix-n { font-size: 10px; opacity: .6; }
+.ix-filter button.ix-none { opacity: .4; }
 .ix-tools { display: flex; gap: 8px; align-items: center; margin-top: 8px; max-width: 640px; }
 .ix-search { flex: 1; margin: 0; }
 .ix-ro { display: none; font: 500 11px var(--f-mono); color: var(--muted); }
