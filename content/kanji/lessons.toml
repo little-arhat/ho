@@ -46,11 +46,6 @@ readings = ["ギン"]
 meaning = { en = "silver", ru = "серебро", uk = "срібло", es = "plata" }
 
 [[kanji]]
-char = "行"
-readings = ["い-きます", "コウ", "ギョウ"]
-meaning = { en = "to go; line; bank (銀行)", ru = "идти; строка; банк (銀行)", uk = "іти; рядок; банк (銀行)", es = "ir; línea; banco (銀行)" }
-
-[[kanji]]
 char = "医"
 readings = ["イ"]
 meaning = { en = "medicine, doctor", ru = "медицина, врач", uk = "медицина, лікар", es = "medicina, médico" }
@@ -199,11 +194,6 @@ meaning = { en = "first (time); beginning", ru = "первый (раз); нач�
 char = "願"
 readings = ["ねが-います", "ガン"]
 meaning = { en = "to request, to wish", ru = "просить, желать", uk = "просити, бажати", es = "pedir, desear" }
-
-[[kanji]]
-char = "来"
-readings = ["き-ます", "ライ"]
-meaning = { en = "to come; next", ru = "приходить; следующий", uk = "приходити; наступний", es = "venir; siguiente" }
 
 [[kanji]]
 char = "自"
@@ -652,11 +642,6 @@ readings = ["あ-います", "ゴウ"]
 meaning = { en = "to fit, to match", ru = "подходить, совпадать", uk = "підходити, збігатися", es = "encajar, coincidir" }
 
 # Lesson 5
-
-[[kanji]]
-char = "帰"
-readings = ["かえ-ります", "キ"]
-meaning = { en = "to go home, to return", ru = "возвращаться домой", uk = "повертатися додому", es = "volver a casa, regresar" }
 
 [[kanji]]
 char = "歩"

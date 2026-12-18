@@ -1165,3 +1165,79 @@ example = { ja = "キムさんは力[ちから]が強[つよ]いです。", en =
 ja = "力[ちから]が強[つよ]い"
 tr = { en = "physically strong", ru = "сильный (физически)", uk = "сильний (фізично)", es = "fuerte (físicamente)" }
 example = { ja = "兄[あに]は力[ちから]が強[つよ]いです。", en = "My older brother is strong.", ru = "Мой старший брат сильный.", uk = "Мій старший брат сильний.", es = "Mi hermano mayor es fuerte." }
+
+[[kanji]]
+char = "行"
+number = 64
+level = 5
+readings = ["い-きます", "(おこな-います)", "コウ", "(ギョウ)"]
+meaning = { en = "go; carry out", ru = "идти; проводить", uk = "іти; проводити", es = "ir; realizar" }
+
+[[kanji.word]]
+ja = "行[い]きます"
+tr = { en = "go", ru = "идти, ехать", uk = "іти, їхати", es = "ir" }
+example = { ja = "あしたどこへ行[い]きますか。", en = "Where are you going tomorrow?", ru = "Куда ты завтра идёшь?", uk = "Куди ти завтра йдеш?", es = "¿Adónde vas mañana?" }
+
+[[kanji.word]]
+ja = "銀[ぎん]行[こう]"
+tr = { en = "bank", ru = "банк", uk = "банк", es = "banco" }
+example = { ja = "銀[ぎん]行[こう]へ行[い]きます。", en = "I'm going to the bank.", ru = "Я иду в банк.", uk = "Я йду в банк.", es = "Voy al banco." }
+
+[[kanji.word]]
+ja = "飛[ひ]行[こう]機[き]"
+tr = { en = "airplane", ru = "самолёт", uk = "літак", es = "avión" }
+example = { ja = "飛[ひ]行[こう]機[き]で大[おお]阪[さか]へ行[い]きます。", en = "I'm going to Osaka by plane.", ru = "Я лечу в Осаку на самолёте.", uk = "Я лечу до Осаки літаком.", es = "Voy a Osaka en avión." }
+
+[[kanji.word]]
+ja = "行[おこな]います"
+tr = { en = "hold, carry out (an event)", ru = "проводить (мероприятие)", uk = "проводити (захід)", es = "celebrar, realizar (un evento)" }
+example = { ja = "テストは山[やま]田[だ]先[せん]生[せい]が行[おこな]います。", en = "Professor Yamada will give the test.", ru = "Тест проводит Ямада-сэнсэй.", uk = "Тест проводить Ямада-сенсей.", es = "La profesora Yamada hará el examen." }
+
+[[kanji.word]]
+ja = "親[おや]孝[こう]行[こう]"
+tr = { en = "being a good son or daughter to one's parents", ru = "почтительность к родителям", uk = "шанобливість до батьків", es = "piedad filial, ser buen hijo" }
+example = { ja = "マリアさんは親[おや]孝[こう]行[こう]です。", en = "Maria is a good daughter to her parents.", ru = "Мария — заботливая дочь.", uk = "Марія — турботлива донька.", es = "María es una buena hija." }
+
+[[kanji]]
+char = "来"
+number = 65
+level = 5
+readings = ["き-ます", "(こ-ない)", "ライ"]
+meaning = { en = "come; next", ru = "приходить; следующий", uk = "приходити; наступний", es = "venir; próximo" }
+
+[[kanji.word]]
+ja = "来[き]ます"
+tr = { en = "come", ru = "приходить, приезжать", uk = "приходити, приїжджати", es = "venir" }
+example = { ja = "いつ日[に]本[ほん]へ来[き]ましたか。", en = "When did you come to Japan?", ru = "Когда вы приехали в Японию?", uk = "Коли ви приїхали до Японії?", es = "¿Cuándo viniste a Japón?" }
+
+[[kanji.word]]
+ja = "来[らい]日[にち]します"
+tr = { en = "come to Japan", ru = "приезжать в Японию", uk = "приїжджати до Японії", es = "venir a Japón" }
+example = { ja = "６月[がつ]に来[らい]日[にち]しました。", en = "I came to Japan in June.", ru = "Я приехал в Японию в июне.", uk = "Я приїхав до Японії в червні.", es = "Vine a Japón en junio." }
+
+[[kanji.word]]
+ja = "来[らい]週[しゅう]"
+tr = { en = "next week", ru = "на следующей неделе", uk = "наступного тижня", es = "la semana que viene" }
+example = { ja = "来[らい]週[しゅう]京[きょう]都[と]へ行[い]きます。", en = "I'm going to Kyoto next week.", ru = "На следующей неделе я еду в Киото.", uk = "Наступного тижня я їду до Кіото.", es = "La semana que viene voy a Kioto." }
+
+[[kanji]]
+char = "帰"
+number = 66
+level = 4
+readings = ["かえ-ります", "キ"]
+meaning = { en = "return, go home", ru = "возвращаться (домой)", uk = "повертатися (додому)", es = "volver, regresar a casa" }
+
+[[kanji.word]]
+ja = "帰[かえ]ります"
+tr = { en = "go home, go back", ru = "возвращаться", uk = "повертатися", es = "volver, regresar" }
+example = { ja = "いつ国[くに]へ帰[かえ]りますか。", en = "When are you going back to your country?", ru = "Когда вы возвращаетесь на родину?", uk = "Коли ви повертаєтеся на батьківщину?", es = "¿Cuándo vuelves a tu país?" }
+
+[[kanji.word]]
+ja = "帰[き]国[こく]します"
+tr = { en = "return to one's country", ru = "возвращаться на родину", uk = "повертатися на батьківщину", es = "volver a su país" }
+example = { ja = "来[らい]年[ねん]５月[がつ]に帰[き]国[こく]します。", en = "I'm going back to my country in May next year.", ru = "В мае следующего года я возвращаюсь на родину.", uk = "У травні наступного року я повертаюся на батьківщину.", es = "En mayo del año que viene vuelvo a mi país." }
+
+[[kanji.word]]
+ja = "お帰[かえ]りなさい"
+tr = { en = "welcome home (the answer to ただいま)", ru = "с возвращением (ответ на ただいま)", uk = "з поверненням (відповідь на ただいま)", es = "bienvenido a casa (respuesta a ただいま)" }
+example = { ja = "「ただいま。」「お帰[かえ]りなさい。」", en = "\"I'm home.\" \"Welcome back.\"", ru = "«Я дома!» — «С возвращением!»", uk = "«Я вдома!» — «З поверненням!»", es = "«¡Ya estoy en casa!» «¡Bienvenido!»" }
