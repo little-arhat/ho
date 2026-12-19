@@ -122,7 +122,7 @@ def load_snowballs(directory: Path, lessons: tuple[Lesson, ...]) -> tuple[Snowba
 
 
 def view(s: Snowball, clip: Callable[[str], str]) -> dict[str, Any]:
-    """A drill as the lesson page's JSON. `versions[m]` is our sentence after the
+    """A drill as the snowball page's JSON. `versions[m]` is our sentence after the
     steps in bitmask m, with what the page needs to show, say and compare it."""
     phrase = lambda p: {"ja": furigana.segments_json(p.ja), **by_lang(p.tr)}
     return {

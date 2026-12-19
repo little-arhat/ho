@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-from collections import Counter
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -69,6 +68,8 @@ SECTIONS = (
     Section("phrasebook", "phrasebook/", "Phrase book", "旅の言葉",
             "Phrases to say and to recognise, with casual forms and conjugation."),
     Section("katakana", "katakana/", "Katakana", "カタカナ", "Read loanwords and type them in romaji."),
+    Section("snowball", "snowball/", "Snowball", "雪だるま",
+            "Grow a sentence one question at a time: when, where, with whom."),
 )
 
 
@@ -99,12 +100,12 @@ def ruby(text: str) -> Markup:
 def pages(content: Content) -> tuple[Page, ...]:
     out = [
         Page("index.html", "home.html", "Home", "home"),
-        Page("lessons/index.html", "lessons.html", "Lessons", "lessons",
-             {"lessons": content.lessons, "snowball_count": Counter(s.lesson for s in content.snowballs)}),
+        Page("lessons/index.html", "lessons.html", "Lessons", "lessons", {"lessons": content.lessons}),
         Page("phrasebook/index.html", "phrasebook.html", "Phrase book", "phrasebook",
              data=phrasebook.view(content.phrasebook, clip_of(content), _texts_using(content))),
         Page("katakana/index.html", "katakana.html", "Katakana drill", "katakana",
              data=katakana.view(content.katakana)),
+        _snowball_page(content),
     ]
     numbers = [lesson.number for lesson in content.lessons]
     deck_of = {p.group: p.file for p in anki_packages(content) if p.group}
@@ -112,13 +113,10 @@ def pages(content: Content) -> tuple[Page, ...]:
         out.append(Page(
             f"lessons/{lesson.number:02d}/index.html", "lesson.html", f"{lesson.number}. {lesson.title.en}", "lessons",
             {"lesson": lesson,
-             "snowballs": [s for s in content.snowballs if s.lesson == lesson.number],
              "prev": numbers[i - 1] if i > 0 else None,
              "next": numbers[i + 1] if i + 1 < len(numbers) else None,
              "deck": deck_of[f"l{lesson.number}"]},
-            data={"exercises": lessons.exercises_view(lesson),
-                  "snowballs": [snowball.view(s, clip_of(content)) for s in content.snowballs
-                                if s.lesson == lesson.number]}))
+            data=lessons.exercises_view(lesson)))
     out.extend(_kanji_pages(content))
     out.append(_words_page(content))
     out.extend(_word_pages(content))
@@ -229,6 +227,15 @@ def clip_of(content: Content):
 
 def card_path(card: Card) -> str:
     return f"kanji/{ord(card.char):x}/index.html"
+
+
+def _snowball_page(content: Content) -> Page:
+    by_lesson = {n: [s for s in content.snowballs if s.lesson == n]
+                 for n in sorted({s.lesson for s in content.snowballs})}
+    titles = {lesson.number: lesson.title for lesson in content.lessons}
+    return Page("snowball/index.html", "snowball.html", "Snowball", "snowball",
+                {"groups": [(n, titles[n], drills) for n, drills in by_lesson.items()]},
+                data=[snowball.view(s, clip_of(content)) for drills in by_lesson.values() for s in drills])
 
 
 def _kanji_pages(content: Content) -> list[Page]:

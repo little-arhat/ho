@@ -6,8 +6,7 @@
 import { esc, ruby, translationSpans } from "./ruby.js";
 import { sayButton } from "./speech.js";
 
-const DRILLS = JSON.parse(document.getElementById("data").textContent).snowballs;
-const list = document.getElementById("snowball-list");
+const DRILLS = JSON.parse(document.getElementById("data").textContent);
 
 // Spaces and punctuation do not make two sentences different.
 const norm = (s) => s.replace(/[\s　。、，,．.？?！!]/g, "");
@@ -84,10 +83,4 @@ function drill(d, el) {
   restart();
 }
 
-DRILLS.forEach((d, n) => {
-  const el = document.createElement("div");
-  el.className = "exercise sb";
-  el.dataset.n = String(n + 1);
-  list.append(el);
-  drill(d, el);
-});
+DRILLS.forEach((d) => drill(d, document.getElementById(`sb-${d.id}`)));

@@ -1,7 +1,7 @@
 // Lesson exercises: pick the missing word, or put the words in order. Checked here, nothing saved.
 import { ruby, translationSpans } from "./ruby.js";
 
-const EXERCISES = JSON.parse(document.getElementById("data").textContent).exercises;
+const EXERCISES = JSON.parse(document.getElementById("data").textContent);
 const list = document.getElementById("exercise-list");
 
 const translation = (x) => `<div class="ex-tr">${translationSpans(x)}</div>`;
