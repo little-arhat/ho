@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from collections import Counter
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -98,7 +99,8 @@ def ruby(text: str) -> Markup:
 def pages(content: Content) -> tuple[Page, ...]:
     out = [
         Page("index.html", "home.html", "Home", "home"),
-        Page("lessons/index.html", "lessons.html", "Lessons", "lessons", {"lessons": content.lessons}),
+        Page("lessons/index.html", "lessons.html", "Lessons", "lessons",
+             {"lessons": content.lessons, "snowball_count": Counter(s.lesson for s in content.snowballs)}),
         Page("phrasebook/index.html", "phrasebook.html", "Phrase book", "phrasebook",
              data=phrasebook.view(content.phrasebook, clip_of(content), _texts_using(content))),
         Page("katakana/index.html", "katakana.html", "Katakana drill", "katakana",
