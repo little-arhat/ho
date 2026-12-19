@@ -15,6 +15,7 @@
   <ul class="toc">
     {% if lesson.rules %}<li><a href="#rules">Rules</a></li>{% endif %}
     {% if lesson.exercises %}<li><a href="#exercises">Exercises</a></li>{% endif %}
+    {% if snowballs %}<li><a href="#snowball">Snowball</a></li>{% endif %}
     {% if lesson.notes %}<li><a href="#notes">Teacher's notes</a></li>{% endif %}
     {% if lesson.vocab %}<li><a href="#vocab">Vocabulary</a></li>{% endif %}
   </ul>
@@ -56,6 +57,14 @@
 </section>
 {% endif %}
 
+{% if snowballs %}
+<section id="snowball">
+  <h2 class="sec">Snowball</h2>
+  <p class="sb-intro">Grow the sentence: answer each question by writing the whole longer sentence, new detail in front. Stuck? Show ours.</p>
+  <div id="snowball-list" class="exercises"></div>
+</section>
+{% endif %}
+
 {% if lesson.notes %}
 <section id="notes">
   <h2 class="sec">Teacher's notes</h2>
@@ -84,8 +93,7 @@
 {% endif %}
 {% endblock %}
 {% block scripts %}
-{% if lesson.exercises %}
-<script type="application/json" id="data">{{ data }}</script>
-<script type="module" src="{{ root }}static/js/lesson.js"></script>
-{% endif %}
+{% if lesson.exercises or snowballs %}<script type="application/json" id="data">{{ data }}</script>{% endif %}
+{% if lesson.exercises %}<script type="module" src="{{ root }}static/js/lesson.js"></script>{% endif %}
+{% if snowballs %}<script type="module" src="{{ root }}static/js/snowball.js"></script>{% endif %}
 {% endblock %}

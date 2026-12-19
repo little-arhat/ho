@@ -53,6 +53,10 @@ Then draw the picture: `uv run --env-file .env --group tools illustrate content/
 
 `content/scenes/<name>.toml` (lowercase name, no `lesson`): the same story + dialog format, in natural Japanese for a place, drawing on every lesson's words; everything else under `[[new]]` with 4 languages (the recurring cast too). Lines name the phrase-book phrases they say with `uses`; a scene is how a phrase-book section shows its phrases in context, so write one when a section has none, and add the phrases a scene needs to the phrase book when they are missing (the clinic scene brought the Health topic). Pitfalls the loader catches: a speaker is one token (女[おんな]の人[ひと], not three); jukujikun take whole-word furigana (今日[きょう], 大人[おとな], 風邪[かぜ]); a phrase fixed to a number (5階, 7時) needs exactly that number in the line. Write prices in digits (２８００|円[えん]). Keep signs, lettering and post boxes out of the picture prompt: `illustrate` rejects any text in the picture.
 
+## 3a'. Snowball drills (two per new lesson)
+
+`content/snowball/NN-name.toml`: a short `start` sentence ending in its verb, a `full` translation, and 2–4 `[[step]]`s, each a question (`ask`: いつ？ どこで？ 誰と？ 何で？ どうして？…) and our answer (`piece`: the words that go in front), all with `en`/`ru`/`uk`/`es`; the format is in `src/ho/snowball.py`. List the steps in sentence order, front to back: the page asks them in random order and shows our version as the start with the answered pieces in that order. So every combination of pieces must be a correct sentence: no piece may change the verb's tense or need another piece, and an adjective (L8: 白い) goes last, right before the noun the start begins with. Use the lesson's own particles and question words (L5 へ・で・と, L6 を・で, L7 で for tools・に for people, L8 どんな, L9 どうして…から). Words are held to lessons 1–NN like a reading text. Every version gets a clip (2^steps per drill): record after writing.
+
 ## 3b. Record the new lines (VOICEVOX)
 
 Every new Japanese line (vocab, examples, rules, reading texts) needs a clip, or it plays in the device voice:

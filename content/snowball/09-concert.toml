@@ -1,0 +1,11 @@
+lesson = 9
+start = { ja = "コンサート|へ|行[い]きません=行[い]きます|。", en = "I'm not going to the concert.", ru = "Я не пойду на концерт.", uk = "Я не піду на концерт.", es = "No voy al concierto." }
+full = { en = "I have plans with a friend, so I'm not going to the concert on Saturday.", ru = "У меня договорённость с другом, поэтому в субботу я на концерт не пойду.", uk = "У мене домовленість із другом, тому в суботу я на концерт не піду.", es = "He quedado con un amigo, así que el sábado no voy al concierto." }
+
+[[step]]
+ask = { ja = "どうして|？", en = "Why?", ru = "Почему?", uk = "Чому?", es = "¿Por qué?" }
+piece = { ja = "友[とも]達[だち]|と|約[やく]束[そく]|が|あります|から|、", en = "I have plans with a friend, so", ru = "у меня договорённость с другом, поэтому", uk = "у мене домовленість із другом, тому", es = "he quedado con un amigo, así que" }
+
+[[step]]
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = { ja = "土[ど]曜[よう]日[び]|は", en = "on Saturday", ru = "в субботу", uk = "у суботу", es = "el sábado" }

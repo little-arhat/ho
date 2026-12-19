@@ -1,0 +1,15 @@
+lesson = 6
+start = { ja = "魚[さかな]|を|食[た]べます|。", en = "I eat fish.", ru = "Я ем рыбу.", uk = "Я їм рибу.", es = "Como pescado." }
+full = { en = "On Sunday I eat fish at a restaurant with my family.", ru = "В воскресенье я ем рыбу в ресторане с семьёй.", uk = "У неділю я їм рибу в ресторані з родиною.", es = "El domingo como pescado en un restaurante con mi familia." }
+
+[[step]]
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = { ja = "日[にち]曜[よう]日[び]|に", en = "on Sunday", ru = "в воскресенье", uk = "у неділю", es = "el domingo" }
+
+[[step]]
+ask = { ja = "誰[だれ]|と|？", en = "Who with?", ru = "С кем?", uk = "З ким?", es = "¿Con quién?" }
+piece = { ja = "家[か]族[ぞく]|と", en = "with my family", ru = "с семьёй", uk = "з родиною", es = "con mi familia" }
+
+[[step]]
+ask = { ja = "どこ|で|？", en = "Where?", ru = "Где?", uk = "Де?", es = "¿Dónde?" }
+piece = { ja = "レストラン|で", en = "at a restaurant", ru = "в ресторане", uk = "у ресторані", es = "en un restaurante" }

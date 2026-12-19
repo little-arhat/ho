@@ -1,0 +1,15 @@
+lesson = 8
+start = { ja = "シャツ|を|買[か]いました=買[か]います|。", en = "I bought a shirt.", ru = "Я купила рубашку.", uk = "Я купила сорочку.", es = "Compré una camisa." }
+full = { en = "On Saturday I bought a white shirt at a second-hand shop.", ru = "В субботу я купила в секонд-хенде белую рубашку.", uk = "У суботу я купила в секонд-хенді білу сорочку.", es = "El sábado compré una camisa blanca en una tienda de segunda mano." }
+
+[[step]]
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = { ja = "土[ど]曜[よう]日[び]|に", en = "on Saturday", ru = "в субботу", uk = "у суботу", es = "el sábado" }
+
+[[step]]
+ask = { ja = "どこ|で|？", en = "Where?", ru = "Где?", uk = "Де?", es = "¿Dónde?" }
+piece = { ja = "古[ふる]着[ぎ]屋[や]|で", en = "at a second-hand shop", ru = "в секонд-хенде", uk = "у секонд-хенді", es = "en una tienda de segunda mano" }
+
+[[step]]
+ask = { ja = "どんな|シャツ|？", en = "What kind of shirt?", ru = "Какую рубашку?", uk = "Яку сорочку?", es = "¿Qué camisa?" }
+piece = { ja = "白[しろ]い", en = "white", ru = "белую", uk = "білу", es = "blanca" }

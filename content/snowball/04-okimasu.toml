@@ -1,0 +1,11 @@
+lesson = 4
+start = { ja = "七[しち]時[じ]|に|起[お]きます|。", en = "I get up at seven.", ru = "Я встаю в семь.", uk = "Я встаю о сьомій.", es = "Me levanto a las siete." }
+full = { en = "From Monday to Friday I get up at seven every morning.", ru = "С понедельника по пятницу я каждое утро встаю в семь.", uk = "З понеділка до п'ятниці я щоранку встаю о сьомій.", es = "De lunes a viernes me levanto todas las mañanas a las siete." }
+
+[[step]]
+ask = { ja = "何[なん]曜[よう]日[び]|から|何[なん]曜[よう]日[び]|まで|？", en = "From what day to what day?", ru = "С какого дня по какой?", uk = "З якого дня до якого?", es = "¿De qué día a qué día?" }
+piece = { ja = "月[げつ]曜[よう]日[び]|から|金[きん]曜[よう]日[び]|まで|、", en = "from Monday to Friday", ru = "с понедельника по пятницу", uk = "з понеділка до п'ятниці", es = "de lunes a viernes" }
+
+[[step]]
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = { ja = "毎[まい]朝[あさ]", en = "every morning", ru = "каждое утро", uk = "щоранку", es = "todas las mañanas" }

@@ -12,6 +12,9 @@ export function plainText(segments) {
   return segments.map((s) => s[0]).join("");
 }
 
+// Translations inline, one span per language, as the tr() template macro writes them; CSS shows the selected ones.
+export const translationSpans = (t) => LANGS.map((l) => `<span class="tl tr-${l}" data-l="${l.toUpperCase()}">${esc(t[l])}</span>`).join("");
+
 // Translations as a definition list; CSS shows only the selected languages.
 export function translations(t) {
   return `<dl class="tr">${LANGS.filter((l) => t[l]).map((l) => `<dt class="tr-${l}">${l.toUpperCase()}</dt><dd class="tr-${l}">${esc(t[l])}</dd>`).join("")}</dl>`;

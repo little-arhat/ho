@@ -1,0 +1,11 @@
+lesson = 7
+start = { ja = "花[はな]|を|もらいました=もらいます|。", en = "I got flowers.", ru = "Мне подарили цветы.", uk = "Мені подарували квіти.", es = "Me regalaron flores." }
+full = { en = "On my birthday a friend gave me flowers.", ru = "На день рождения друг подарил мне цветы.", uk = "На день народження друг подарував мені квіти.", es = "En mi cumpleaños un amigo me regaló flores." }
+
+[[step]]
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = { ja = "誕[たん]生[じょう]日[び]|に", en = "on my birthday", ru = "на день рождения", uk = "на день народження", es = "en mi cumpleaños" }
+
+[[step]]
+ask = { ja = "誰[だれ]|に|？", en = "From whom?", ru = "От кого?", uk = "Від кого?", es = "¿De quién?" }
+piece = { ja = "友[とも]達[だち]|に", en = "from a friend", ru = "от друга", uk = "від друга", es = "de un amigo" }

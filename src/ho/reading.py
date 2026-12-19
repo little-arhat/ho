@@ -4,16 +4,9 @@ A text is `content/reading/<id>.toml`, plus `<id>.jpg`, its illustration,
 once `illustrate` has drawn it (a text without one still ships).
 Each text tells one scene twice: as a story (`[[prose]]` paragraphs) and as
 a conversation (`[[dialog]]` lines, each with its `speaker`).
-Japanese is written pre-segmented: tokens joined by "|", each in furigana
-notation. A token links to a word so the reader can tap it:
-
-    私[わたし]|は|デパート|へ|行[い]きました=行[い]きます|。
-
-`surface=word` names the dictionary form when the surface is inflected.
-Every token with kanji or katakana must be a vocabulary word of the text's
-lesson or an earlier one, or a word the text declares under [[new]]. Tokens
-written only in hiragana (particles, endings) need not link; if one matches
-a word, it links anyway. A speaker is one token and must be a word.
+Japanese is written pre-segmented and linked to the vocabulary of the
+text's lesson and the earlier ones (see `ho.linking`). A speaker is one
+token and must be a word.
 
 A text's `lessons` are the ones it draws from: its own, and every lesson
 whose words it uses.
@@ -50,28 +43,15 @@ from typing import Any
 
 from ho import furigana
 from ho.errors import ContentError
-from ho.fields import LANGS, Text, by_lang, check_keys, japanese, translations
+from ho.fields import LANGS, Text, by_lang, check_keys, translations
 from ho.kanji import kanji_in
-from ho.lessons import Lesson, word_key
+from ho.lessons import Lesson
+from ho.linking import Linker, Token, Word, new_words, vocabulary
 from ho.phrasebook import Phrase, appears_in
 
 _ID = re.compile(r"\d\d-[a-z0-9-]+")
 _SCENE_ID = re.compile(r"[a-z][a-z0-9-]*")
-_NEEDS_LINK = re.compile(f"[{furigana.KANJI}ァ-ヺー]")
 MIN_QUESTIONS = 3
-
-
-@dataclass(frozen=True)
-class Word:
-    ja: str
-    tr: Text
-    lesson: int | None  # None: new in this text
-
-
-@dataclass(frozen=True)
-class Token:
-    ja: str
-    word: int | None  # index into Reading.words
 
 
 @dataclass(frozen=True)
@@ -125,52 +105,6 @@ class Reading:
     image: Path | None  # the illustration, once it has been drawn
 
 
-def _vocabulary(lessons: tuple[Lesson, ...], upto: int) -> dict[str, Word]:
-    out: dict[str, Word] = {}
-    for lesson in lessons:
-        if lesson.number > upto:
-            continue
-        for w in lesson.vocab:
-            out.setdefault(word_key(w.furigana), Word(w.furigana, w.tr, lesson.number))
-    return out
-
-
-def _new_words(rows: list[dict[str, Any]], where: str) -> dict[str, Word]:
-    out = {}
-    for i, row in enumerate(rows):
-        w = f"{where} new #{i + 1}"
-        check_keys(row, {"ja", *LANGS}, set(), w)
-        out[word_key(japanese(row["ja"], w))] = Word(row["ja"], translations({k: row[k] for k in LANGS}, w), None)
-    return out
-
-
-class _Linker:
-    """Resolves tokens to words, collecting the words in order of first use."""
-
-    def __init__(self, lookup: dict[str, Word], scope: str):
-        self.lookup = lookup
-        self.scope = scope  # what the known words are, for errors: "lessons 1–5"
-        self.index: dict[str, int] = {}
-        self.words: list[Word] = []
-
-    def token(self, raw: str, where: str, *, must_link: bool = False) -> Token:
-        surface, _, target = raw.partition("=")
-        japanese(surface, where)
-        key = word_key(japanese(target, where) if target else surface)
-        word = self.lookup.get(key)
-        if word is None and (must_link or target or _NEEDS_LINK.search(furigana.plain(surface))):
-            raise ContentError(f"{where}: {key!r} is not a word of {self.scope}; declare it under [[new]]")
-        if word is None:
-            return Token(surface, None)
-        if key not in self.index:
-            self.index[key] = len(self.words)
-            self.words.append(word)
-        return Token(surface, self.index[key])
-
-    def tokens(self, ja: str, where: str) -> tuple[Token, ...]:
-        return tuple(self.token(raw, where) for raw in ja.split("|"))
-
-
 def _rows(data: dict[str, Any], key: str, where: str) -> list[dict[str, Any]]:
     rows = data[key]
     if not isinstance(rows, list) or not rows:
@@ -209,7 +143,7 @@ def _source(row: dict[str, Any], sizes: dict[str, int], where: str) -> dict[str,
     return out
 
 
-def _question(row: dict[str, Any], link: _Linker, sizes: dict[str, int], where: str) -> Question:
+def _question(row: dict[str, Any], link: Linker, sizes: dict[str, int], where: str) -> Question:
     check_keys(row, {"ja", "choices", "answer", "source", *LANGS}, set(), where)
     choices = row["choices"]
     if not isinstance(choices, list) or not 2 <= len(choices) <= 4 or len(set(choices)) != len(choices):
@@ -225,11 +159,8 @@ def _question(row: dict[str, Any], link: _Linker, sizes: dict[str, int], where: 
 def _text(path: Path, data: dict[str, Any], lesson: int | None, known: dict[str, Word], scope: str,
           phrases: Mapping[str, tuple[Phrase, ...]]) -> Reading:
     where = str(path)
-    new = _new_words(data.get("new", []), where)
-    clash = sorted(set(new) & set(known))
-    if clash:
-        raise ContentError(f"{where}: declared new but already in the vocabulary: {', '.join(clash)}")
-    link = _Linker({**known, **new}, scope)
+    new = new_words(data.get("new", []), known, where)
+    link = Linker({**known, **new}, scope)
     prose = []
     for i, row in enumerate(_rows(data, "prose", where)):
         w = f"{where} prose #{i + 1}"
@@ -247,9 +178,7 @@ def _text(path: Path, data: dict[str, Any], lesson: int | None, known: dict[str,
     sizes = {"prose": len(prose), "dialog": len(dialog)}
     questions = tuple(_question(row, link, sizes, f"{where} question #{i + 1}")
                       for i, row in enumerate(data.get("question", [])))
-    unused = sorted(set(new) - set(link.index))
-    if unused:
-        raise ContentError(f"{where}: new words never used: {', '.join(unused)}")
+    link.check_all_used(new, where)
     drawn = ({lesson} if lesson is not None else set()) | {w.lesson for w in link.words if w.lesson is not None}
     image = path.with_suffix(".jpg")
     return Reading(path.stem, lesson, tuple(sorted(drawn)), translations(data["title"], f"{where} title"),
@@ -268,7 +197,7 @@ def load_reading(path: Path, lessons: tuple[Lesson, ...], phrases: Mapping[str, 
     lesson = data["lesson"]
     if f"{lesson:02d}" != path.stem[:2] or lesson not in {x.number for x in lessons}:
         raise ContentError(f"{where}: lesson {lesson} must exist and match the file name")
-    return _text(path, data, lesson, _vocabulary(lessons, lesson), f"lessons 1–{lesson}", phrases)
+    return _text(path, data, lesson, vocabulary(lessons, lesson), f"lessons 1–{lesson}", phrases)
 
 
 def load_scene(path: Path, lessons: tuple[Lesson, ...], phrases: Mapping[str, tuple[Phrase, ...]]) -> Reading:
@@ -278,7 +207,7 @@ def load_scene(path: Path, lessons: tuple[Lesson, ...], phrases: Mapping[str, tu
     data = tomllib.loads(path.read_text(encoding="utf-8"))
     check_keys(data, {"title", "scene", "prose", "dialog"}, {"new"}, where)
     last = max(x.number for x in lessons)
-    return _text(path, data, None, _vocabulary(lessons, last), f"lessons 1–{last}", phrases)
+    return _text(path, data, None, vocabulary(lessons, last), f"lessons 1–{last}", phrases)
 
 
 def load_readings(directory: Path, lessons: tuple[Lesson, ...],

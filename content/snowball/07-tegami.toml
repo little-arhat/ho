@@ -1,0 +1,22 @@
+lesson = 7
+start = { ja = "手[て]紙[がみ]|を|書[か]きます|。", en = "I write a letter.", ru = "Я пишу письмо.", uk = "Я пишу листа.", es = "Escribo una carta." }
+full = { en = "I write a letter to my mother in Japanese with a ballpoint pen.", ru = "Я пишу маме письмо по-японски шариковой ручкой.", uk = "Я пишу мамі листа японською кульковою ручкою.", es = "Le escribo una carta a mi madre en japonés con bolígrafo." }
+
+[[step]]
+ask = { ja = "何[なに]|で|？", en = "With what?", ru = "Чем?", uk = "Чим?", es = "¿Con qué?" }
+piece = { ja = "ボールペン|で", en = "with a ballpoint pen", ru = "шариковой ручкой", uk = "кульковою ручкою", es = "con bolígrafo" }
+
+[[step]]
+ask = { ja = "何[なん]語[ご]|で|？", en = "In what language?", ru = "На каком языке?", uk = "Якою мовою?", es = "¿En qué idioma?" }
+piece = { ja = "日[に]本[ほん]語[ご]|で", en = "in Japanese", ru = "по-японски", uk = "японською", es = "en japonés" }
+
+[[step]]
+ask = { ja = "誰[だれ]|に|？", en = "To whom?", ru = "Кому?", uk = "Кому?", es = "¿A quién?" }
+piece = { ja = "母[はは]|に", en = "to my mother", ru = "маме", uk = "мамі", es = "a mi madre" }
+
+[[new]]
+ja = "何[なん]語[ご]"
+en = "what language"
+ru = "какой язык"
+uk = "яка мова"
+es = "qué idioma"

@@ -1,0 +1,15 @@
+lesson = 9
+start = { ja = "日[に]本[ほん]語[ご]|を|勉[べん]強[きょう]します|。", en = "I study Japanese.", ru = "Я учу японский.", uk = "Я вчу японську.", es = "Estudio japonés." }
+full = { en = "I like kabuki, so every evening I study Japanese at the library.", ru = "Я люблю кабуки, поэтому каждый вечер учу японский в библиотеке.", uk = "Я люблю кабукі, тому щовечора вчу японську в бібліотеці.", es = "Me gusta el kabuki, así que todas las noches estudio japonés en la biblioteca." }
+
+[[step]]
+ask = { ja = "どうして|？", en = "Why?", ru = "Почему?", uk = "Чому?", es = "¿Por qué?" }
+piece = { ja = "歌[か]舞[ぶ]伎[き]|が|好[す]き|です|から|、", en = "I like kabuki, so", ru = "я люблю кабуки, поэтому", uk = "я люблю кабукі, тому", es = "me gusta el kabuki, así que" }
+
+[[step]]
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = { ja = "毎[まい]晩[ばん]", en = "every evening", ru = "каждый вечер", uk = "щовечора", es = "todas las noches" }
+
+[[step]]
+ask = { ja = "どこ|で|？", en = "Where?", ru = "Где?", uk = "Де?", es = "¿Dónde?" }
+piece = { ja = "図[と]書[しょ]館[かん]|で", en = "at the library", ru = "в библиотеке", uk = "у бібліотеці", es = "en la biblioteca" }

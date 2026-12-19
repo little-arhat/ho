@@ -22,6 +22,7 @@ from ho import (
     pos,
     reading,
     romaji,
+    snowball,
     words,
 )
 from ho.fields import LANGS
@@ -30,6 +31,7 @@ from ho.katakana import Word
 from ho.lessons import Lesson
 from ho.phrasebook import Phrasebook
 from ho.reading import Reading
+from ho.snowball import Snowball
 from ho.words import Topic
 
 
@@ -41,6 +43,7 @@ class Content:
     kanji: tuple[Card, ...]
     strokes: dict[str, tuple[str, ...]]  # KanjiVG stroke paths for every card
     readings: tuple[Reading, ...]
+    snowballs: tuple[Snowball, ...]
     topics: tuple[Topic, ...]  # the book's reference word lists
     clips: frozenset[str]  # recorded lines (audio.key) found in audio_dir
     audio_dir: Path
@@ -107,10 +110,13 @@ def pages(content: Content) -> tuple[Page, ...]:
         out.append(Page(
             f"lessons/{lesson.number:02d}/index.html", "lesson.html", f"{lesson.number}. {lesson.title.en}", "lessons",
             {"lesson": lesson,
+             "snowballs": [s for s in content.snowballs if s.lesson == lesson.number],
              "prev": numbers[i - 1] if i > 0 else None,
              "next": numbers[i + 1] if i + 1 < len(numbers) else None,
              "deck": deck_of[f"l{lesson.number}"]},
-            data=lessons.exercises_view(lesson)))
+            data={"exercises": lessons.exercises_view(lesson),
+                  "snowballs": [snowball.view(s, clip_of(content)) for s in content.snowballs
+                                if s.lesson == lesson.number]}))
     out.extend(_kanji_pages(content))
     out.append(_words_page(content))
     out.extend(_word_pages(content))
@@ -203,6 +209,8 @@ def spoken_texts(content: Content) -> list[str]:
         out += [x for w in card.words for x in (w.ja, w.example.ja)]
     for r in content.readings:
         out += [x.ja for x in (*r.prose, *r.dialog, *r.questions)]
+    for s in content.snowballs:
+        out += snowball.versions(s)
     out += [x for g in word_groups(content) for e in g.entries for x in (e.ja, e.example.ja if e.example else "")]
     for p in content.phrasebook.phrases:
         out += [p.ja, *(a.ja for a in p.answers + p.examples)]

@@ -1,0 +1,15 @@
+lesson = 5
+start = { ja = "家[うち]|へ|帰[かえ]ります|。", en = "I go home.", ru = "Я иду домой.", uk = "Я йду додому.", es = "Vuelvo a casa." }
+full = { en = "At nine I walk home alone.", ru = "В девять я иду домой один пешком.", uk = "О дев'ятій я йду додому сам пішки.", es = "A las nueve vuelvo a casa solo, a pie." }
+
+[[step]]
+ask = { ja = "何[なん]時[じ]|に|？", en = "What time?", ru = "Во сколько?", uk = "О котрій?", es = "¿A qué hora?" }
+piece = { ja = "九[く]時[じ]|に", en = "at nine", ru = "в девять", uk = "о дев'ятій", es = "a las nueve" }
+
+[[step]]
+ask = { ja = "誰[だれ]|と|？", en = "Who with?", ru = "С кем?", uk = "З ким?", es = "¿Con quién?" }
+piece = { ja = "一[ひと]人[り]で", en = "alone", ru = "один", uk = "сам", es = "solo" }
+
+[[step]]
+ask = { ja = "何[なん]|で|？", en = "How? (by what)", ru = "На чём?", uk = "Чим? (на чому)", es = "¿En qué?" }
+piece = { ja = "歩[ある]いて", en = "on foot", ru = "пешком", uk = "пішки", es = "a pie" }

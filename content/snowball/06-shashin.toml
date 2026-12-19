@@ -1,0 +1,15 @@
+lesson = 6
+start = { ja = "写[しゃ]真[しん]|を|撮[と]ります|。", en = "I take photos.", ru = "Я фотографирую.", uk = "Я фотографую.", es = "Hago fotos." }
+full = { en = "Every morning I take photos in the garden by myself.", ru = "Каждое утро я один фотографирую в саду.", uk = "Щоранку я сам фотографую в саду.", es = "Todas las mañanas hago fotos en el jardín yo solo." }
+
+[[step]]
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = { ja = "毎[まい]朝[あさ]", en = "every morning", ru = "каждое утро", uk = "щоранку", es = "todas las mañanas" }
+
+[[step]]
+ask = { ja = "誰[だれ]|と|？", en = "Who with?", ru = "С кем?", uk = "З ким?", es = "¿Con quién?" }
+piece = { ja = "一[ひと]人[り]で", en = "by myself", ru = "один", uk = "сам", es = "yo solo" }
+
+[[step]]
+ask = { ja = "どこ|で|？", en = "Where?", ru = "Где?", uk = "Де?", es = "¿Dónde?" }
+piece = { ja = "庭[にわ]|で", en = "in the garden", ru = "в саду", uk = "у саду", es = "en el jardín" }

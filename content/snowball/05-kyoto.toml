@@ -1,0 +1,22 @@
+lesson = 5
+start = { ja = "京[きょう]都[と]|へ|行[い]きます|。", en = "I'm going to Kyoto.", ru = "Я еду в Киото.", uk = "Я їду до Кіото.", es = "Voy a Kioto." }
+full = { en = "Next Saturday I'm going to Kyoto by shinkansen with a friend.", ru = "В следующую субботу я еду с другом в Киото на синкансэне.", uk = "Наступної суботи я їду з другом до Кіото сінкансеном.", es = "El sábado que viene voy a Kioto en shinkansen con un amigo." }
+
+[[step]]
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = { ja = "来[らい]週[しゅう]|の|土[ど]曜[よう]日[び]|に", en = "next Saturday", ru = "в следующую субботу", uk = "наступної суботи", es = "el sábado que viene" }
+
+[[step]]
+ask = { ja = "誰[だれ]|と|？", en = "Who with?", ru = "С кем?", uk = "З ким?", es = "¿Con quién?" }
+piece = { ja = "友[とも]達[だち]|と", en = "with a friend", ru = "с другом", uk = "з другом", es = "con un amigo" }
+
+[[step]]
+ask = { ja = "何[なん]|で|？", en = "How? (by what)", ru = "На чём?", uk = "Чим? (на чому)", es = "¿En qué?" }
+piece = { ja = "新[しん]幹[かん]線[せん]|で", en = "by shinkansen", ru = "на синкансэне", uk = "сінкансеном", es = "en shinkansen" }
+
+[[new]]
+ja = "京[きょう]都[と]"
+en = "Kyoto"
+ru = "Киото"
+uk = "Кіото"
+es = "Kioto"

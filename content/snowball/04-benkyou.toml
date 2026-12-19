@@ -1,0 +1,22 @@
+lesson = 4
+start = { ja = "勉[べん]強[きょう]します|。", en = "I study.", ru = "Я занимаюсь.", uk = "Я навчаюся.", es = "Estudio." }
+full = { en = "Every evening I study from eight to ten.", ru = "Каждый вечер я занимаюсь с восьми до десяти.", uk = "Щовечора я навчаюся з восьмої до десятої.", es = "Todas las noches estudio de ocho a diez." }
+
+[[step]]
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = { ja = "毎[まい]晩[ばん]", en = "every evening", ru = "каждый вечер", uk = "щовечора", es = "todas las noches" }
+
+[[step]]
+ask = { ja = "何[なん]時[じ]|から|？", en = "From what time?", ru = "С какого часа?", uk = "З котрої години?", es = "¿Desde qué hora?" }
+piece = { ja = "八[はち]時[じ]=時[じ]|から", en = "from eight", ru = "с восьми", uk = "з восьмої", es = "desde las ocho" }
+
+[[step]]
+ask = { ja = "何[なん]時[じ]|まで|？", en = "Until what time?", ru = "До какого часа?", uk = "До котрої години?", es = "¿Hasta qué hora?" }
+piece = { ja = "十[じゅう]時[じ]=時[じ]|まで", en = "until ten", ru = "до десяти", uk = "до десятої", es = "hasta las diez" }
+
+[[new]]
+ja = "時[じ]"
+en = "… o'clock"
+ru = "… час(ов)"
+uk = "… година"
+es = "las … (hora)"

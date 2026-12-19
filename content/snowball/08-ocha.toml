@@ -1,0 +1,22 @@
+lesson = 8
+start = { ja = "お茶[ちゃ]|を|飲[の]みます|。", en = "I drink tea.", ru = "Я пью чай.", uk = "Я п'ю чай.", es = "Tomo té." }
+full = { en = "In winter I drink hot tea at a quiet restaurant.", ru = "Зимой я пью горячий чай в тихом ресторане.", uk = "Узимку я п'ю гарячий чай у тихому ресторані.", es = "En invierno tomo té caliente en un restaurante tranquilo." }
+
+[[step]]
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = { ja = "冬[ふゆ]|に", en = "in winter", ru = "зимой", uk = "узимку", es = "en invierno" }
+
+[[step]]
+ask = { ja = "どこ|で|？", en = "Where?", ru = "Где?", uk = "Де?", es = "¿Dónde?" }
+piece = { ja = "静[しず]か|な|レストラン|で", en = "at a quiet restaurant", ru = "в тихом ресторане", uk = "у тихому ресторані", es = "en un restaurante tranquilo" }
+
+[[step]]
+ask = { ja = "どんな|お茶[ちゃ]|？", en = "What kind of tea?", ru = "Какой чай?", uk = "Який чай?", es = "¿Qué té?" }
+piece = { ja = "温[あたた]かい", en = "hot", ru = "горячий", uk = "гарячий", es = "caliente" }
+
+[[new]]
+ja = "冬[ふゆ]"
+en = "winter"
+ru = "зима"
+uk = "зима"
+es = "invierno"

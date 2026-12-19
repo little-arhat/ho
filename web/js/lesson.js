@@ -1,11 +1,10 @@
 // Lesson exercises: pick the missing word, or put the words in order. Checked here, nothing saved.
-import { LANGS } from "./prefs.js";
-import { esc, ruby } from "./ruby.js";
+import { ruby, translationSpans } from "./ruby.js";
 
-const EXERCISES = JSON.parse(document.getElementById("data").textContent);
+const EXERCISES = JSON.parse(document.getElementById("data").textContent).exercises;
 const list = document.getElementById("exercise-list");
 
-const translation = (x) => `<div class="ex-tr">${LANGS.map((l) => `<span class="tl tr-${l}" data-l="${l.toUpperCase()}">${esc(x[l])}</span>`).join("")}</div>`;
+const translation = (x) => `<div class="ex-tr">${translationSpans(x)}</div>`;
 const plain = (segs) => segs.map((s) => s[0]).join("");
 
 function shuffled(n) {
