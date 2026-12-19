@@ -3,7 +3,7 @@ title = { en = "At the department store", ru = "В универмаге", uk = "
 scene = "Inside a bright Japanese department store: a shop assistant in a neat uniform shows a customer a rack of silk neckties; escalators in the background."
 
 [[prose]]
-ja = "ここ|は|デパート|です|。|靴[くつ]|の|売[う]り場[ば]|は|三[さん]階[がい]|です|。|紳[しん]士[し]服[ふく]|も|三[さん]階[がい]|です|。"
+ja = "ここ|は|デパート|です|。|受[うけ]付[つけ]|は|一[いっ]階[かい]|です|。|靴[くつ]|の|売[う]り場[ば]|は|三[さん]階[がい]|です|。|紳[しん]士[し]服[ふく]|も|三[さん]階[がい]|です|。"
 en = "This is a department store. The shoe department is on the 3rd floor. Men's wear is on the 3rd floor too."
 ru = "Это универмаг. Отдел обуви — на третьем этаже. Мужская одежда тоже на третьем."
 uk = "Це універмаг. Відділ взуття — на третьому поверсі. Чоловічий одяг теж на третьому."
@@ -17,19 +17,26 @@ uk = "Дитячий одяг — на п'ятому поверсі. Іграш�
 es = "La ropa infantil está en la quinta planta. Los juguetes también. En la azotea hay una zona de juegos."
 
 [[prose]]
-ja = "食[しょく]料[りょう]品[ひん]|は|地[ち]下[か]一[いっ]階[かい]|です|。|駐[ちゅう]車[しゃ]場[じょう]|は|地[ち]下[か]二[に]階[かい]|です|。"
+ja = "食[しょく]料[りょう]品[ひん]|は|地[ち]下[か]一[いっ]階[かい]|です|。|駐[ちゅう]車[しゃ]場[じょう]|は|地[ち]下[か]二[に]階[かい]|です|。|エレベーター|は|あそこ|です|。"
 en = "Food is on the first basement floor. The car park is on the second basement floor."
 ru = "Продукты — на первом подземном этаже. Парковка — на втором подземном."
 uk = "Продукти — на першому підземному поверсі. Паркінг — на другому підземному."
 es = "La alimentación está en el primer sótano. El aparcamiento, en el segundo sótano."
 
 [[prose]]
-ja = "この|ネクタイ|は|いくら|です|か|。|３，０００円[えん]=円[えん]|です|。|イタリア|の|ネクタイ|です|。|じゃ|、|これ|を|ください。"
-uses = ["これをください"]
-en = "How much is this tie? It's 3,000 yen. It's an Italian tie. Then I'll take this one."
-ru = "Сколько стоит этот галстук? 3000 иен. Итальянский галстук. Тогда возьму его."
-uk = "Скільки коштує ця краватка? 3000 єн. Італійська краватка. Тоді візьму її."
-es = "¿Cuánto cuesta esta corbata? 3.000 yenes. Es una corbata italiana. Entonces me llevo esta."
+ja = "この|ネクタイ|は|いくら|です|か|。|３，０００円[えん]=円[えん]|です|。|イタリア|の|ネクタイ|です|。|あの|ネクタイ|は|スイス|の|です|。|８，０００円[えん]=円[えん]|です|。"
+en = "How much is this tie? It's 3,000 yen. It's an Italian tie. That tie over there is Swiss. It's 8,000 yen."
+ru = "Сколько стоит этот галстук? 3000 иен. Итальянский галстук. А вон тот — швейцарский. 8000 иен."
+uk = "Скільки коштує ця краватка? 3000 єн. Італійська краватка. А он та — швейцарська. 8000 єн."
+es = "¿Cuánto cuesta esta corbata? 3.000 yenes. Es una corbata italiana. Aquella es suiza. Cuesta 8.000 yenes."
+
+[[prose]]
+ja = "スイス|の|ネクタイ|は|ちょっと|…|。|じゃ|、|これ|を|ください。"
+uses = ["ちょっと…", "これをください"]
+en = "The Swiss tie is a bit… Then I'll take this one."
+ru = "Швейцарский — как-то… Тогда возьму этот."
+uk = "Швейцарська — якось… Тоді візьму цю."
+es = "La suiza es un poco… Entonces me llevo esta."
 
 [[dialog]]
 speaker = "マリア"
@@ -97,6 +104,31 @@ es = "3.000 yenes."
 
 [[dialog]]
 speaker = "マリア"
+ja = "あの|ネクタイ|は|どこ|の|です|か|。"
+en = "Where is that tie from?"
+ru = "А вон тот галстук откуда?"
+uk = "А он та краватка звідки?"
+es = "¿Y aquella corbata de dónde es?"
+
+[[dialog]]
+speaker = "店[てん]員[いん]"
+ja = "スイス|の|ネクタイ|でございます。|８，０００円[えん]=円[えん]|でございます。"
+en = "It's a Swiss tie. It's 8,000 yen."
+ru = "Это швейцарский галстук. 8000 иен."
+uk = "Це швейцарська краватка. 8000 єн."
+es = "Es una corbata suiza. Cuesta 8.000 yenes."
+
+[[dialog]]
+speaker = "マリア"
+ja = "８，０００円[えん]=円[えん]|です|か|。|ちょっと|…"
+uses = ["ちょっと…"]
+en = "8,000 yen? That's a bit…"
+ru = "8000 иен? Как-то…"
+uk = "8000 єн? Якось…"
+es = "¿8.000 yenes? Es un poco…"
+
+[[dialog]]
+speaker = "マリア"
 ja = "じゃ|、|これ|を|ください。"
 uses = ["これをください"]
 en = "Then I'll take this one."
@@ -145,7 +177,7 @@ uk = "Скільки коштує краватка?"
 es = "¿Cuánto cuesta la corbata?"
 
 [[question]]
-ja = "ネクタイ|は|どこ|の|です|か|。"
+ja = "この|ネクタイ|は|どこ|の|です|か|。"
 choices = ["イタリア", "スイス"]
 answer = "イタリア"
 source = { prose = [4], dialog = [6] }
@@ -153,6 +185,16 @@ en = "Where is the tie from?"
 ru = "Откуда галстук?"
 uk = "Звідки краватка?"
 es = "¿De dónde es la corbata?"
+
+[[question]]
+ja = "スイス|の|ネクタイ|は|いくら|です|か|。"
+choices = ["３，０００|円[えん]", "５，０００|円[えん]", "８，０００|円[えん]"]
+answer = "８，０００|円[えん]"
+source = { prose = [4], dialog = [10] }
+en = "How much is the Swiss tie?"
+ru = "Сколько стоит швейцарский галстук?"
+uk = "Скільки коштує швейцарська краватка?"
+es = "¿Cuánto cuesta la corbata suiza?"
 
 [[new]]
 ja = "マリア"

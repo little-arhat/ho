@@ -38,18 +38,32 @@ uk = "Танака погано знається на музиці. І спів�
 es = "Tanaka no entiende mucho de música. Y canta mal. Pero le gusta el karaoke."
 
 [[prose]]
-ja = "マリア|さん|は|野[や]球[きゅう]|が|全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります|。|田[た]中[なか]|さん|は|マリア|さん|に|野[や]球[きゅう]|を|教[おし]えました=教[おし]えます|。"
-en = "Maria doesn't understand baseball at all. Tanaka explained baseball to her."
-ru = "Мария совсем не понимает бейсбол. Танака объяснил ей правила."
-uk = "Марія зовсім не розуміє бейсбол. Танака пояснив їй правила."
-es = "María no entiende nada de béisbol. Tanaka se lo explicó."
+ja = "マリア|さん|は|野[や]球[きゅう]|が|全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります|。|田[た]中[なか]|さん|は|マリア|さん|に|野[や]球[きゅう]|を|教[おし]えます|。"
+en = "Maria doesn't understand baseball at all. Tanaka is going to teach her."
+ru = "Мария совсем не понимает бейсбол. Танака научит её."
+uk = "Марія зовсім не розуміє бейсбол. Танака навчить її."
+es = "María no entiende nada de béisbol. Tanaka le va a enseñar."
 
 [[prose]]
-ja = "マリア|さん|と|田[た]中[なか]|さん|は|土[ど]曜[よう]日[び]|に|一[いっ]緒[しょ]に|カラオケ|へ|行[い]きます|。"
-en = "On Saturday Maria and Tanaka are going to karaoke together."
-ru = "В субботу Мария и Танака вместе пойдут в караоке."
-uk = "У суботу Марія й Танака разом підуть у караоке."
-es = "El sábado María y Tanaka irán juntos al karaoke."
+ja = "マリア|さん|と|田[た]中[なか]|さん|は|土[ど]曜[よう]日[び]|に|一[いっ]緒[しょ]に|カラオケ|へ|行[い]きます|。|カラオケ|は|夜[よる]|七[しち]時[じ]|から|です|。"
+en = "On Saturday Maria and Tanaka are going to karaoke together. Karaoke starts at seven in the evening."
+ru = "В субботу Мария и Танака вместе пойдут в караоке. Караоке начинается в семь вечера."
+uk = "У суботу Марія й Танака разом підуть у караоке. Караоке починається о сьомій вечора."
+es = "El sábado María y Tanaka irán juntos al karaoke. El karaoke empieza a las siete de la tarde."
+
+[[prose]]
+ja = "日[にち]曜[よう]日[び]|、|田[た]中[なか]|さん|は|大[だい]学[がく]|で|友[とも]達[だち]|と|野[や]球[きゅう]|を|します|。|マリア|さん|も|行[い]きます|。|田[た]中[なか]|さん|は|野[や]球[きゅう]|が|とても|上[じょう]手[ず]|です|。"
+en = "On Sunday Tanaka is playing baseball with friends at the university. Maria is going too. Tanaka is very good at baseball."
+ru = "В воскресенье Танака играет с друзьями в бейсбол в университете. Мария тоже идёт. Танака очень хорошо играет в бейсбол."
+uk = "У неділю Танака грає з друзями в бейсбол в університеті. Марія теж іде. Танака дуже добре грає в бейсбол."
+es = "El domingo Tanaka juega al béisbol con sus amigos en la universidad. Maria también va. Tanaka juega muy bien al béisbol."
+
+[[prose]]
+ja = "でも|、|田[た]中[なか]|さん|は|ダンス|が|下[へ]手[た]|です|。|マリア|さん|は|ダンス|が|上[じょう]手[ず]|です|から|、|田[た]中[なか]|さん|に|ダンス|を|教[おし]えます|。|毎[まい]週[しゅう]|金[きん]曜[よう]日[び]|に|一[いっ]緒[しょ]に|ダンス|を|します|。"
+en = "But Tanaka is bad at dancing. Maria is good at it, so she is going to teach him. They'll dance together every Friday."
+ru = "Зато танцует Танака плохо. Мария танцует хорошо, поэтому научит его. Они будут танцевать вместе каждую пятницу."
+uk = "Зате танцює Танака погано. Марія танцює добре, тому навчить його. Вони танцюватимуть разом щоп'ятниці."
+es = "Pero Tanaka baila mal. Maria baila bien, así que le va a enseñar. Bailarán juntos todos los viernes."
 
 [[dialog]]
 speaker = "田[た]中[なか]"
@@ -179,6 +193,62 @@ ru = "Отличная идея. Пойдём."
 uk = "Чудова ідея. Ходімо."
 es = "¡Buena idea! Vamos."
 
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "マリア|さん|、|日[にち]曜[よう]日[び]|に|大[だい]学[がく]|で|野[や]球[きゅう]|を|します|。|一[いっ]緒[しょ]にいかがですか。"
+en = "Maria, I'm playing baseball at the university on Sunday. Would you like to come?"
+ru = "Мария, в воскресенье мы играем в бейсбол в университете. Пойдёте?"
+uk = "Маріє, у неділю ми граємо в бейсбол в університеті. Підете?"
+es = "Maria, el domingo juego al béisbol en la universidad. ¿Quiere venir?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "野[や]球[きゅう]|は|全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります|が|…"
+en = "I don't understand baseball at all, though…"
+ru = "Но я совсем не понимаю бейсбол…"
+uk = "Але я зовсім не розумію бейсбол…"
+es = "Pero no entiendo nada de béisbol…"
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "大[だい]丈[じょう]夫[ぶ]|です|よ|。|私[わたし]|が|教[おし]えます|から|。"
+en = "That's fine. I'll teach you."
+ru = "Ничего страшного. Я же научу."
+uk = "Нічого страшного. Я ж навчу."
+es = "No pasa nada. Yo le enseño."
+
+[[dialog]]
+speaker = "マリア"
+ja = "じゃ|、|行[い]きます|。|田[た]中[なか]|さん|は|ダンス|は|どう|です|か|。"
+en = "Then I'll come. And how about you and dancing, Mr. Tanaka?"
+ru = "Тогда пойду. А вы как, танцуете?"
+uk = "Тоді піду. А ви як, танцюєте?"
+es = "Entonces voy. ¿Y usted qué tal con el baile?"
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "ダンス|です|か|。|ダンス|は ちょっと……。=～は ちょっと……。|下[へ]手[た]|です|から|。"
+en = "Dancing? Dancing is a bit… I'm bad at it."
+ru = "Танцы? С танцами у меня… Я плохо танцую."
+uk = "Танці? З танцями в мене… Я погано танцюю."
+es = "¿Bailar? Bailar es un poco… Lo hago mal."
+
+[[dialog]]
+speaker = "マリア"
+ja = "大[だい]丈[じょう]夫[ぶ]|です|よ|。|私[わたし]|が|教[おし]えます|。|毎[まい]週[しゅう]|金[きん]曜[よう]日[び]|に|一[いっ]緒[しょ]に|しましょう=します|。"
+en = "That's fine. I'll teach you. Let's dance together every Friday."
+ru = "Ничего страшного. Я научу. Давайте танцевать вместе каждую пятницу."
+uk = "Нічого страшного. Я навчу. Давайте танцювати разом щоп'ятниці."
+es = "No pasa nada. Yo le enseño. Bailemos juntos todos los viernes."
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "分[わ]かりました。|じゃ|、|お願[ねが]いします。"
+en = "All right. Then please do."
+ru = "Хорошо. Тогда научите."
+uk = "Добре. Тоді навчіть."
+es = "De acuerdo. Entonces, por favor."
+
 [[question]]
 ja = "マリア|さん|は|音[おん]楽[がく]|が|好[す]き|です|か|。"
 choices = ["とても|好[す]き|です", "あまり|好[す]き|じゃ ありません"]
@@ -238,6 +308,26 @@ en = "Where are Maria and Tanaka going on Saturday?"
 ru = "Куда Мария и Танака пойдут в субботу?"
 uk = "Куди Марія й Танака підуть у суботу?"
 es = "¿Adónde van María y Tanaka el sábado?"
+
+[[question]]
+ja = "日[にち]曜[よう]日[び]|、|田[た]中[なか]|さん|は|どこ|で|野[や]球[きゅう]|を|します|か|。"
+choices = ["大[だい]学[がく]", "学[がっ]校[こう]", "寮[りょう]"]
+answer = "大[だい]学[がく]"
+source = { prose = [8], dialog = [17] }
+en = "Where is Tanaka playing baseball on Sunday?"
+ru = "Где Танака играет в бейсбол в воскресенье?"
+uk = "Де Танака грає в бейсбол у неділю?"
+es = "¿Dónde juega Tanaka al béisbol el domingo?"
+
+[[question]]
+ja = "田[た]中[なか]|さん|は|ダンス|が|上[じょう]手[ず]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [9], dialog = [21] }
+en = "Is Tanaka good at dancing?"
+ru = "Танака хорошо танцует?"
+uk = "Танака добре танцює?"
+es = "¿Tanaka baila bien?"
 
 [[new]]
 ja = "マリア"

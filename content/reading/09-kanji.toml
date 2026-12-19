@@ -1,13 +1,13 @@
 lesson = 9
 title = { en = "Kanji are hard", ru = "Кандзи — это трудно", uk = "Кандзі — це складно", es = "Los kanji son difíciles" }
-scene = "A small Japanese language classroom in the morning: an older Japanese woman teacher stands by a wiped-clean whiteboard, a blonde young woman and a young Chinese man sit at desks with open notebooks and pencils."
+scene = "A small Japanese language classroom in the morning: an older Japanese man teacher stands by a wiped-clean whiteboard, a blonde young woman and a young Chinese man sit at desks with open notebooks and pencils."
 
 [[prose]]
 ja = "月[げつ]曜[よう]日[び]|の|授[じゅ]業[ぎょう]|で|、|山[やま]田[だ]|先[せん]生[せい]|は|学[がく]生[せい]|に|質[しつ]問[もん]|を|しました=します|。"
 en = "In Monday's class, Professor Yamada asked the students some questions."
-ru = "На занятии в понедельник Ямада-сэнсэй задавала студентам вопросы."
-uk = "На занятті в понеділок Ямада-сенсей ставила студентам запитання."
-es = "En la clase del lunes, la profesora Yamada hizo preguntas a los alumnos."
+ru = "На занятии в понедельник Ямада-сэнсэй задавал студентам вопросы."
+uk = "На занятті в понеділок Ямада-сенсей ставив студентам запитання."
+es = "En la clase del lunes, el profesor Yamada hizo preguntas a los alumnos."
 
 [[prose]]
 ja = "アンナ|さん|は|ひらがな|が|よく|分[わ]かります|。|かたかな|も|だいたい|分[わ]かります|。|でも|、|漢[かん]字[じ]|は|少[すこ]し|分[わ]かります|。"
@@ -51,6 +51,20 @@ ru = "Домашней работы много. Но это интересно."
 uk = "Домашнього завдання багато. Але це цікаво."
 es = "Hay muchos deberes. Pero es divertido."
 
+[[prose]]
+ja = "来[らい]週[しゅう]|の|月[げつ]曜[よう]日[び]|に|漢[かん]字[じ]|の|テスト|が|あります|。|テスト|は|難[むずか]しい|です|から|、|アンナ|さん|は|毎[まい]日[にち]|漢[かん]字[じ]|を|勉[べん]強[きょう]します|。"
+en = "Next Monday there's a kanji test. The test is hard, so Anna studies kanji every day."
+ru = "В следующий понедельник контрольная по кандзи. Она трудная, поэтому Анна учит кандзи каждый день."
+uk = "Наступного понеділка контрольна з кандзі. Вона важка, тому Анна вчить кандзі щодня."
+es = "El lunes que viene hay un examen de kanji. Es difícil, así que Anna estudia kanji todos los días."
+
+[[prose]]
+ja = "ワン|さん|と|アンナ|さん|は|毎[まい]週[しゅう]|水[すい]曜[よう]日[び]|に|図[と]書[しょ]館[かん]|で|一[いっ]緒[しょ]に|勉[べん]強[きょう]します|。|ワン|さん|は|漢[かん]字[じ]|を|教[おし]えます|。|アンナ|さん|は|かたかな|を|教[おし]えます|。"
+en = "Wang and Anna study together at the library every Wednesday. Wang teaches kanji. Anna teaches katakana."
+ru = "Ван и Анна каждую среду занимаются вместе в библиотеке. Ван учит кандзи. Анна учит катакане."
+uk = "Ван і Анна щосереди займаються разом у бібліотеці. Ван навчає кандзі. Анна навчає катакани."
+es = "Wang y Anna estudian juntos en la biblioteca todos los miércoles. Wang enseña kanji. Anna enseña katakana."
+
 [[dialog]]
 speaker = "先[せん]生[せい]"
 ja = "アンナ|さん|、|漢[かん]字[じ]|が|分[わ]かります|か|。"
@@ -93,11 +107,11 @@ es = "¿Y tú, Wang?"
 
 [[dialog]]
 speaker = "ワン"
-ja = "漢[かん]字[じ]|は|よく|分[わ]かります|。|でも|、|かたかな|は|全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります|。"
-en = "Kanji I know well. But I don't know katakana at all."
-ru = "Кандзи знаю хорошо. А вот катакану совсем не знаю."
-uk = "Кандзі знаю добре. А от катакану зовсім не знаю."
-es = "Los kanji me los sé bien. Pero el katakana, nada."
+ja = "漢[かん]字[じ]|は|よく|分[わ]かります|。|でも|、|かたかな|は|あまり|分[わ]かりません=分[わ]かります|。"
+en = "Kanji I know well. But I don't know katakana very well."
+ru = "Кандзи знаю хорошо. А вот катакану знаю плохо."
+uk = "Кандзі знаю добре. А от катакану знаю погано."
+es = "Los kanji me los sé bien. Pero el katakana, no mucho."
 
 [[dialog]]
 speaker = "先[せん]生[せい]"
@@ -162,6 +176,70 @@ en = "I'm bad at katakana, so, Anna, please help me."
 ru = "А я плохо знаю катакану, так что, Анна, помоги, пожалуйста."
 uk = "А я погано знаю катакану, тож, Анно, допоможи, будь ласка."
 es = "Yo voy mal con el katakana, así que, Anna, ayúdame, por favor."
+
+[[dialog]]
+speaker = "先[せん]生[せい]"
+ja = "来[らい]週[しゅう]|の|月[げつ]曜[よう]日[び]|に|漢[かん]字[じ]|の|テスト|が|あります|。"
+en = "Next Monday there's a kanji test."
+ru = "В следующий понедельник контрольная по кандзи."
+uk = "Наступного понеділка контрольна з кандзі."
+es = "El lunes que viene hay un examen de kanji."
+
+[[dialog]]
+speaker = "アンナ"
+ja = "えっ|、|テスト|です|か|。|漢[かん]字[じ]|は|難[むずか]しい|です|。"
+en = "What, a test? Kanji are hard."
+ru = "Что, контрольная? Кандзи же трудные."
+uk = "Що, контрольна? Кандзі ж важкі."
+es = "¿Cómo, un examen? Los kanji son difíciles."
+
+[[dialog]]
+speaker = "ワン"
+ja = "アンナ|さん|、|毎[まい]週[しゅう]|水[すい]曜[よう]日[び]|に|図[と]書[しょ]館[かん]|で|一[いっ]緒[しょ]に|勉[べん]強[きょう]しませんか=勉[べん]強[きょう]します|。"
+en = "Anna, shall we study together at the library every Wednesday?"
+ru = "Анна, давай по средам заниматься вместе в библиотеке?"
+uk = "Анно, давай щосереди займатися разом у бібліотеці?"
+es = "Anna, ¿estudiamos juntos en la biblioteca todos los miércoles?"
+
+[[dialog]]
+speaker = "アンナ"
+ja = "いい|です|ね|。|でも|、|どうして|水[すい]曜[よう]日[び]|です|か|。"
+en = "Sounds good. But why Wednesday?"
+ru = "Хорошая мысль. А почему по средам?"
+uk = "Гарна думка. А чому по середах?"
+es = "Buena idea. Pero ¿por qué los miércoles?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "水[すい]曜[よう]日[び]|は|授[じゅ]業[ぎょう]|が|ありません=あります|から|。|アルバイト|も|ありません=あります|。"
+en = "Because there are no classes on Wednesdays. And I have no part-time job then either."
+ru = "Потому что по средам нет занятий. И подработки тоже нет."
+uk = "Бо в середу немає занять. І підробітку теж немає."
+es = "Porque los miércoles no hay clase. Y tampoco tengo trabajo."
+
+[[dialog]]
+speaker = "アンナ"
+ja = "分[わ]かりました。|私[わたし]|は|ワン|さん|に|かたかな|を|教[おし]えます|。"
+en = "All right. I'll teach you katakana."
+ru = "Договорились. Я буду учить тебя катакане."
+uk = "Домовилися. Я навчатиму тебе катакани."
+es = "De acuerdo. Yo te enseño katakana."
+
+[[dialog]]
+speaker = "ワン"
+ja = "ありがとうございます。|私[わたし]|は|漢[かん]字[じ]|を|教[おし]えます|。"
+en = "Thank you. And I'll teach you kanji."
+ru = "Спасибо. А я тебя — кандзи."
+uk = "Дякую. А я тебе — кандзі."
+es = "Gracias. Y yo te enseño kanji."
+
+[[dialog]]
+speaker = "先[せん]生[せい]"
+ja = "いい|です|ね|。|じゃ|、|今日[きょう]|の|宿[しゅく]題[だい]|は|漢[かん]字[じ]|です|。"
+en = "Good. Well then, today's homework is kanji."
+ru = "Отлично. Ну что ж, сегодня домашнее задание — кандзи."
+uk = "Чудово. Що ж, сьогодні домашнє завдання — кандзі."
+es = "Muy bien. Pues los deberes de hoy son kanji."
 
 [[question]]
 ja = "アンナ|さん|は|ひらがな|が|分[わ]かります|か|。"
@@ -233,6 +311,26 @@ ru = "Чему Анна учила Вана?"
 uk = "Чого Анна вчила Вана?"
 es = "¿Qué le enseñó Anna a Wang?"
 
+[[question]]
+ja = "漢[かん]字[じ]|の|テスト|は|いつ|です|か|。"
+choices = ["来[らい]週[しゅう]|の|月[げつ]曜[よう]日[び]", "来[らい]週[しゅう]|の|水[すい]曜[よう]日[び]", "今日[きょう]"]
+answer = "来[らい]週[しゅう]|の|月[げつ]曜[よう]日[び]"
+source = { prose = [8], dialog = [15] }
+en = "When is the kanji test?"
+ru = "Когда контрольная по кандзи?"
+uk = "Коли контрольна з кандзі?"
+es = "¿Cuándo es el examen de kanji?"
+
+[[question]]
+ja = "どうして|ワン|さん|と|アンナ|さん|は|水[すい]曜[よう]日[び]|に|勉[べん]強[きょう]します|か|。"
+choices = ["水[すい]曜[よう]日[び]|は|図[と]書[しょ]館[かん]|が|静[しず]か|です|から", "水[すい]曜[よう]日[び]|は|授[じゅ]業[ぎょう]|が|ありません=あります|から"]
+answer = "水[すい]曜[よう]日[び]|は|授[じゅ]業[ぎょう]|が|ありません=あります|から"
+source = { dialog = [19] }
+en = "Why do Wang and Anna study on Wednesdays?"
+ru = "Почему Ван и Анна занимаются по средам?"
+uk = "Чому Ван і Анна займаються по середах?"
+es = "¿Por qué estudian Wang y Anna los miércoles?"
+
 [[new]]
 ja = "ワン"
 en = "Wang (a name)"
@@ -260,3 +358,10 @@ en = "Yamada (a surname)"
 ru = "Ямада (фамилия)"
 uk = "Ямада (прізвище)"
 es = "Yamada (apellido)"
+
+[[new]]
+ja = "テスト"
+en = "test, exam"
+ru = "контрольная, тест"
+uk = "контрольна, тест"
+es = "examen, prueba"

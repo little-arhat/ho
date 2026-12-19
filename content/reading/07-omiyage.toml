@@ -44,6 +44,13 @@ ru = "Юки уже была в Испании? Нет, ещё нет. В сле
 uk = "Юкі вже була в Іспанії? Ні, ще ні. Наступного року поїдемо разом."
 es = "¿Yuki ya ha estado en España? No, todavía no. El año que viene iremos juntas."
 
+[[prose]]
+ja = "由[ゆ]紀[き]|さん|の|お母[かあ]さん|は|お茶[ちゃ]|の|先[せん]生[せい]|です|。|来[らい]月[げつ]|から|、|毎[まい]週[しゅう]|土[ど]曜[よう]日[び]|に|、|私[わたし]|は|お母[かあ]さん|に|お茶[ちゃ]|を|習[なら]います|。"
+en = "Yuki's mother is a tea-ceremony teacher. From next month I'll learn the tea ceremony from her every Saturday."
+ru = "Мама Юки — учитель чайной церемонии. Со следующего месяца я буду каждую субботу учиться у неё чайной церемонии."
+uk = "Мама Юкі — вчителька чайної церемонії. З наступного місяця я щосуботи вчитимуся в неї чайної церемонії."
+es = "La madre de Yuki es profesora de ceremonia del té. A partir del mes que viene aprenderé con ella la ceremonia del té todos los sábados."
+
 [[dialog]]
 speaker = "マリア"
 ja = "ごめんください。"
@@ -151,6 +158,38 @@ ru = "Нет, ещё нет. Сейчас попробую."
 uk = "Ні, ще ні. Зараз скуштую."
 es = "No, todavía no. Ahora lo pruebo."
 
+[[dialog]]
+speaker = "由[ゆ]紀[き]"
+ja = "マリア|さん|、|母[はは]|は|お茶[ちゃ]|の|先[せん]生[せい]|です|。"
+en = "Maria, my mother is a tea-ceremony teacher."
+ru = "Мария, моя мама — учитель чайной церемонии."
+uk = "Маріє, моя мама — вчителька чайної церемонії."
+es = "Maria, mi madre es profesora de ceremonia del té."
+
+[[dialog]]
+speaker = "お母[かあ]さん"
+ja = "マリア|さん|、|一[いっ]緒[しょ]に|お茶[ちゃ]|を|しませんか=します|。|毎[まい]週[しゅう]|土[ど]曜[よう]日[び]|です|。"
+en = "Maria, would you like to do the tea ceremony with us? It's every Saturday."
+ru = "Мария, не хотите заниматься чайной церемонией вместе с нами? Каждую субботу."
+uk = "Маріє, не хочете займатися чайною церемонією разом із нами? Щосуботи."
+es = "Maria, ¿quiere hacer la ceremonia del té con nosotras? Es todos los sábados."
+
+[[dialog]]
+speaker = "マリア"
+ja = "ええ|、|いいですね。|いつ|から|です|か|。"
+en = "Yes, I'd love to. From when?"
+ru = "Да, с удовольствием. С какого времени?"
+uk = "Так, залюбки. З якого часу?"
+es = "Sí, me encantaría. ¿A partir de cuándo?"
+
+[[dialog]]
+speaker = "お母[かあ]さん"
+ja = "来[らい]月[げつ]|から|です|。"
+en = "From next month."
+ru = "Со следующего месяца."
+uk = "З наступного місяця."
+es = "A partir del mes que viene."
+
 [[question]]
 ja = "マリア|さん|は|どこ|で|お土産[みやげ]|を|買[か]いました=買[か]います|か|。"
 choices = ["スペイン", "イタリア"]
@@ -210,6 +249,26 @@ en = "Has Yuki's mother eaten the chocolate yet?"
 ru = "Мама Юки уже съела шоколад?"
 uk = "Мама Юкі вже з'їла шоколад?"
 es = "¿La madre de Yuki ya se ha comido el chocolate?"
+
+[[question]]
+ja = "由[ゆ]紀[き]|さん|の|お母[かあ]さん|は|何[なん]|の|先[せん]生[せい]|です|か|。"
+choices = ["日[に]本[ほん]語[ご]", "お茶[ちゃ]", "英[えい]語[ご]"]
+answer = "お茶[ちゃ]"
+source = { prose = [7], dialog = [14] }
+en = "What does Yuki's mother teach?"
+ru = "Чему учит мама Юки?"
+uk = "Чого вчить мама Юкі?"
+es = "¿Qué enseña la madre de Yuki?"
+
+[[question]]
+ja = "マリア|さん|は|いつ|から|お茶[ちゃ]|を|習[なら]います|か|。"
+choices = ["来[らい]週[しゅう]|から", "来[らい]月[げつ]|から", "来[らい]年[ねん]|から"]
+answer = "来[らい]月[げつ]|から"
+source = { prose = [7], dialog = [16, 17] }
+en = "From when will Maria learn the tea ceremony?"
+ru = "С какого времени Мария будет учиться чайной церемонии?"
+uk = "З якого часу Марія вчитиметься чайної церемонії?"
+es = "¿A partir de cuándo aprenderá Maria la ceremonia del té?"
 
 [[new]]
 ja = "由[ゆ]紀[き]"

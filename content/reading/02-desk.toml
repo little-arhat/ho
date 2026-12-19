@@ -81,11 +81,12 @@ es = "Maria, ¿aquel es tu ordenador?"
 
 [[dialog]]
 speaker = "マリア"
-ja = "はい|、|そうです。|あの|パソコン|は|私[わたし]|の|です|。"
-en = "Yes, it is. That computer is mine."
-ru = "Да. Тот компьютер мой."
-uk = "Так. Той комп'ютер мій."
-es = "Sí. Aquel ordenador es mío."
+ja = "いいえ|、|違[ちが]います。|私[わたし]|の|じゃ ありません|。|兄[あに]|の|パソコン|です|。"
+uses = ["いいえ、違[ちが]います"]
+en = "No, it isn't. It isn't mine. It's my older brother's computer."
+ru = "Нет. Он не мой. Это компьютер моего старшего брата."
+uk = "Ні. Він не мій. Це комп'ютер мого старшого брата."
+es = "No. No es mío. Es el ordenador de mi hermano mayor."
 
 [[dialog]]
 speaker = "ワン"
@@ -102,6 +103,22 @@ en = "Let me see… It's yours, Wang."
 ru = "Так… Это ваш, Ван-сан."
 uk = "Так… Це ваш, Ван-сане."
 es = "A ver… Es tuyo, Wang."
+
+[[dialog]]
+speaker = "ワン"
+ja = "これ|は|何[なん]|です|か|。|時[と]計[けい]|です|か|。"
+en = "What's this? A clock?"
+ru = "А это что? Часы?"
+uk = "А це що? Годинник?"
+es = "¿Y esto qué es? ¿Un reloj?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "はい|。|目[め]覚[ざ]まし時[ど]計[けい]|です|。|私[わたし]|の|目[め]覚[ざ]まし時[ど]計[けい]|です|。"
+en = "Yes. It's an alarm clock. My alarm clock."
+ru = "Да. Это будильник. Мой будильник."
+uk = "Так. Це будильник. Мій будильник."
+es = "Sí. Es un despertador. Mi despertador."
 
 [[question]]
 ja = "その|辞[じ]書[しょ]|は|何[なん]|の|辞[じ]書[しょ]|です|か|。"
@@ -142,6 +159,26 @@ en = "Whose pencil is it?"
 ru = "Чей это карандаш?"
 uk = "Чий це олівець?"
 es = "¿De quién es el lápiz?"
+
+[[question]]
+ja = "あの|パソコン|は|マリア|さん|の|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [3], dialog = [6] }
+en = "Is that computer Maria's?"
+ru = "Тот компьютер — Марии?"
+uk = "Той комп'ютер — Марії?"
+es = "¿Aquel ordenador es de María?"
+
+[[question]]
+ja = "これ|は|何[なん]|です|か|。|目[め]覚[ざ]まし時[ど]計[けい]|です|か|、|テレビ|です|か|。"
+choices = ["目[め]覚[ざ]まし時[ど]計[けい]", "テレビ"]
+answer = "目[め]覚[ざ]まし時[ど]計[けい]"
+source = { prose = [5], dialog = [9, 10] }
+en = "What is this? An alarm clock or a TV?"
+ru = "Что это? Будильник или телевизор?"
+uk = "Що це? Будильник чи телевізор?"
+es = "¿Qué es esto? ¿Un despertador o una tele?"
 
 [[new]]
 ja = "ワン"

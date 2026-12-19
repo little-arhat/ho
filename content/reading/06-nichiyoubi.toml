@@ -44,6 +44,13 @@ ru = "На следующей неделе мы с друзьями идём л�
 uk = "Наступного тижня ми з друзями йдемо милуватися сакурою. Разом поїмо бенто."
 es = "La semana que viene iré a ver los cerezos con unos amigos. Comeremos juntos un bento."
 
+[[prose]]
+ja = "花[はな]見[み]|は|来[らい]週[しゅう]|の|土[ど]曜[よう]日[び]|です|。|ワン|さん|と|カリナ|さん|も|一[いっ]緒[しょ]に|行[い]きます|。|十[じゅう]時[じ]=時[じ]|に|駅[えき]|で|会[あ]います|。|お弁[べん]当[とう]|は|駅[えき]|で|買[か]います|。|ワン|さん|と|カリナ|さん|は|お|酒[さけ]|を|めったに|飲[の]みません=飲[の]みます|。"
+en = "The picnic is next Saturday. Wang and Karina are coming too. We're meeting at the station at ten. We'll buy bento at the station. Wang and Karina hardly ever drink alcohol."
+ru = "Ханами — в следующую субботу. Ван и Карина тоже идут. Встречаемся в десять на станции. Бэнто купим на станции. Ван и Карина почти не пьют алкоголь."
+uk = "Ханамі — наступної суботи. Ван і Каріна теж ідуть. Зустрічаємося о десятій на станції. Бенто купимо на станції. Ван і Каріна майже не п'ють алкоголю."
+es = "El hanami es el sábado que viene. Wang y Karina también vienen. Quedamos a las diez en la estación. Compraremos el bento en la estación. Wang y Karina casi nunca beben alcohol."
+
 [[dialog]]
 speaker = "ワン"
 ja = "木[き]村[むら]|さん|、|日[にち]曜[よう]日[び]|に|何[なに]|を|しました=します|か|。"
@@ -117,6 +124,46 @@ uk = "Я майже не п'ю алкоголю. Я питиму чай."
 es = "Yo casi nunca bebo alcohol. Tomaré té."
 
 [[dialog]]
+speaker = "ワン"
+ja = "カリナ|さん|も|一[いっ]緒[しょ]に|花[はな]見[み]|を|しましょう=します|。"
+en = "Let's have Karina join the picnic too."
+ru = "Давайте позовём на ханами и Карину."
+uk = "Давайте покличемо на ханамі й Каріну."
+es = "Que Karina venga también al hanami."
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "いいですね。|お弁[べん]当[とう]|は|駅[えき]|で|買[か]いましょう=買[か]います|。"
+en = "Good idea. Let's buy the bento at the station."
+ru = "Хорошая мысль. Бэнто купим на станции."
+uk = "Гарна думка. Бенто купимо на станції."
+es = "Buena idea. Compremos el bento en la estación."
+
+[[dialog]]
+speaker = "ワン"
+ja = "ええ|。|私[わたし]|も|桜[さくら]|の|写[しゃ]真[しん]|を|撮[と]ります|。"
+en = "Yes. I'll take pictures of the cherry blossoms too."
+ru = "Да. Я тоже буду фотографировать сакуру."
+uk = "Так. Я теж фотографуватиму сакуру."
+es = "Sí. Yo también haré fotos de los cerezos."
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "カリナ|さん|は|お|酒[さけ]|を|飲[の]みます|か|。"
+en = "Does Karina drink?"
+ru = "А Карина пьёт?"
+uk = "А Каріна п'є?"
+es = "¿Karina bebe alcohol?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "いいえ|、|カリナ|さん|も|めったに|飲[の]みません=飲[の]みます|。"
+en = "No, Karina hardly ever drinks either."
+ru = "Нет, Карина тоже почти не пьёт."
+uk = "Ні, Каріна теж майже не п'є."
+es = "No, Karina tampoco bebe casi nunca."
+
+[[dialog]]
 speaker = "木[き]村[むら]"
 ja = "分[わ]かりました。|じゃ|、|土[ど]曜[よう]日[び]|の|十[じゅう]時[じ]=時[じ]|に|駅[えき]|で|会[あ]いましょう=会[あ]います|。"
 en = "Got it. Then let's meet at the station at ten on Saturday."
@@ -176,11 +223,31 @@ es = "¿Wang bebe alcohol a menudo?"
 ja = "ワン|さん|と|木[き]村[むら]|さん|は|土[ど]曜[よう]日[び]|の|何[なん]時[じ]|に|どこ|で|会[あ]います|か|。"
 choices = ["十[じゅう]時[じ]=時[じ]|に|駅[えき]|で", "十[じゅう]時[じ]=時[じ]|に|公[こう]園[えん]|で", "八[はち]時[じ]=時[じ]|に|駅[えき]|で"]
 answer = "十[じゅう]時[じ]=時[じ]|に|駅[えき]|で"
-source = { dialog = [10, 11] }
+source = { dialog = [15, 16] }
 en = "When and where are Wang and Kimura meeting on Saturday?"
 ru = "Во сколько и где Ван и Кимура встретятся в субботу?"
 uk = "О котрій і де Ван і Кімура зустрінуться в суботу?"
 es = "¿A qué hora y dónde quedan Wang y Kimura el sábado?"
+
+[[question]]
+ja = "カリナ|さん|も|一[いっ]緒[しょ]に|花[はな]見[み]|を|します|か|。"
+choices = ["はい", "いいえ"]
+answer = "はい"
+source = { prose = [7], dialog = [10] }
+en = "Is Karina coming to the picnic too?"
+ru = "Карина тоже идёт на ханами?"
+uk = "Каріна теж іде на ханамі?"
+es = "¿Karina también va al hanami?"
+
+[[question]]
+ja = "お弁[べん]当[とう]|は|どこ|で|買[か]います|か|。"
+choices = ["駅[えき]", "公[こう]園[えん]", "レストラン"]
+answer = "駅[えき]"
+source = { prose = [7], dialog = [11] }
+en = "Where will they buy the bento?"
+ru = "Где они купят бэнто?"
+uk = "Де вони куплять бенто?"
+es = "¿Dónde comprarán el bento?"
 
 [[new]]
 ja = "公[こう]園[えん]"
@@ -223,3 +290,10 @@ en = "Wang (a name)"
 ru = "Ван (имя)"
 uk = "Ван (ім'я)"
 es = "Wang (nombre)"
+
+[[new]]
+ja = "カリナ"
+en = "Karina (a name)"
+ru = "Карина (имя)"
+uk = "Каріна (ім'я)"
+es = "Karina (nombre)"

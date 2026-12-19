@@ -30,6 +30,20 @@ ru = "В прошлом году я ездила одна. В этом году 
 uk = "Торік я їздила сама. Цього року їду з подругою. Наступного поїду з родиною."
 es = "El año pasado fui sola. Este año voy con una amiga. El año que viene iré con mi familia."
 
+[[prose]]
+ja = "カリナ|さん|の|誕[たん]生[じょう]日[び]|は|来[らい]週[しゅう]|の|土[ど]曜[よう]日[び]|です|。|京[きょう]都[と]|は|カリナ|さん|の|誕[たん]生[じょう]日[び]|の|旅[りょ]行[こう]|です|。"
+en = "Karina's birthday is next Saturday. Kyoto is her birthday trip."
+ru = "День рождения Карины — в следующую субботу. Киото — это поездка на её день рождения."
+uk = "День народження Каріни — наступної суботи. Кіото — це поїздка на її день народження."
+es = "El cumpleaños de Karina es el sábado que viene. Kioto es su viaje de cumpleaños."
+
+[[prose]]
+ja = "ワン|さん|は|土[ど]曜[よう]日[び]|に|京[きょう]都[と]|へ|行[い]きません=行[い]きます|。|九[く]時[じ]から|五[ご]時[じ]まで|働[はたら]きます|。|でも|、|日[にち]曜[よう]日[び]|は|休[やす]み|です|。|日[にち]曜[よう]日[び]|の|朝[あさ]|、|ワン|さん|も|京[きょう]都[と]|へ|来[き]ます|。"
+en = "Wang isn't going to Kyoto on Saturday. He works from nine to five. But Sunday is his day off. On Sunday morning Wang is coming to Kyoto too."
+ru = "Ван в субботу в Киото не едет. Он работает с девяти до пяти. Но в воскресенье у него выходной. В воскресенье утром Ван тоже приедет в Киото."
+uk = "Ван у суботу до Кіото не їде. Він працює з дев'ятої до п'ятої. Але в неділю в нього вихідний. У неділю вранці Ван теж приїде до Кіото."
+es = "Wang no va a Kioto el sábado. Trabaja de nueve a cinco. Pero el domingo libra. El domingo por la mañana Wang también viene a Kioto."
+
 [[dialog]]
 speaker = "ワン"
 ja = "マリア|さん|、|来[らい]週[しゅう]|の|土[ど]曜[よう]日[び]|、|どこ|へ|行[い]きます|か|。"
@@ -111,6 +125,54 @@ ru = "Тяжело вам."
 uk = "Важко вам."
 es = "Qué duro."
 
+[[dialog]]
+speaker = "ワン"
+ja = "でも|、|日[にち]曜[よう]日[び]|は|休[やす]み|です|。|日[にち]曜[よう]日[び]|の|朝[あさ]|、|私[わたし]|も|京[きょう]都[と]|へ|行[い]きます|。"
+en = "But Sunday is my day off. On Sunday morning I'll come to Kyoto too."
+ru = "Но в воскресенье у меня выходной. В воскресенье утром я тоже приеду в Киото."
+uk = "Але в неділю в мене вихідний. У неділю вранці я теж приїду до Кіото."
+es = "Pero el domingo libro. El domingo por la mañana yo también voy a Kioto."
+
+[[dialog]]
+speaker = "マリア"
+ja = "そうですか。|何[なん]|で|来[き]ます|か|。"
+en = "Oh really? How are you coming?"
+ru = "Правда? А на чём приедешь?"
+uk = "Справді? А чим приїдеш?"
+es = "¿Ah, sí? ¿En qué vienes?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "新[しん]幹[かん]線[せん]|で|行[い]きます|。|九[く]時[じ]|の|新[しん]幹[かん]線[せん]|です|。"
+en = "By shinkansen. The nine o'clock one."
+ru = "На синкансэне. В девять часов."
+uk = "Сінкансеном. О дев'ятій."
+es = "En shinkansen. El de las nueve."
+
+[[dialog]]
+speaker = "マリア"
+ja = "じゃ|、|日[にち]曜[よう]日[び]|の|朝[あさ]|、|カリナ|さん|と|駅[えき]|へ|行[い]きます|。"
+en = "Then on Sunday morning Karina and I will come to the station."
+ru = "Тогда в воскресенье утром мы с Кариной придём на вокзал."
+uk = "Тоді в неділю вранці ми з Каріною прийдемо на вокзал."
+es = "Entonces el domingo por la mañana Karina y yo iremos a la estación."
+
+[[dialog]]
+speaker = "ワン"
+ja = "ありがとう。|あのう|、|土[ど]曜[よう]日[び]|は|カリナ|さん|の|誕[たん]生[じょう]日[び]|です|ね|。"
+en = "Thanks. Um, Saturday is Karina's birthday, isn't it?"
+ru = "Спасибо. Слушай, в субботу ведь день рождения Карины?"
+uk = "Дякую. Слухай, у суботу ж день народження Каріни?"
+es = "Gracias. Oye, el sábado es el cumpleaños de Karina, ¿no?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "はい|。|京[きょう]都[と]|は|カリナ|さん|の|誕[たん]生[じょう]日[び]|の|旅[りょ]行[こう]|です|。"
+en = "Yes. Kyoto is her birthday trip."
+ru = "Да. Киото — поездка на её день рождения."
+uk = "Так. Кіото — поїздка на її день народження."
+es = "Sí. Kioto es su viaje de cumpleaños."
+
 [[question]]
 ja = "マリア|さん|は|誰[だれ]|と|京[きょう]都[と]|へ|行[い]きます|か|。"
 choices = ["カリナ|さん", "ワン|さん", "家[か]族[ぞく]"]
@@ -161,6 +223,26 @@ ru = "С кем Мария ездила в Киото в прошлом году
 uk = "З ким Марія їздила до Кіото торік?"
 es = "¿Con quién fue María a Kioto el año pasado?"
 
+[[question]]
+ja = "ワン|さん|は|いつ|京[きょう]都[と]|へ|行[い]きます|か|。"
+choices = ["土[ど]曜[よう]日[び]|の|朝[あさ]", "日[にち]曜[よう]日[び]|の|朝[あさ]", "月[げつ]曜[よう]日[び]"]
+answer = "日[にち]曜[よう]日[び]|の|朝[あさ]"
+source = { prose = [6], dialog = [11] }
+en = "When is Wang going to Kyoto?"
+ru = "Когда Ван едет в Киото?"
+uk = "Коли Ван їде до Кіото?"
+es = "¿Cuándo va Wang a Kioto?"
+
+[[question]]
+ja = "土[ど]曜[よう]日[び]|は|誰[だれ]|の|誕[たん]生[じょう]日[び]|です|か|。"
+choices = ["マリア|さん", "カリナ|さん", "ワン|さん"]
+answer = "カリナ|さん"
+source = { prose = [5], dialog = [15, 16] }
+en = "Whose birthday is on Saturday?"
+ru = "У кого день рождения в субботу?"
+uk = "У кого день народження в суботу?"
+es = "¿De quién es el cumpleaños el sábado?"
+
 [[new]]
 ja = "京[きょう]都[と]"
 en = "Kyoto"
@@ -195,3 +277,10 @@ en = "Wang (a name)"
 ru = "Ван (имя)"
 uk = "Ван (ім'я)"
 es = "Wang (nombre)"
+
+[[new]]
+ja = "でも"
+en = "but"
+ru = "но"
+uk = "але"
+es = "pero"

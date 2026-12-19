@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pytest
 
-from ho import phrasebook
+from ho import furigana, phrasebook
 from ho.errors import ContentError
 from ho.lessons import load_lessons
 from ho.reading import load_reading, load_readings, load_scene, load_scenes
@@ -34,6 +34,22 @@ def text(tmp_path, paragraphs, new="", name="01-t.toml", dialog=(("私[わたし
 def test_real_texts_load():
     texts = load_readings(ROOT / "content/reading", LESSONS, PHRASES)
     assert len(texts) >= 12
+
+
+def _spoken_length(blocks) -> int:
+    return sum(len(furigana.plain(b.ja)) for b in blocks)
+
+
+@pytest.mark.parametrize("form", ["prose", "dialog"])
+def test_texts_grow_with_each_lesson(form):
+    """Each lesson's texts are longer than all of the previous lesson's, story and dialog alike."""
+    by_lesson: dict[int, list[tuple[int, str]]] = {}
+    for r in load_readings(ROOT / "content/reading", LESSONS, PHRASES):
+        by_lesson.setdefault(r.lesson, []).append((_spoken_length(getattr(r, form)), r.id))
+    lessons = sorted(by_lesson)
+    for prev, cur in zip(lessons, lessons[1:]):
+        longest, shortest = max(by_lesson[prev]), min(by_lesson[cur])
+        assert shortest[0] > longest[0], f"{form}: {shortest[1]} ({shortest[0]}) is not longer than {longest[1]} ({longest[0]})"
 
 
 def test_tokens_link_to_vocabulary(tmp_path):

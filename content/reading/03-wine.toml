@@ -37,6 +37,14 @@ ru = "Вино — для Танаки-сана. Дом Танаки-сана �
 uk = "Вино — для Танаки-сана. Дім Танаки-сана — у Сін-Осаці."
 es = "El vino es para el señor Tanaka. La casa del señor Tanaka está en Shin-Osaka."
 
+[[prose]]
+ja = "スイス|の|ワイン|は|５，０００円[えん]=円[えん]|です|。|ちょっと|…|。|じゃ|、|イタリア|の|ワイン|を|ください。"
+uses = ["ちょっと…"]
+en = "The Swiss wine is 5,000 yen. That's a bit… So, the Italian wine, please."
+ru = "Швейцарское вино — 5000 иен. Как-то… Тогда итальянское, пожалуйста."
+uk = "Швейцарське вино — 5000 єн. Якось… Тоді італійське, будь ласка."
+es = "El vino suizo cuesta 5.000 yenes. Es un poco… Entonces, el italiano, por favor."
+
 [[dialog]]
 speaker = "マリア"
 ja = "すみません|。|ワイン|の|売[う]り場[ば]|は|どこ|です|か|。"
@@ -87,6 +95,15 @@ es = "Cuesta 2.500 yenes. Ese que tiene al lado es suizo. Cuesta 5.000 yenes."
 
 [[dialog]]
 speaker = "マリア"
+ja = "５，０００円[えん]=円[えん]|です|か|。|ちょっと|…"
+uses = ["ちょっと…"]
+en = "5,000 yen? That's a bit…"
+ru = "5000 иен? Как-то…"
+uk = "5000 єн? Якось…"
+es = "¿5.000 yenes? Es un poco…"
+
+[[dialog]]
+speaker = "マリア"
 ja = "アンナ|さん|、|お国[くに]|は|どちら|です|か|。"
 en = "Anna, where are you from?"
 ru = "Анна-сан, а вы из какой страны?"
@@ -109,6 +126,14 @@ en = "Then we'll take this one."
 ru = "Тогда возьмём это."
 uk = "Тоді візьмемо це."
 es = "Entonces nos llevamos este."
+
+[[dialog]]
+speaker = "店[てん]員[いん]"
+ja = "はい|、|２，５００円[えん]=円[えん]|でございます。|どうもありがとうございます。"
+en = "Certainly, that's 2,500 yen. Thank you very much."
+ru = "Хорошо, 2500 иен. Большое спасибо."
+uk = "Добре, 2500 єн. Щиро дякую."
+es = "Muy bien, son 2.500 yenes. Muchas gracias."
 
 [[question]]
 ja = "ワイン|の|売[う]り場[ば]|は|何[なん]階[がい]|です|か|。"
@@ -134,7 +159,7 @@ es = "¿Cuánto cuesta el vino suizo?"
 ja = "アンナ|さん|の|お国[くに]|は|どこ|です|か|。"
 choices = ["アメリカ", "イタリア", "スイス"]
 answer = "アメリカ"
-source = { prose = [4], dialog = [8] }
+source = { prose = [4], dialog = [9] }
 en = "Where is Anna from?"
 ru = "Откуда Анна?"
 uk = "Звідки Анна?"
@@ -149,6 +174,16 @@ en = "Where is Tanaka's home?"
 ru = "Где живёт Танака?"
 uk = "Де живе Танака?"
 es = "¿Dónde vive Tanaka?"
+
+[[question]]
+ja = "マリア|さん|と|アンナ|さん|の|ワイン|は|どこ|の|ワイン|です|か|。"
+choices = ["イタリア", "スイス", "アメリカ"]
+answer = "イタリア"
+source = { prose = [6], dialog = [10, 11] }
+en = "Where is the wine Maria and Anna buy from?"
+ru = "Откуда вино, которое берут Мария и Анна?"
+uk = "Звідки вино, яке беруть Марія й Анна?"
+es = "¿De dónde es el vino que compran Maria y Anna?"
 
 [[new]]
 ja = "マリア"

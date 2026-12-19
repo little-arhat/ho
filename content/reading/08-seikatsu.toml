@@ -45,11 +45,18 @@ uk = "Сьогодні Марії не дуже добре. До універс�
 es = "Hoy Maria no se encuentra muy bien. No va a la universidad. Se toma un té frío en la residencia."
 
 [[prose]]
-ja = "山[やま]田[だ]|先[せん]生[せい]|は|とても|親[しん]切[せつ]|です|。|夜[よる]|、|マリア|さん|に|電[でん]話[わ]|を|かけました=かけます|。|マリア|さん|は|もう|元[げん]気[き]|です|。"
-en = "Professor Yamada is very kind. In the evening he called Maria. Maria is already feeling fine."
-ru = "Ямада-сэнсэй очень отзывчивый. Вечером он позвонил Марии. Мария уже в порядке."
-uk = "Ямада-сенсей дуже привітний. Увечері він подзвонив Марії. Марія вже в порядку."
-es = "El profesor Yamada es muy amable. Por la noche llamó a Maria. Maria ya está bien."
+ja = "山[やま]田[だ]|先[せん]生[せい]|は|とても|親[しん]切[せつ]|です|。|夜[よる]|、|マリア|さん|の|寮[りょう]|へ|来[き]ました=来[き]ます|。|マリア|さん|は|もう|元[げん]気[き]|です|。"
+en = "Professor Yamada is very kind. In the evening he came to Maria's dorm. Maria is already feeling fine."
+ru = "Ямада-сэнсэй очень отзывчивый. Вечером он пришёл к Марии в общежитие. Мария уже в порядке."
+uk = "Ямада-сенсей дуже привітний. Увечері він прийшов до Марії в гуртожиток. Марія вже в порядку."
+es = "El profesor Yamada es muy amable. Por la noche fue a la residencia de Maria. Maria ya está bien."
+
+[[prose]]
+ja = "明日[あした]|、|マリア|さん|は|大[だい]学[がく]|へ|行[い]きます|。|九[く]時[じ]|から|授[じゅ]業[ぎょう]|です|。"
+en = "Tomorrow Maria is going to the university. Her class is from nine."
+ru = "Завтра Мария пойдёт в университет. Занятия с девяти."
+uk = "Завтра Марія піде до університету. Заняття з дев'ятої."
+es = "Mañana Maria irá a la universidad. Tiene clase a las nueve."
 
 [[dialog]]
 speaker = "山[やま]田[だ]"
@@ -67,6 +74,30 @@ en = "I'm fine, thank you."
 ru = "Хорошо, спасибо."
 uk = "Добре, дякую."
 es = "Bien, gracias."
+
+[[dialog]]
+speaker = "山[やま]田[だ]"
+ja = "今日[きょう]|、|大[だい]学[がく]|へ|来[き]ませんでした=来[き]ます|ね|。|体[たい]調[ちょう]|は|どう|です|か|。"
+en = "You didn't come to the university today. How are you feeling?"
+ru = "Сегодня вы не пришли в университет. Как самочувствие?"
+uk = "Сьогодні ви не прийшли до університету. Як самопочуття?"
+es = "Hoy no vino a la universidad. ¿Cómo se encuentra?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "朝[あさ]|は|あまり|よくなかった=いい|です|。|でも|、|今[いま]|は|もう|元[げん]気[き]|です|。"
+en = "It wasn't so good in the morning. But I'm fine now."
+ru = "Утром было не очень. Но сейчас уже всё хорошо."
+uk = "Зранку було не дуже. Але зараз уже все добре."
+es = "Por la mañana no muy bien. Pero ahora ya estoy bien."
+
+[[dialog]]
+speaker = "山[やま]田[だ]"
+ja = "よかった=いい|です|ね|。"
+en = "I'm glad."
+ru = "Вот и хорошо."
+uk = "От і добре."
+es = "Me alegro."
 
 [[dialog]]
 speaker = "山[やま]田[だ]"
@@ -149,15 +180,31 @@ uk = "Дуже задушливе. У Бразилії теж спекотно, 
 es = "Muy bochornoso. En Brasil también hace calor, pero la humedad no es tan alta."
 
 [[dialog]]
+speaker = "マリア"
+ja = "でも|、|寮[りょう]|の|部[へ]屋[や]|は|とても|快[かい]適[てき]|です|。|あまり|暑[あつ]くない=暑[あつ]い|です|。"
+en = "But my dorm room is very comfortable. It isn't too hot."
+ru = "Но в комнате в общежитии очень комфортно. Не слишком жарко."
+uk = "Але в кімнаті в гуртожитку дуже комфортно. Не надто спекотно."
+es = "Pero mi habitación de la residencia es muy cómoda. No hace demasiado calor."
+
+[[dialog]]
 speaker = "山[やま]田[だ]"
-ja = "そうですか。|冷[つめ]たい|お茶[ちゃ]|を|どうぞ|。"
-en = "I see. Have some cold tea."
-ru = "Вот как. Выпей холодного чаю."
-uk = "Он як. Випий холодного чаю."
-es = "Ya veo. Toma un té frío."
+ja = "そうですか。|それ|は|よかった=いい|です|ね|。"
+en = "Really? I'm glad to hear it."
+ru = "Правда? Это хорошо."
+uk = "Справді? Це добре."
+es = "¿Ah, sí? Me alegro."
 
 [[dialog]]
 speaker = "マリア"
+ja = "先[せん]生[せい]|、|冷[つめ]たい|お茶[ちゃ]|を|どうぞ|。"
+en = "Professor, please have some cold tea."
+ru = "Сэнсэй, выпейте холодного чаю."
+uk = "Сенсею, випийте холодного чаю."
+es = "Profesor, tome un té frío."
+
+[[dialog]]
+speaker = "山[やま]田[だ]"
 ja = "ありがとうございます。|いただきます。"
 uses = ["いただきます"]
 en = "Thank you. I'll have some."
@@ -165,11 +212,27 @@ ru = "Спасибо. С удовольствием."
 uk = "Дякую. Із задоволенням."
 es = "Gracias. Con mucho gusto."
 
+[[dialog]]
+speaker = "山[やま]田[だ]"
+ja = "マリア|さん|、|明日[あした]|は|大[だい]学[がく]|へ|来[き]ます|か|。"
+en = "Maria, are you coming to the university tomorrow?"
+ru = "Мария, завтра придёте в университет?"
+uk = "Маріє, завтра прийдете до університету?"
+es = "Maria, ¿mañana viene a la universidad?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "はい|、|行[い]きます|。|九[く]時[じ]|から|授[じゅ]業[ぎょう]|です|。"
+en = "Yes, I'll come. My class is from nine."
+ru = "Да, приду. Занятия с девяти."
+uk = "Так, прийду. Заняття з дев'ятої."
+es = "Sí, iré. Tengo clase a las nueve."
+
 [[question]]
 ja = "寮[りょう]|の|部[へ]屋[や]|は|どう|です|か|。"
 choices = ["狭[せま]い|です|が|、|きれい|です", "広[ひろ]い|です|が|、|うるさい|です"]
 answer = "狭[せま]い|です|が|、|きれい|です"
-source = { prose = [2], dialog = [6] }
+source = { prose = [2], dialog = [9] }
 en = "What is the dorm room like?"
 ru = "Какая комната в общежитии?"
 uk = "Яка кімната в гуртожитку?"
@@ -189,7 +252,7 @@ es = "¿Hasta qué hora abre el restaurante de la residencia?"
 ja = "大[だい]学[がく]|の|町[まち]|は|どんな|町[まち]|です|か|。"
 choices = ["古[ふる]い|です|が|、|にぎやか|です", "新[あたら]しい|です|が|、|静[しず]か|です"]
 answer = "古[ふる]い|です|が|、|にぎやか|です"
-source = { prose = [4], dialog = [10] }
+source = { prose = [4], dialog = [13] }
 en = "What kind of town is the university town?"
 ru = "Какой город, где университет?"
 uk = "Яке місто, де університет?"
@@ -209,7 +272,7 @@ es = "¿Qué compró María en la tienda de segunda mano?"
 ja = "ブラジル|の|湿[しつ]度[ど]|は|高[たか]い|です|か|。"
 choices = ["はい", "いいえ"]
 answer = "いいえ"
-source = { prose = [5], dialog = [12] }
+source = { prose = [5], dialog = [15] }
 en = "Is the humidity high in Brazil?"
 ru = "В Бразилии высокая влажность?"
 uk = "У Бразилії висока вологість?"
@@ -224,6 +287,36 @@ en = "Is Maria going to the university today?"
 ru = "Мария сегодня пойдёт в университет?"
 uk = "Марія сьогодні піде до університету?"
 es = "¿María va a la universidad hoy?"
+
+[[question]]
+ja = "朝[あさ]|、|マリア|さん|の|体[たい]調[ちょう]|は|どう|でした|か|。"
+choices = ["とても|よかった=いい|です", "あまり|よくなかった=いい|です"]
+answer = "あまり|よくなかった=いい|です"
+source = { prose = [6], dialog = [4] }
+en = "How was Maria feeling in the morning?"
+ru = "Как Мария чувствовала себя утром?"
+uk = "Як Марія почувалася зранку?"
+es = "¿Cómo se encontraba Maria por la mañana?"
+
+[[question]]
+ja = "夜[よる]|、|誰[だれ]|が|マリア|さん|の|寮[りょう]|へ|来[き]ました=来[き]ます|か|。"
+choices = ["友[とも]達[だち]", "山[やま]田[だ]|先[せん]生[せい]", "家[か]族[ぞく]"]
+answer = "山[やま]田[だ]|先[せん]生[せい]"
+source = { prose = [7] }
+en = "Who came to Maria's dorm in the evening?"
+ru = "Кто пришёл вечером к Марии в общежитие?"
+uk = "Хто прийшов увечері до Марії в гуртожиток?"
+es = "¿Quién fue por la noche a la residencia de Maria?"
+
+[[question]]
+ja = "明日[あした]|、|マリア|さん|は|大[だい]学[がく]|へ|行[い]きます|か|。"
+choices = ["はい", "いいえ"]
+answer = "はい"
+source = { prose = [8], dialog = [21] }
+en = "Is Maria going to the university tomorrow?"
+ru = "Мария завтра пойдёт в университет?"
+uk = "Марія завтра піде до університету?"
+es = "¿Maria irá mañana a la universidad?"
 
 [[new]]
 ja = "マリア"

@@ -45,6 +45,13 @@ uk = "Каріна й Танака говорили про життя в Інд�
 es = "Karina y Tanaka hablaron de la vida en Indonesia y de la vida en Japón. En Indonesia hace calor, pero los inviernos japoneses son fríos."
 
 [[prose]]
+ja = "日[に]本[ほん]|の|冬[ふゆ]|は|寒[さむ]い|です|が|、|きれい|です|。|山[やま]|も|町[まち]|も|白[しろ]い|です|。"
+en = "Japanese winters are cold, but beautiful. The mountains and the towns are white."
+ru = "Японская зима холодная, но красивая. И горы, и города — белые."
+uk = "Японська зима холодна, але гарна. І гори, і міста — білі."
+es = "Los inviernos en Japón son fríos, pero bonitos. Las montañas y las ciudades están blancas."
+
+[[prose]]
 ja = "夜[よる]|九[く]時[じ]|に|、|カリナ|さん|は|アパート|へ|帰[かえ]りました=帰[かえ]ります|。|田[た]中[なか]|さん|の|家[うち]|は|とても|楽[たの]しい|です|。|また|行[い]きます|。"
 en = "At nine in the evening Karina went back to her apartment. It's a lot of fun at Tanaka's. She'll go again."
 ru = "В девять вечера Карина вернулась в свою квартиру. У Танаки очень весело. Она пойдёт ещё."
@@ -136,6 +143,62 @@ uk = "Ні, дякую."
 es = "No, gracias."
 
 [[dialog]]
+speaker = "田[た]中[なか]"
+ja = "カリナ|さん|、|インドネシア|の|生[せい]活[かつ]|は|どう|です|か|。"
+en = "Karina, what's life like in Indonesia?"
+ru = "Карина, а какая жизнь в Индонезии?"
+uk = "Каріно, а яке життя в Індонезії?"
+es = "Karina, ¿cómo es la vida en Indonesia?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "とても|楽[たの]しい|です|。|でも|、|インドネシア|は|とても|暑[あつ]い|です|よ|。"
+en = "It's a lot of fun. But Indonesia is really hot."
+ru = "Очень весёлая. Но в Индонезии очень жарко."
+uk = "Дуже весела. Але в Індонезії дуже спекотно."
+es = "Muy divertida. Pero en Indonesia hace muchísimo calor."
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "日[に]本[ほん]|の|冬[ふゆ]|は|どう|です|か|。"
+en = "And what's the Japanese winter like?"
+ru = "А японская зима как?"
+uk = "А японська зима як?"
+es = "¿Y el invierno japonés qué tal?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "とても|寒[さむ]い|です|。|でも|、|きれい|です|。|山[やま]|も|町[まち]|も|白[しろ]い|です|。"
+en = "Very cold. But beautiful. The mountains and the towns are white."
+ru = "Очень холодная. Но красивая. И горы, и города белые."
+uk = "Дуже холодна. Але гарна. І гори, і міста білі."
+es = "Muy frío. Pero bonito. Las montañas y las ciudades están blancas."
+
+[[dialog]]
+speaker = "お母[かあ]さん"
+ja = "カリナ|さん|の|アパート|は|どんな|所[ところ]|です|か|。"
+en = "What's your flat like, Karina?"
+ru = "Карина, а какая у вас квартира?"
+uk = "Каріно, а яка у вас квартира?"
+es = "Karina, ¿cómo es su piso?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "部[へ]屋[や]|は|狭[せま]い|です|が|、|便[べん]利[り]|です|。|大[だい]学[がく]|まで|十[じゅっ]分[ぷん]|です|。"
+en = "The room is small, but it's handy. It's ten minutes to the university."
+ru = "Комната маленькая, но удобная. До университета десять минут."
+uk = "Кімната маленька, але зручна. До університету десять хвилин."
+es = "La habitación es pequeña, pero práctica. Está a diez minutos de la universidad."
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "それ|は|便[べん]利[り]|です|ね|。"
+en = "That's handy."
+ru = "Это удобно."
+uk = "Це зручно."
+es = "Qué práctico."
+
+[[dialog]]
 speaker = "カリナ"
 ja = "あ|、|もう|九[く]時[じ]|です|ね|。|そろそろ失[しつ]礼[れい]します。"
 uses = ["失礼[しつれい]します"]
@@ -222,11 +285,31 @@ es = "¿Cómo es el invierno en Japón?"
 ja = "カリナ|さん|は|何[なん]時[じ]|に|アパート|へ|帰[かえ]りました=帰[かえ]ります|か|。"
 choices = ["四[よ]時[じ]", "七[しち]時[じ]", "九[く]時[じ]"]
 answer = "九[く]時[じ]"
-source = { prose = [7], dialog = [11] }
+source = { prose = [8], dialog = [18] }
 en = "What time did Karina go back to her flat?"
 ru = "Во сколько Карина вернулась домой?"
 uk = "О котрій Каріна повернулася додому?"
 es = "¿A qué hora volvió Karina a su piso?"
+
+[[question]]
+ja = "インドネシア|は|どう|です|か|。"
+choices = ["とても|暑[あつ]い|です", "とても|寒[さむ]い|です"]
+answer = "とても|暑[あつ]い|です"
+source = { prose = [6], dialog = [12] }
+en = "What is Indonesia like?"
+ru = "Какая погода в Индонезии?"
+uk = "Яка погода в Індонезії?"
+es = "¿Cómo es Indonesia?"
+
+[[question]]
+ja = "カリナ|さん|の|アパート|から|大[だい]学[がく]|まで|何[なん]分[ぷん]|です|か|。"
+choices = ["五[ご]分[ふん]", "十[じゅっ]分[ぷん]"]
+answer = "十[じゅっ]分[ぷん]"
+source = { prose = [3], dialog = [16] }
+en = "How many minutes is it from Karina's flat to the university?"
+ru = "Сколько минут от квартиры Карины до университета?"
+uk = "Скільки хвилин від квартири Каріни до університету?"
+es = "¿Cuántos minutos hay del piso de Karina a la universidad?"
 
 [[new]]
 ja = "カリナ"
@@ -290,3 +373,10 @@ en = "Japan"
 ru = "Япония"
 uk = "Японія"
 es = "Japón"
+
+[[new]]
+ja = "でも"
+en = "but"
+ru = "но"
+uk = "але"
+es = "pero"

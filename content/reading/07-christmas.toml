@@ -44,6 +44,20 @@ ru = "Открытки я пишу ручкой. А на Новый год от�
 uk = "Листівки я пишу ручкою. А на Новий рік надішлю їх професорові Ямаді."
 es = "Escribo las tarjetas con bolígrafo. Y en Año Nuevo se las enviaré al profesor Yamada."
 
+[[prose]]
+ja = "カリナ|さん|は|ワン|さん|に|チョコレート|を|もらいました=もらいます|。|カリナ|さん|は|もう|ワン|さん|に|プレゼント|を|あげました=あげます|か|。|いいえ|、|まだ|です|。|お正[しょう]月[がつ]|に|あげます|。"
+en = "Karina got chocolate from Wang. Has Karina given Wang a present yet? No, not yet. She'll give him one at New Year."
+ru = "Карина получила от Вана шоколад. А она уже подарила Вану подарок? Нет, ещё нет. Подарит на Новый год."
+uk = "Каріна отримала від Вана шоколад. А вона вже подарувала Вану подарунок? Ні, ще ні. Подарує на Новий рік."
+es = "Karina recibió chocolate de Wang. ¿Ya le ha dado Karina un regalo a Wang? No, todavía no. Se lo dará en Año Nuevo."
+
+[[prose]]
+ja = "土[ど]曜[よう]日[び]|、|カリナ|さん|は|私[わたし]|と|一[いっ]緒[しょ]に|デパート|へ|行[い]きます|。|そして|、|ワン|さん|の|ネクタイ|を|買[か]います|。"
+en = "On Saturday Karina is going to the department store with me. And she'll buy a tie for Wang."
+ru = "В субботу Карина идёт со мной в универмаг. И купит галстук для Вана."
+uk = "У суботу Каріна йде зі мною до універмагу. І купить краватку для Вана."
+es = "El sábado Karina va conmigo a los grandes almacenes. Y comprará una corbata para Wang."
+
 [[dialog]]
 speaker = "カリナ"
 ja = "マリア|さん|、|クリスマス|に|何[なに]|を|もらいました=もらいます|か|。"
@@ -124,6 +138,54 @@ ru = "Тогда я тоже напишу по-японски. И отправл
 uk = "Тоді я теж напишу японською. І надішлю професорові Ямаді."
 es = "Entonces yo también las escribo en japonés. Y se las envío al profesor Yamada."
 
+[[dialog]]
+speaker = "カリナ"
+ja = "マリア|さん|、|ワン|さん|に|何[なに]|を|あげましょうか=あげます|。"
+en = "Maria, what should I give Wang?"
+ru = "Мария, что мне подарить Вану?"
+uk = "Маріє, що мені подарувати Вану?"
+es = "Maria, ¿qué le regalo a Wang?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "もう|何[なに]|か|あげました=あげます|か|。"
+en = "Have you already given him something?"
+ru = "А ты ему уже что-нибудь дарила?"
+uk = "А ти йому вже щось дарувала?"
+es = "¿Ya le has dado algo?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "いいえ|、|まだ|です|。|お正[しょう]月[がつ]|に|あげます|。"
+en = "No, not yet. I'll give it at New Year."
+ru = "Нет, ещё нет. Подарю на Новый год."
+uk = "Ні, ще ні. Подарую на Новий рік."
+es = "No, todavía no. Se lo daré en Año Nuevo."
+
+[[dialog]]
+speaker = "マリア"
+ja = "ネクタイ|は|いかがですか。|一[いっ]緒[しょ]に|デパート|へ|行[い]きませんか=行[い]きます|。"
+en = "How about a tie? Shall we go to the department store together?"
+ru = "Как насчёт галстука? Сходим вместе в универмаг?"
+uk = "Як щодо краватки? Сходимо разом до універмагу?"
+es = "¿Qué tal una corbata? ¿Vamos juntas a los grandes almacenes?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "ええ|、|いいですね。|いつ|行[い]きましょうか=行[い]きます|。"
+en = "Yes, good idea. When shall we go?"
+ru = "Да, давай. Когда пойдём?"
+uk = "Так, давай. Коли підемо?"
+es = "Sí, buena idea. ¿Cuándo vamos?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "土[ど]曜[よう]日[び]|に|行[い]きましょう=行[い]きます|。"
+en = "Let's go on Saturday."
+ru = "Давай в субботу."
+uk = "Давай у суботу."
+es = "Vamos el sábado."
+
 [[question]]
 ja = "マリア|さん|は|お父[とう]さん|に|何[なに]|を|あげました=あげます|か|。"
 choices = ["シャツ", "花[はな]", "カメラ"]
@@ -173,6 +235,26 @@ en = "What language did Karina write her cards in?"
 ru = "На каком языке Карина написала открытки?"
 uk = "Якою мовою Каріна написала листівки?"
 es = "¿En qué idioma escribió Karina sus tarjetas?"
+
+[[question]]
+ja = "カリナ|さん|は|もう|ワン|さん|に|プレゼント|を|あげました=あげます|か|。"
+choices = ["はい|、|もう|あげました=あげます", "いいえ|、|まだ|です"]
+answer = "いいえ|、|まだ|です"
+source = { prose = [7], dialog = [13] }
+en = "Has Karina given Wang a present yet?"
+ru = "Карина уже подарила Вану подарок?"
+uk = "Каріна вже подарувала Вану подарунок?"
+es = "¿Karina ya le ha dado un regalo a Wang?"
+
+[[question]]
+ja = "カリナ|さん|は|ワン|さん|に|何[なに]|を|あげます|か|。"
+choices = ["チョコレート", "ネクタイ", "セーター"]
+answer = "ネクタイ"
+source = { prose = [8], dialog = [14] }
+en = "What is Karina going to give Wang?"
+ru = "Что Карина подарит Вану?"
+uk = "Що Каріна подарує Вану?"
+es = "¿Qué le va a regalar Karina a Wang?"
 
 [[new]]
 ja = "年[ねん]賀[が]状[じょう]"

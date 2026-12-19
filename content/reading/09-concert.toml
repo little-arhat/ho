@@ -51,6 +51,20 @@ ru = "Карина тоже любит джаз, так что на следую
 uk = "Каріна теж любить джаз, тож на наступний концерт піде разом із ними."
 es = "A Karina también le gusta el jazz, así que al próximo concierto irá con ellos."
 
+[[prose]]
+ja = "アンナ|さん|は|コンサート|で|ジャズ|の|CD|を|買[か]いました=買[か]います|。|今[いま]|、|アンナ|さん|は|ジャズ|が|とても|好[す]き|です|。|毎[まい]晩[ばん]|その|CD|を|聞[き]きます|。"
+en = "At the concert Anna bought a jazz CD. Now Anna likes jazz very much. She listens to that CD every evening."
+ru = "На концерте Анна купила джазовый диск. Теперь Анна очень любит джаз. Каждый вечер слушает этот диск."
+uk = "На концерті Анна купила джазовий диск. Тепер Анна дуже любить джаз. Щовечора слухає цей диск."
+es = "En el concierto Anna compró un CD de jazz. Ahora a Anna le gusta mucho el jazz. Escucha ese CD todas las noches."
+
+[[prose]]
+ja = "来[らい]月[げつ]|は|クラシック|の|コンサート|です|。|ワン|さん|と|カリナ|さん|と|アンナ|さん|は|一[いっ]緒[しょ]に|行[い]きます|。"
+en = "Next month there's a classical concert. Wang, Karina and Anna are going together."
+ru = "В следующем месяце — концерт классической музыки. Ван, Карина и Анна пойдут вместе."
+uk = "Наступного місяця — концерт класичної музики. Ван, Каріна й Анна підуть разом."
+es = "El mes que viene hay un concierto de música clásica. Wang, Karina y Anna irán juntos."
+
 [[dialog]]
 speaker = "ワン"
 ja = "もしもし|、|カリナ|さん|。|ワン|です|。"
@@ -165,6 +179,54 @@ ru = "Хорошо. Тогда до субботы."
 uk = "Добре. Тоді до суботи."
 es = "Entendido. Pues hasta el sábado."
 
+[[dialog]]
+speaker = "ワン"
+ja = "アンナ|さん|、|コンサート|は|どう|でした|か|。"
+en = "Anna, how was the concert?"
+ru = "Анна, как тебе концерт?"
+uk = "Анно, як тобі концерт?"
+es = "Anna, ¿qué tal el concierto?"
+
+[[dialog]]
+speaker = "アンナ"
+ja = "とても|よかった=いい|です|。|今[いま]|は|ジャズ|が|とても|好[す]き|です|。|コンサート|で|CD|を|買[か]いました=買[か]います|。"
+en = "It was great. Now I really like jazz. I bought a CD at the concert."
+ru = "Очень понравился. Теперь я очень люблю джаз. Купила на концерте диск."
+uk = "Дуже сподобався. Тепер я дуже люблю джаз. Купила на концерті диск."
+es = "Muy bien. Ahora me gusta mucho el jazz. Compré un CD en el concierto."
+
+[[dialog]]
+speaker = "ワン"
+ja = "よかった=いい|です|。|来[らい]月[げつ]|、|クラシック|の|コンサート|が|あります|。|一[いっ]緒[しょ]にいかがですか。"
+en = "I'm glad. Next month there's a classical concert. Would you like to come?"
+ru = "Вот и хорошо. В следующем месяце будет концерт классики. Пойдёшь со мной?"
+uk = "От і добре. Наступного місяця буде концерт класики. Підеш зі мною?"
+es = "Me alegro. El mes que viene hay un concierto de música clásica. ¿Vienes?"
+
+[[dialog]]
+speaker = "アンナ"
+ja = "ええ|、|行[い]きます|。|カリナ|さん|も|行[い]きます|か|。"
+en = "Yes, I'll come. Is Karina coming too?"
+ru = "Да, пойду. А Карина тоже идёт?"
+uk = "Так, піду. А Каріна теж іде?"
+es = "Sí, voy. ¿Karina también viene?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "はい|。|カリナ|さん|は|クラシック|が|好[す]き|です|から|。"
+en = "Yes. Karina likes classical music."
+ru = "Да. Карина ведь любит классику."
+uk = "Так. Каріна ж любить класику."
+es = "Sí. A Karina le gusta la música clásica."
+
+[[dialog]]
+speaker = "アンナ"
+ja = "じゃ|、|一[いっ]緒[しょ]に|行[い]きましょう=行[い]きます|。|楽[たの]しみにします|。"
+en = "Then let's all go together. I'm looking forward to it."
+ru = "Тогда пойдём все вместе. Буду ждать."
+uk = "Тоді підемо всі разом. Чекатиму."
+es = "Entonces vamos todos juntos. Qué ganas."
+
 [[question]]
 ja = "ワン|さん|は|何[なに]|が|あります|か|。"
 choices = ["コンサート|の|チケット", "映[えい]画[が]|の|チケット"]
@@ -224,6 +286,26 @@ en = "What time does the concert start?"
 ru = "Во сколько начинается концерт?"
 uk = "О котрій починається концерт?"
 es = "¿A qué hora empieza el concierto?"
+
+[[question]]
+ja = "アンナ|さん|は|コンサート|で|何[なに]|を|買[か]いました=買[か]います|か|。"
+choices = ["チケット", "CD", "本[ほん]"]
+answer = "CD"
+source = { prose = [8], dialog = [16] }
+en = "What did Anna buy at the concert?"
+ru = "Что Анна купила на концерте?"
+uk = "Що Анна купила на концерті?"
+es = "¿Qué compró Anna en el concierto?"
+
+[[question]]
+ja = "来[らい]月[げつ]|は|何[なん]|の|コンサート|です|か|。"
+choices = ["ジャズ", "クラシック", "カラオケ"]
+answer = "クラシック"
+source = { prose = [9], dialog = [17] }
+en = "What kind of concert is next month?"
+ru = "Какой концерт будет в следующем месяце?"
+uk = "Який концерт буде наступного місяця?"
+es = "¿De qué es el concierto del mes que viene?"
 
 [[new]]
 ja = "ワン"

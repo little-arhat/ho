@@ -1191,7 +1191,7 @@ example = { ja = "飛[ひ]行[こう]機[き]で大[おお]阪[さか]へ行[い
 [[kanji.word]]
 ja = "行[おこな]います"
 tr = { en = "hold, carry out (an event)", ru = "проводить (мероприятие)", uk = "проводити (захід)", es = "celebrar, realizar (un evento)" }
-example = { ja = "テストは山[やま]田[だ]先[せん]生[せい]が行[おこな]います。", en = "Professor Yamada will give the test.", ru = "Тест проводит Ямада-сэнсэй.", uk = "Тест проводить Ямада-сенсей.", es = "La profesora Yamada hará el examen." }
+example = { ja = "テストは山[やま]田[だ]先[せん]生[せい]が行[おこな]います。", en = "Professor Yamada will give the test.", ru = "Тест проводит Ямада-сэнсэй.", uk = "Тест проводить Ямада-сенсей.", es = "El profesor Yamada hará el examen." }
 
 [[kanji.word]]
 ja = "親[おや]孝[こう]行[こう]"

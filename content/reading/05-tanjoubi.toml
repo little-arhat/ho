@@ -10,11 +10,11 @@ uk = "Мій день народження — 3 квітня. День наро
 es = "Mi cumpleaños es el 3 de abril. El de mi novia es el 20 de septiembre."
 
 [[prose]]
-ja = "誕[たん]生[じょう]日[び]|に|彼[かの]女[じょ]|と|海[うみ]|へ|行[い]きました=行[い]きます|。|家[うち]|から|駅[えき]|まで|歩[ある]いて|行[い]きました=行[い]きます|。|駅[えき]|から|電[でん]車[しゃ]|で|行[い]きました=行[い]きます|。"
-en = "On my birthday I went to the sea with my girlfriend. We walked from home to the station. From the station we went by train."
-ru = "В мой день рождения мы с девушкой поехали на море. От дома до вокзала шли пешком. От вокзала — на электричке."
-uk = "На мій день народження ми з дівчиною поїхали на море. Від дому до вокзалу йшли пішки. Від вокзалу — електричкою."
-es = "El día de mi cumpleaños fui al mar con mi novia. De casa a la estación fuimos a pie. Desde la estación, en tren."
+ja = "誕[たん]生[じょう]日[び]|に|彼[かの]女[じょ]|と|海[うみ]|へ|行[い]きます|。|家[うち]|から|駅[えき]|まで|歩[ある]いて|行[い]きます|。|駅[えき]|から|電[でん]車[しゃ]|で|行[い]きます|。"
+en = "On my birthday I'm going to the sea with my girlfriend. We'll walk from home to the station. From the station we'll go by train."
+ru = "В мой день рождения мы с девушкой едем на море. От дома до вокзала пойдём пешком. От вокзала — на электричке."
+uk = "На мій день народження ми з дівчиною їдемо на море. Від дому до вокзалу підемо пішки. Від вокзалу — електричкою."
+es = "El día de mi cumpleaños voy al mar con mi novia. De casa a la estación iremos a pie. Desde la estación, en tren."
 
 [[prose]]
 ja = "電[でん]車[しゃ]|は|特[とっ]急[きゅう]|じゃ ありません|。|普[ふ]通[つう]|です|。|でも|、|海[うみ]|まで|一[いち]時[じ]間[かん]|です|。"
@@ -24,11 +24,11 @@ uk = "Потяг не експрес. Звичайна електричка. А�
 es = "El tren no es un exprés. Es un tren local. Pero hasta el mar solo hay una hora."
 
 [[prose]]
-ja = "来[らい]月[げつ]|、|彼[かの]女[じょ]|の|家[か]族[ぞく]|が|新[しん]大[おお]阪[さか]|から|東[とう]京[きょう]|へ|来[き]ます|。|五[ご]月[がつ]|五日[いつか]|に|来[き]ます|。"
-en = "Next month her family is coming to Tokyo from Shin-Osaka. They're coming on May 5."
-ru = "В следующем месяце её семья приезжает в Токио из Син-Осаки. Они приедут 5 мая."
-uk = "Наступного місяця її родина приїжджає до Токіо із Сін-Осаки. Вони приїдуть 5 травня."
-es = "El mes que viene su familia viene a Tokio desde Shin-Osaka. Llegan el 5 de mayo."
+ja = "再[さ]来[らい]月[げつ]|、|彼[かの]女[じょ]|の|家[か]族[ぞく]|が|新[しん]大[おお]阪[さか]|から|東[とう]京[きょう]|へ|来[き]ます|。|五[ご]月[がつ]|五日[いつか]|に|来[き]ます|。"
+en = "The month after next her family is coming to Tokyo from Shin-Osaka. They're coming on May 5."
+ru = "Через месяц её семья приезжает в Токио из Син-Осаки. Они приедут 5 мая."
+uk = "Через місяць її родина приїжджає до Токіо із Сін-Осаки. Вони приїдуть 5 травня."
+es = "Dentro de dos meses su familia viene a Tokio desde Shin-Osaka. Llegan el 5 de mayo."
 
 [[prose]]
 ja = "九[く]月[がつ]|二十日[はつか]|、|彼[かの]女[じょ]|の|誕[たん]生[じょう]日[び]|に|は|、|新[しん]幹[かん]線[せん]|で|京[きょう]都[と]|へ|行[い]きます|。"
@@ -36,6 +36,20 @@ en = "On September 20, her birthday, we'll go to Kyoto by Shinkansen."
 ru = "20 сентября, в её день рождения, мы поедем в Киото на синкансэне."
 uk = "20 вересня, на її день народження, ми поїдемо до Кіото синкансеном."
 es = "El 20 de septiembre, el día de su cumpleaños, iremos a Kioto en el Shinkansen."
+
+[[prose]]
+ja = "彼[かの]女[じょ]|の|家[か]族[ぞく]|は|五[ご]月[がつ]|十日[とおか]|に|新[しん]大[おお]阪[さか]|へ|帰[かえ]ります|。|五[ご]月[がつ]|九日[ここのか]|に|、|私[わたし]|は|彼[かの]女[じょ]|の|家[か]族[ぞく]|と|美[び]術[じゅつ]館[かん]|へ|行[い]きます|。"
+en = "Her family goes back to Shin-Osaka on May 10. On May 9 I'm going to a museum with her family."
+ru = "Её семья уезжает обратно в Син-Осаку 10 мая. А 9 мая я иду в музей с её семьёй."
+uk = "Її родина повертається до Сін-Осаки 10 травня. А 9 травня я йду до музею з її родиною."
+es = "Su familia vuelve a Shin-Osaka el 10 de mayo. El 9 de mayo voy a un museo con su familia."
+
+[[prose]]
+ja = "去[きょ]年[ねん]|の|誕[たん]生[じょう]日[び]|に|は|、|どこ|へ|も|行[い]きませんでした=行[い]きます|。|九[く]時[じ]から|五[ご]時[じ]まで|働[はたら]きました=働[はたら]きます|。"
+en = "On my birthday last year I didn't go anywhere. I worked from nine to five."
+ru = "В прошлый день рождения я никуда не ездил. Работал с девяти до пяти."
+uk = "Минулого дня народження я нікуди не їздив. Працював з дев'ятої до п'ятої."
+es = "En mi cumpleaños del año pasado no fui a ningún sitio. Trabajé de nueve a cinco."
 
 [[dialog]]
 speaker = "由[ゆ]紀[き]"
@@ -109,6 +123,38 @@ ru = "Пятого мая. А десятого уезжают обратно."
 uk = "П'ятого травня. А десятого їдуть назад."
 es = "El 5 de mayo. Y se vuelven el día 10."
 
+[[dialog]]
+speaker = "由[ゆ]紀[き]"
+ja = "五[ご]月[がつ]|九日[ここのか]|に|家[か]族[ぞく]|と|美[び]術[じゅつ]館[かん]|へ|行[い]きます|。|木[き]村[むら]|さん|も|行[い]きます|か|。"
+en = "On May 9 I'm going to a museum with my family. Are you coming too, Mr. Kimura?"
+ru = "Девятого мая я иду с семьёй в музей. Кимура-сан, пойдёте с нами?"
+uk = "Дев'ятого травня я йду з родиною до музею. Кімуро-сан, підете з нами?"
+es = "El 9 de mayo voy a un museo con mi familia. ¿Viene usted también, Kimura?"
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "はい|、|行[い]きます|。|何[なん]|で|行[い]きます|か|。"
+en = "Yes, I'll come. How are we going?"
+ru = "Да, пойду. А на чём поедем?"
+uk = "Так, піду. А чим поїдемо?"
+es = "Sí, voy. ¿En qué vamos?"
+
+[[dialog]]
+speaker = "由[ゆ]紀[き]"
+ja = "駅[えき]|から|歩[ある]いて|行[い]きます|。|木[き]村[むら]|さん|は|去[きょ]年[ねん]|の|誕[たん]生[じょう]日[び]|に|どこ|へ|行[い]きました=行[い]きます|か|。"
+en = "We'll walk from the station. Where did you go on your birthday last year?"
+ru = "От вокзала пешком. А куда вы ездили в прошлый день рождения?"
+uk = "Від вокзалу пішки. А куди ви їздили минулого дня народження?"
+es = "Desde la estación, a pie. ¿Y adónde fue usted en su cumpleaños del año pasado?"
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "どこ|へ|も|行[い]きませんでした=行[い]きます|。|九[く]時[じ]から|五[ご]時[じ]まで|働[はたら]きました=働[はたら]きます|。"
+en = "Nowhere. I worked from nine to five."
+ru = "Никуда. Работал с девяти до пяти."
+uk = "Нікуди. Працював з дев'ятої до п'ятої."
+es = "A ningún sitio. Trabajé de nueve a cinco."
+
 [[question]]
 ja = "木[き]村[むら]|さん|の|誕[たん]生[じょう]日[び]|は|いつ|です|か|。"
 choices = ["四[し]月[がつ]|三日[みっか]", "五[ご]月[がつ]|五日[いつか]", "九[く]月[がつ]|二十日[はつか]"]
@@ -158,6 +204,16 @@ en = "When is Yuki's family coming?"
 ru = "Когда приезжает семья Юки?"
 uk = "Коли приїжджає родина Юкі?"
 es = "¿Cuándo viene la familia de Yuki?"
+
+[[question]]
+ja = "木[き]村[むら]|さん|は|去[きょ]年[ねん]|の|誕[たん]生[じょう]日[び]|に|どこ|へ|行[い]きました=行[い]きます|か|。"
+choices = ["海[うみ]|へ|行[い]きました=行[い]きます", "どこ|へ|も|行[い]きませんでした=行[い]きます"]
+answer = "どこ|へ|も|行[い]きませんでした=行[い]きます"
+source = { prose = [7], dialog = [13] }
+en = "Where did Kimura go on his birthday last year?"
+ru = "Куда Кимура ездил в прошлый день рождения?"
+uk = "Куди Кімура їздив минулого дня народження?"
+es = "¿Adónde fue Kimura en su cumpleaños del año pasado?"
 
 [[new]]
 ja = "由[ゆ]紀[き]"

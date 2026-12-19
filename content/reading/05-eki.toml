@@ -37,6 +37,20 @@ ru = "От станции Киото до художественного муз�
 uk = "Від станції Кіото до художнього музею вона поїде таксі. Стоянка таксі — під станцією."
 es = "De la estación de Kioto al museo de arte irá en taxi. La parada de taxis está en el sótano de la estación."
 
+[[prose]]
+ja = "マリア|さん|は|一[いち]番[ばん]線[せん]|へ|行[い]きました=行[い]きます|。|でも|、|急[きゅう]行[こう]|は|三[さん]番[ばん]線[せん]=番[ばん]線[せん]|です|。|マリア|さん|は|九[く]時[じ]|十[じゅっ]分[ぷん]|の|急[きゅう]行[こう]|で|行[い]きませんでした=行[い]きます|。"
+en = "Maria went to platform 1. But the express leaves from platform 3. Maria didn't catch the 9:10 express."
+ru = "Мария пошла на первую платформу. Но экспресс отходит с третьей. На экспресс в 9:10 Мария не попала."
+uk = "Марія пішла на першу платформу. Але експрес відходить із третьої. На експрес о 9:10 Марія не встигла."
+es = "Maria fue al andén 1. Pero el expreso sale del andén 3. Maria no tomó el expreso de las 9:10."
+
+[[prose]]
+ja = "マリア|さん|は|九[く]時[じ]|半[はん]|の|特[とっ]急[きゅう]|で|京[きょう]都[と]|へ|行[い]きました=行[い]きます|。|そして|、|十[じゅう]一[いち]時[じ]=時[じ]|に|タクシー|で|美[び]術[じゅつ]館[かん]|へ|行[い]きました=行[い]きます|。"
+en = "Maria went to Kyoto on the 9:30 limited express. And at eleven she went to the museum by taxi."
+ru = "Мария поехала в Киото на скором поезде в 9:30. А в одиннадцать на такси поехала в музей."
+uk = "Марія поїхала до Кіото швидким поїздом о 9:30. А об одинадцятій таксі поїхала до музею."
+es = "Maria fue a Kioto en el rápido de las 9:30. Y a las once fue en taxi al museo."
+
 [[dialog]]
 speaker = "マリア"
 ja = "すみません|。|京[きょう]都[と]|へ|行[い]きます|。|何[なん]番[ばん]線[せん]=番[ばん]線[せん]|です|か|。"
@@ -119,6 +133,46 @@ ru = "Не за что."
 uk = "Нема за що."
 es = "De nada."
 
+[[dialog]]
+speaker = "マリア"
+ja = "すみません|。|この|電[でん]車[しゃ]|は|京[きょう]都[と]|へ|行[い]きます|か|。"
+en = "Excuse me. Does this train go to Kyoto?"
+ru = "Простите. Этот поезд идёт в Киото?"
+uk = "Перепрошую. Цей поїзд іде до Кіото?"
+es = "Perdone. ¿Este tren va a Kioto?"
+
+[[dialog]]
+speaker = "駅[えき]員[いん]"
+ja = "いいえ|、|これ|は|普[ふ]通[つう]|です|。|京[きょう]都[と]|へ|は|行[い]きません=行[い]きます|。"
+en = "No, this is a local train. It doesn't go to Kyoto."
+ru = "Нет, это пригородный. В Киото он не идёт."
+uk = "Ні, це приміський. До Кіото він не їде."
+es = "No, este es un tren local. No va a Kioto."
+
+[[dialog]]
+speaker = "マリア"
+ja = "あ|、|急[きゅう]行[こう]|は|三[さん]番[ばん]線[せん]=番[ばん]線[せん]|です|ね|。|九[く]時[じ]|十[じゅっ]分[ぷん]|の|急[きゅう]行[こう]|は|…"
+en = "Oh, the express is on platform 3, right. The 9:10 express…"
+ru = "Ой, экспресс же с третьей платформы. А экспресс в 9:10…"
+uk = "Ой, експрес же з третьої платформи. А експрес о 9:10…"
+es = "Ay, el expreso sale del andén 3, ¿verdad? El expreso de las 9:10…"
+
+[[dialog]]
+speaker = "駅[えき]員[いん]"
+ja = "九[く]時[じ]|十[じゅっ]分[ぷん]|の|急[きゅう]行[こう]|は|行[い]きました=行[い]きます|。|次[つぎ]|は|九[く]時[じ]|半[はん]|の|特[とっ]急[きゅう]|です|。"
+en = "The 9:10 express has left. The next one is the 9:30 limited express."
+ru = "Экспресс в 9:10 уже ушёл. Следующий — скорый в 9:30."
+uk = "Експрес о 9:10 уже пішов. Наступний — швидкий о 9:30."
+es = "El expreso de las 9:10 ya salió. El siguiente es el rápido de las 9:30."
+
+[[dialog]]
+speaker = "マリア"
+ja = "そうですか。|じゃ|、|特[とっ]急[きゅう]|で|行[い]きます|。|どうもすみません。"
+en = "I see. Then I'll take the limited express. Thank you so much."
+ru = "Понятно. Тогда поеду на скором. Спасибо большое."
+uk = "Зрозуміло. Тоді поїду швидким. Щиро дякую."
+es = "Ya veo. Entonces iré en el rápido. Muchas gracias."
+
 [[question]]
 ja = "マリア|さん|は|今日[きょう]|、|どこ|へ|行[い]きます|か|。"
 choices = ["京[きょう]都[と]", "新[しん]大[おお]阪[さか]"]
@@ -169,6 +223,26 @@ ru = "Где стоянка такси на вокзале в Киото?"
 uk = "Де стоянка таксі на вокзалі в Кіото?"
 es = "¿Dónde está la parada de taxis de la estación de Kioto?"
 
+[[question]]
+ja = "マリア|さん|は|九[く]時[じ]|十[じゅっ]分[ぷん]|の|急[きゅう]行[こう]|で|行[い]きました=行[い]きます|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [6], dialog = [14] }
+en = "Did Maria take the 9:10 express?"
+ru = "Мария поехала на экспрессе в 9:10?"
+uk = "Марія поїхала експресом о 9:10?"
+es = "¿Maria tomó el expreso de las 9:10?"
+
+[[question]]
+ja = "マリア|さん|は|何[なん]|で|京[きょう]都[と]|へ|行[い]きました=行[い]きます|か|。"
+choices = ["急[きゅう]行[こう]", "特[とっ]急[きゅう]", "新[しん]幹[かん]線[せん]"]
+answer = "特[とっ]急[きゅう]"
+source = { prose = [7], dialog = [15] }
+en = "What did Maria take to Kyoto?"
+ru = "На чём Мария поехала в Киото?"
+uk = "Чим Марія поїхала до Кіото?"
+es = "¿En qué fue Maria a Kioto?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"
@@ -196,3 +270,17 @@ en = "platform number …"
 ru = "платформа № …"
 uk = "платформа № …"
 es = "andén número …"
+
+[[new]]
+ja = "時[じ]"
+en = "… o'clock"
+ru = "… час(ов)"
+uk = "… година"
+es = "las … (hora)"
+
+[[new]]
+ja = "そして"
+en = "and, and then"
+ru = "и, а затем"
+uk = "і, а потім"
+es = "y, y luego"

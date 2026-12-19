@@ -37,6 +37,13 @@ ru = "В Токио — вечер четверга. В Нью-Йорке — у
 uk = "У Токіо — вечір четверга. У Нью-Йорку — ранок четверга."
 es = "En Tokio es jueves por la noche. En Nueva York es jueves por la mañana."
 
+[[prose]]
+ja = "明日[あした]|の|朝[あさ]|七[しち]時[じ]|、|ニューヨーク|は|木[もく]曜[よう]日[び]|の|午[ご]後[ご]|五[ご]時[じ]=時[じ]|です|。|アンナ|さん|の|大[だい]学[がく]|は|五[ご]時[じ]=時[じ]|に|終[お]わります|。|マリア|さん|は|七[しち]時[じ]|に|起[お]きます|。"
+en = "At seven tomorrow morning it will be five on Thursday afternoon in New York. Anna's university finishes at five. Maria gets up at seven."
+ru = "Завтра в семь утра в Нью-Йорке будет пять часов вечера четверга. Университет Анны заканчивается в пять. Мария встаёт в семь."
+uk = "Завтра о сьомій ранку в Нью-Йорку буде п'ята вечора четверга. Університет Анни закінчується о п'ятій. Марія встає о сьомій."
+es = "Mañana a las siete de la mañana, en Nueva York serán las cinco de la tarde del jueves. La universidad de Anna termina a las cinco. Maria se levanta a las siete."
+
 [[dialog]]
 speaker = "マリア"
 ja = "もしもし|、|アンナ|さん|。|マリア|です|。"
@@ -110,6 +117,30 @@ ru = "Сложно! Ну, а я сегодня лягу в одиннадцат�
 uk = "Складно! Ну, а я сьогодні ляжу об одинадцятій."
 es = "¡Qué lío! Bueno, yo esta noche me acuesto a las once."
 
+[[dialog]]
+speaker = "アンナ"
+ja = "マリア|さん|、|明日[あした]|は|何[なん]時[じ]|に|起[お]きます|か|。"
+en = "Maria, what time do you get up tomorrow?"
+ru = "Мария, а во сколько ты завтра встаёшь?"
+uk = "Маріє, а о котрій ти завтра встаєш?"
+es = "Maria, ¿a qué hora te levantas mañana?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "七[しち]時[じ]|に|起[お]きます|。|ニューヨーク|は|午[ご]後[ご]|五[ご]時[じ]=時[じ]|です|ね|。"
+en = "At seven. That's five in the afternoon in New York, isn't it."
+ru = "В семь. В Нью-Йорке это пять вечера, да?"
+uk = "О сьомій. У Нью-Йорку це п'ята вечора, так?"
+es = "A las siete. En Nueva York son las cinco de la tarde, ¿no?"
+
+[[dialog]]
+speaker = "アンナ"
+ja = "はい|。|大[だい]学[がく]|は|五[ご]時[じ]=時[じ]|に|終[お]わります|。|じゃ|、|また|明日[あした]|。"
+en = "Yes. The university finishes at five. Well then, see you tomorrow."
+ru = "Да. Университет заканчивается в пять. Ну, до завтра."
+uk = "Так. Університет закінчується о п'ятій. Ну, до завтра."
+es = "Sí. La universidad termina a las cinco. Bueno, hasta mañana."
+
 [[question]]
 ja = "今[いま]|、|東[とう]京[きょう]|は|何[なん]時[じ]|です|か|。"
 choices = ["午[ご]前[ぜん]|七[しち]時[じ]", "午[ご]後[ご]|八[はち]時[じ]=時[じ]", "午[ご]後[ご]|九[く]時[じ]"]
@@ -159,6 +190,16 @@ en = "Is it morning or evening in New York now?"
 ru = "В Нью-Йорке сейчас утро или вечер?"
 uk = "У Нью-Йорку зараз ранок чи вечір?"
 es = "¿En Nueva York ahora es por la mañana o por la noche?"
+
+[[question]]
+ja = "明日[あした]|の|朝[あさ]|七[しち]時[じ]|、|ニューヨーク|は|何[なん]時[じ]|です|か|。"
+choices = ["午[ご]前[ぜん]|七[しち]時[じ]", "午[ご]後[ご]|五[ご]時[じ]=時[じ]", "午[ご]後[ご]|九[く]時[じ]"]
+answer = "午[ご]後[ご]|五[ご]時[じ]=時[じ]"
+source = { prose = [6], dialog = [11] }
+en = "At seven tomorrow morning, what time is it in New York?"
+ru = "Который час будет в Нью-Йорке завтра в семь утра?"
+uk = "Котра година буде в Нью-Йорку завтра о сьомій ранку?"
+es = "Mañana a las siete de la mañana, ¿qué hora es en Nueva York?"
 
 [[new]]
 ja = "東[とう]京[きょう]"

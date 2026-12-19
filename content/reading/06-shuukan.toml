@@ -44,6 +44,13 @@ ru = "Телевизор смотрю не так уж часто. Но иног
 uk = "Телевізор дивлюся не так уже й часто. Але іноді дивлюся відео. Японською."
 es = "No veo mucho la tele. Pero a veces veo vídeos. Vídeos en japonés."
 
+[[prose]]
+ja = "来[らい]週[しゅう]|の|日[にち]曜[よう]日[び]|、|山[やま]田[だ]|先[せん]生[せい]|と|一[いっ]緒[しょ]に|美[び]術[じゅつ]館[かん]|へ|行[い]きます|。|十[じゅう]時[じ]=時[じ]|に|駅[えき]|で|会[あ]います|。|美[び]術[じゅつ]館[かん]|の|後[あと]で|、|レストラン|で|昼[ひる]ご飯[はん]|を|食[た]べます|。"
+en = "Next Sunday I'm going to a museum with Professor Yamada. We're meeting at the station at ten. After the museum we'll have lunch at a restaurant."
+ru = "В следующее воскресенье я иду в музей с профессором Ямадой. Встречаемся в десять на станции. После музея пообедаем в ресторане."
+uk = "Наступної неділі я йду до музею з професором Ямадою. Зустрічаємося о десятій на станції. Після музею пообідаємо в ресторані."
+es = "El domingo que viene voy a un museo con el profesor Yamada. Quedamos a las diez en la estación. Después del museo comeremos en un restaurante."
+
 [[dialog]]
 speaker = "山[やま]田[だ]"
 ja = "カリナ|さん|は|煙草[たばこ]|を|吸[す]います|か|。"
@@ -132,6 +139,54 @@ ru = "Это хорошо."
 uk = "Це добре."
 es = "Eso está bien."
 
+[[dialog]]
+speaker = "カリナ"
+ja = "先[せん]生[せい]|は|日[にち]曜[よう]日[び]|に|何[なに]|を|します|か|。"
+en = "What do you do on Sundays, Professor Yamada?"
+ru = "А вы что делаете по воскресеньям, сэнсэй?"
+uk = "А ви що робите в неділю, сенсей?"
+es = "¿Y usted qué hace los domingos, profesor?"
+
+[[dialog]]
+speaker = "山[やま]田[だ]"
+ja = "時[とき]々[どき]|美[び]術[じゅつ]館[かん]|へ|行[い]きます|。|来[らい]週[しゅう]|の|日[にち]曜[よう]日[び]|、|一[いっ]緒[しょ]に|行[い]きませんか=行[い]きます|。"
+en = "I sometimes go to a museum. Would you like to come with me next Sunday?"
+ru = "Иногда хожу в музей. Не хотите пойти со мной в следующее воскресенье?"
+uk = "Іноді ходжу до музею. Не хочете піти зі мною наступної неділі?"
+es = "A veces voy a un museo. ¿Quiere venir conmigo el domingo que viene?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "ええ|、|いいですね。|何[なん]時[じ]|に|会[あ]いましょうか=会[あ]います|。"
+en = "Yes, I'd love to. What time shall we meet?"
+ru = "Да, с удовольствием. Во сколько встретимся?"
+uk = "Так, залюбки. О котрій зустрінемося?"
+es = "Sí, me encantaría. ¿A qué hora quedamos?"
+
+[[dialog]]
+speaker = "山[やま]田[だ]"
+ja = "十[じゅう]時[じ]=時[じ]|に|駅[えき]|で|会[あ]いましょう=会[あ]います|。|美[び]術[じゅつ]館[かん]|の|後[あと]で|、|レストラン|で|昼[ひる]ご飯[はん]|を|食[た]べましょう=食[た]べます|。"
+en = "Let's meet at the station at ten. After the museum, let's have lunch at a restaurant."
+ru = "Давайте встретимся в десять на станции. А после музея пообедаем в ресторане."
+uk = "Давайте зустрінемося о десятій на станції. А після музею пообідаємо в ресторані."
+es = "Quedemos a las diez en la estación. Después del museo, comamos en un restaurante."
+
+[[dialog]]
+speaker = "カリナ"
+ja = "先[せん]生[せい]|は|お|酒[さけ]|を|飲[の]みます|か|。"
+en = "Do you drink, Professor Yamada?"
+ru = "А вы пьёте, сэнсэй?"
+uk = "А ви п'єте, сенсей?"
+es = "¿Usted bebe alcohol, profesor?"
+
+[[dialog]]
+speaker = "山[やま]田[だ]"
+ja = "ええ|、|時[とき]々[どき]|ビール|を|飲[の]みます|。|でも|、|昼[ひる]|は|飲[の]みません=飲[の]みます|。"
+en = "Yes, I sometimes have a beer. But not at lunchtime."
+ru = "Да, иногда пью пиво. Но днём не пью."
+uk = "Так, іноді п'ю пиво. Але вдень не п'ю."
+es = "Sí, a veces tomo cerveza. Pero no a mediodía."
+
 [[question]]
 ja = "カリナ|さん|は|煙草[たばこ]|を|吸[す]います|か|。"
 choices = ["はい", "いいえ"]
@@ -182,6 +237,26 @@ ru = "Карина часто ест мясо?"
 uk = "Каріна часто їсть м'ясо?"
 es = "¿Karina come carne a menudo?"
 
+[[question]]
+ja = "カリナ|さん|は|来[らい]週[しゅう]|の|日[にち]曜[よう]日[び]|に|誰[だれ]|と|美[び]術[じゅつ]館[かん]|へ|行[い]きます|か|。"
+choices = ["家[か]族[ぞく]", "山[やま]田[だ]|先[せん]生[せい]", "一[ひと]人[り]で"]
+answer = "山[やま]田[だ]|先[せん]生[せい]"
+source = { prose = [7], dialog = [13] }
+en = "Who is Karina going to the museum with next Sunday?"
+ru = "С кем Карина идёт в музей в следующее воскресенье?"
+uk = "З ким Каріна йде до музею наступної неділі?"
+es = "¿Con quién va Karina al museo el domingo que viene?"
+
+[[question]]
+ja = "カリナ|さん|と|山[やま]田[だ]|先[せん]生[せい]|は|何[なん]時[じ]|に|どこ|で|会[あ]います|か|。"
+choices = ["十[じゅう]時[じ]=時[じ]|に|駅[えき]|で", "十[じゅう]時[じ]=時[じ]|に|美[び]術[じゅつ]館[かん]|で", "九[く]時[じ]|に|駅[えき]|で"]
+answer = "十[じゅう]時[じ]=時[じ]|に|駅[えき]|で"
+source = { prose = [7], dialog = [15] }
+en = "When and where are Karina and Professor Yamada meeting?"
+ru = "Когда и где встречаются Карина и профессор Ямада?"
+uk = "Коли й де зустрічаються Каріна та професор Ямада?"
+es = "¿Cuándo y dónde quedan Karina y el profesor Yamada?"
+
 [[new]]
 ja = "静[しず]か"
 en = "quiet"
@@ -216,3 +291,10 @@ en = "Karina (a name)"
 ru = "Карина (имя)"
 uk = "Карина (ім'я)"
 es = "Karina (nombre)"
+
+[[new]]
+ja = "時[じ]"
+en = "… o'clock"
+ru = "… час(ов)"
+uk = "… година"
+es = "las … (hora)"

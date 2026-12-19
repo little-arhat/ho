@@ -116,8 +116,8 @@ answer = "はい"
 source = { prose = [1] }
 en = "Is Yamada a university teacher?"
 ru = "Ямада — преподаватель университета?"
-uk = "Ямада — викладачка університету?"
-es = "¿Yamada es profesora de universidad?"
+uk = "Ямада — викладач університету?"
+es = "¿Yamada es profesor de universidad?"
 
 [[new]]
 ja = "山[やま]田[だ]"

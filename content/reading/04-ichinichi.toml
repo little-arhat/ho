@@ -24,12 +24,12 @@ uk = "Щовечора я навчаюся. З восьмої до десято�
 es = "Estudio todas las noches. Estudio de ocho a diez. Y me acuesto a las once."
 
 [[prose]]
-ja = "昨日[きのう]|は|勉[べん]強[きょう]しませんでした=勉[べん]強[きょう]します|。|十[じゅう]時[じ]=時[じ]|まで|働[はたら]きました=働[はたら]きます|。|大[たい]変[へん]ですね。"
+ja = "昨日[きのう]|は|勉[べん]強[きょう]しませんでした=勉[べん]強[きょう]します|。|十[じゅう]時[じ]=時[じ]|まで|働[はたら]きました=働[はたら]きます|。|そして|、|十[じゅう]二[に]時[じ]=時[じ]|に|寝[ね]ました=寝[ね]ます|。|大[たい]変[へん]ですね。"
 uses = ["大変[たいへん]ですね"]
-en = "Yesterday I didn't study. I worked until ten. Tough, isn't it?"
-ru = "Вчера я не занималась. Работала до десяти. Тяжело, правда?"
-uk = "Учора я не навчалася. Працювала до десятої. Важко, правда?"
-es = "Ayer no estudié. Trabajé hasta las diez. Duro, ¿verdad?"
+en = "Yesterday I didn't study. I worked until ten. And I went to bed at twelve. Tough, isn't it?"
+ru = "Вчера я не занималась. Работала до десяти. А легла в двенадцать. Тяжело, правда?"
+uk = "Учора я не навчалася. Працювала до десятої. А лягла о дванадцятій. Важко, правда?"
+es = "Ayer no estudié. Trabajé hasta las diez. Y me acosté a las doce. Duro, ¿verdad?"
 
 [[prose]]
 ja = "今日[きょう]|は|土[ど]曜[よう]日[び]|です|。|休[やす]み|です|。|十[じゅう]時[じ]=時[じ]|に|起[お]きました=起[お]きます|。|明日[あした]|も|休[やす]みます|。"
@@ -37,6 +37,13 @@ en = "Today is Saturday. It's my day off. I got up at ten. Tomorrow I'm off too.
 ru = "Сегодня суббота. Выходной. Я встала в десять. Завтра тоже отдыхаю."
 uk = "Сьогодні субота. Вихідний. Я встала о десятій. Завтра теж відпочиваю."
 es = "Hoy es sábado. Es mi día libre. Me levanté a las diez. Mañana también descanso."
+
+[[prose]]
+ja = "田[た]中[なか]|さん|は|医[い]者[しゃ]|です|。|毎[まい]朝[あさ]|五[ご]時[じ]=時[じ]|半[はん]|に|起[お]きます|。|土[ど]曜[よう]日[び]|も|働[はたら]きます|。|そして|、|毎[まい]晩[ばん]|九[く]時[じ]|に|寝[ね]ます|。"
+en = "Mr. Tanaka is a doctor. He gets up at half past five every morning. He works on Saturdays too. And he goes to bed at nine every night."
+ru = "Танака-сан — врач. Каждое утро он встаёт в половине шестого. По субботам тоже работает. А спать ложится каждый вечер в девять."
+uk = "Танака-сан — лікар. Щоранку він встає о пів на шосту. У суботу теж працює. А спати лягає щовечора о дев'ятій."
+es = "El señor Tanaka es médico. Se levanta todas las mañanas a las cinco y media. También trabaja los sábados. Y se acuesta todas las noches a las nueve."
 
 [[dialog]]
 speaker = "田[た]中[なか]"
@@ -103,6 +110,38 @@ ru = "Да, в субботу и воскресенье я отдыхаю."
 uk = "Так, у суботу й неділю я відпочиваю."
 es = "Sí, el sábado y el domingo descanso."
 
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "私[わたし]|は|土[ど]曜[よう]日[び]|も|働[はたら]きます|。|日[にち]曜[よう]日[び]|は|休[やす]みます|。"
+en = "I work on Saturdays too. I rest on Sundays."
+ru = "А я работаю и по субботам. Отдыхаю по воскресеньям."
+uk = "А я працюю й у суботу. Відпочиваю в неділю."
+es = "Yo trabajo también los sábados. Descanso los domingos."
+
+[[dialog]]
+speaker = "マリア"
+ja = "大[たい]変[へん]ですね。|田[た]中[なか]|さん|は|昨日[きのう]|何[なん]時[じ]|に|寝[ね]ました=寝[ね]ます|か|。"
+en = "That's hard. What time did you go to bed yesterday, Mr. Tanaka?"
+ru = "Тяжело. Танака-сан, а во сколько вы вчера легли спать?"
+uk = "Важко. Танако-сан, а о котрій ви вчора лягли спати?"
+es = "Qué duro. Señor Tanaka, ¿a qué hora se acostó ayer?"
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "九[く]時[じ]|に|寝[ね]ました=寝[ね]ます|。|毎[まい]晩[ばん]|九[く]時[じ]|に|寝[ね]ます|。"
+en = "At nine. I go to bed at nine every night."
+ru = "В девять. Я каждый вечер ложусь в девять."
+uk = "О дев'ятій. Я щовечора лягаю о дев'ятій."
+es = "A las nueve. Me acuesto todas las noches a las nueve."
+
+[[dialog]]
+speaker = "マリア"
+ja = "そうですか。|私[わたし]|は|十[じゅう]二[に]時[じ]=時[じ]|に|寝[ね]ました=寝[ね]ます|。"
+en = "I see. I went to bed at twelve."
+ru = "Вот как. А я легла в двенадцать."
+uk = "Он як. А я лягла о дванадцятій."
+es = "Vaya. Yo me acosté a las doce."
+
 [[question]]
 ja = "マリア|さん|は|毎[まい]朝[あさ]|何[なん]時[じ]|に|起[お]きます|か|。"
 choices = ["五[ご]時[じ]=時[じ]|半[はん]", "六[ろく]時[じ]=時[じ]|半[はん]", "七[しち]時[じ]"]
@@ -152,6 +191,26 @@ en = "What day is it today?"
 ru = "Какой сегодня день недели?"
 uk = "Який сьогодні день тижня?"
 es = "¿Qué día es hoy?"
+
+[[question]]
+ja = "田[た]中[なか]|さん|は|土[ど]曜[よう]日[び]|も|働[はたら]きます|か|。"
+choices = ["はい", "いいえ"]
+answer = "はい"
+source = { prose = [6], dialog = [9] }
+en = "Does Tanaka work on Saturdays too?"
+ru = "Танака работает и по субботам?"
+uk = "Танака працює й у суботу?"
+es = "¿Tanaka trabaja también los sábados?"
+
+[[question]]
+ja = "マリア|さん|は|昨日[きのう]|何[なん]時[じ]|に|寝[ね]ました=寝[ね]ます|か|。"
+choices = ["九[く]時[じ]", "十[じゅう]時[じ]=時[じ]", "十[じゅう]二[に]時[じ]=時[じ]"]
+answer = "十[じゅう]二[に]時[じ]=時[じ]"
+source = { prose = [4], dialog = [12] }
+en = "What time did Maria go to bed yesterday?"
+ru = "Во сколько Мария вчера легла спать?"
+uk = "О котрій Марія вчора лягла спати?"
+es = "¿A qué hora se acostó María ayer?"
 
 [[new]]
 ja = "時[じ]"

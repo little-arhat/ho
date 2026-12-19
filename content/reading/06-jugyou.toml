@@ -31,11 +31,25 @@ uk = "Після обіду вони разом робили домашнє за
 es = "Después de comer hicieron juntos los deberes en la biblioteca. Primero leyeron un libro. Después escribieron un informe."
 
 [[prose]]
-ja = "宿[しゅく]題[だい]|は|四[よ]時[じ]|に|終[お]わりました=終[お]わります|。|「|じゃ、また明日[あした]。|」"
-en = "The homework was done at four. “See you tomorrow, then.”"
-ru = "С домашним заданием закончили в четыре. «Ну, до завтра»."
-uk = "З домашнім завданням закінчили о четвертій. «Ну, до завтра»."
-es = "Terminaron los deberes a las cuatro. «Bueno, hasta mañana»."
+ja = "宿[しゅく]題[だい]|は|四[よ]時[じ]|に|終[お]わりました=終[お]わります|。|それから|、|ワン|さん|と|カリナ|さん|は|スーパー|へ|行[い]きました=行[い]きます|。"
+en = "The homework was done at four. Then Wang and Karina went to the supermarket."
+ru = "С домашним заданием закончили в четыре. Потом Ван и Карина пошли в супермаркет."
+uk = "З домашнім завданням закінчили о четвертій. Потім Ван і Каріна пішли до супермаркету."
+es = "Terminaron los deberes a las cuatro. Luego Wang y Karina fueron al supermercado."
+
+[[prose]]
+ja = "ワン|さん|は|晩[ばん]ご飯[はん]|の|肉[にく]|と|卵[たまご]|を|買[か]いました=買[か]います|。|カリナ|さん|は|果物[くだもの]|を|買[か]いました=買[か]います|。|「|じゃ、また明日[あした]。|」"
+en = "Wang bought meat and eggs for dinner. Karina bought fruit. “See you tomorrow, then.”"
+ru = "Ван купил на ужин мясо и яйца. Карина купила фрукты. «Ну, до завтра»."
+uk = "Ван купив на вечерю м'ясо та яйця. Каріна купила фрукти. «Ну, до завтра»."
+es = "Wang compró carne y huevos para la cena. Karina compró fruta. «Bueno, hasta mañana»."
+
+[[prose]]
+ja = "晩[ばん]|、|ワン|さん|は|家[うち]|で|日[に]本[ほん]語[ご]|の|動[どう]画[が]|を|見[み]ました=見[み]ます|。|そして|、|十[じゅう]一[いち]時[じ]=時[じ]|まで|レポート|を|書[か]きました=書[か]きます|。"
+en = "In the evening Wang watched Japanese videos at home. And he wrote his report until eleven."
+ru = "Вечером Ван дома смотрел видео на японском. А потом до одиннадцати писал доклад."
+uk = "Увечері Ван удома дивився відео японською. А потім до одинадцятої писав доповідь."
+es = "Por la noche Wang vio vídeos en japonés en casa. Y escribió el informe hasta las once."
 
 [[dialog]]
 speaker = "山[やま]田[だ]"
@@ -125,6 +139,54 @@ ru = "Давай. В библиотеке."
 uk = "Давай. У бібліотеці."
 es = "Vale. Hagámoslos en la biblioteca."
 
+[[dialog]]
+speaker = "ワン"
+ja = "カリナ|さん|、|先[さき]に|本[ほん]|を|読[よ]みましょう=読[よ]みます|。|それから|、|レポート|を|書[か]きましょう=書[か]きます|。"
+en = "Karina, let's read the book first. Then let's write the report."
+ru = "Карина, давай сначала прочитаем книгу. А потом напишем доклад."
+uk = "Каріно, давай спершу прочитаємо книжку. А потім напишемо доповідь."
+es = "Karina, primero leamos el libro. Luego escribimos el informe."
+
+[[dialog]]
+speaker = "カリナ"
+ja = "ええ|。|何[なん]時[じ]|まで|しましょうか=します|。"
+en = "Sure. Until what time shall we work?"
+ru = "Давай. До скольки будем заниматься?"
+uk = "Давай. До котрої будемо займатися?"
+es = "Vale. ¿Hasta qué hora lo hacemos?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "四[よ]時[じ]|まで|しましょう=します|。|四[よ]時[じ]|に|スーパー|へ|行[い]きませんか=行[い]きます|。"
+en = "Let's go until four. Shall we go to the supermarket at four?"
+ru = "Давай до четырёх. А в четыре сходим в супермаркет?"
+uk = "Давай до четвертої. А о четвертій сходимо до супермаркету?"
+es = "Hasta las cuatro. ¿Vamos al supermercado a las cuatro?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "いいですね。|何[なに]|を|買[か]います|か|。"
+en = "Good idea. What are you buying?"
+ru = "Давай. А что ты будешь покупать?"
+uk = "Давай. А що ти купуватимеш?"
+es = "Buena idea. ¿Qué vas a comprar?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "晩[ばん]ご飯[はん]|の|肉[にく]|と|卵[たまご]|を|買[か]います|。|カリナ|さん|は|？"
+en = "Meat and eggs for dinner. And you?"
+ru = "Мясо и яйца на ужин. А ты?"
+uk = "М'ясо та яйця на вечерю. А ти?"
+es = "Carne y huevos para la cena. ¿Y tú?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "私[わたし]|は|果物[くだもの]|を|買[か]います|。|じゃ|、|宿[しゅく]題[だい]|を|しましょう=します|。"
+en = "I'm buying fruit. Right, let's do the homework."
+ru = "А я — фрукты. Ну, давай делать домашку."
+uk = "А я — фрукти. Ну, давай робити домашнє."
+es = "Yo, fruta. Bueno, hagamos los deberes."
+
 [[question]]
 ja = "日[に]本[ほん]語[ご]|の|授[じゅ]業[ぎょう]|は|何[なん]曜[よう]日[び]|です|か|。"
 choices = ["月[げつ]曜[よう]日[び]|と|水[すい]曜[よう]日[び]", "火[か]曜[よう]日[び]|と|木[もく]曜[よう]日[び]"]
@@ -174,6 +236,26 @@ en = "What time did they finish the homework?"
 ru = "Во сколько они закончили домашнее задание?"
 uk = "О котрій вони закінчили домашнє завдання?"
 es = "¿A qué hora terminaron los deberes?"
+
+[[question]]
+ja = "ワン|さん|は|スーパー|で|何[なに]|を|買[か]いました=買[か]います|か|。"
+choices = ["肉[にく]|と|卵[たまご]", "果物[くだもの]", "パン|と|野[や]菜[さい]"]
+answer = "肉[にく]|と|卵[たまご]"
+source = { prose = [6], dialog = [16] }
+en = "What did Wang buy at the supermarket?"
+ru = "Что Ван купил в супермаркете?"
+uk = "Що Ван купив у супермаркеті?"
+es = "¿Qué compró Wang en el supermercado?"
+
+[[question]]
+ja = "ワン|さん|は|何[なん]時[じ]|まで|レポート|を|書[か]きました=書[か]きます|か|。"
+choices = ["四[よ]時[じ]", "九[く]時[じ]", "十[じゅう]一[いち]時[じ]=時[じ]"]
+answer = "十[じゅう]一[いち]時[じ]=時[じ]"
+source = { prose = [7] }
+en = "Until what time did Wang write his report?"
+ru = "До скольки Ван писал доклад?"
+uk = "До котрої Ван писав доповідь?"
+es = "¿Hasta qué hora escribió Wang el informe?"
 
 [[new]]
 ja = "ワン"

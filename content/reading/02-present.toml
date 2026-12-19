@@ -18,6 +18,13 @@ uk = "Та парасолька теж Марії? Ні. Це парасольк
 es = "¿Ese paraguas también es de Maria? No. Es el paraguas del señor Tanaka."
 
 [[prose]]
+ja = "この|鍵[かぎ]|は|誰[だれ]|の|です|か|。|マリア|さん|の|鍵[かぎ]|です|。"
+en = "Whose key is this? It's Maria's key."
+ru = "Чей это ключ? Это ключ Марии."
+uk = "Чий це ключ? Це ключ Марії."
+es = "¿De quién es esta llave? Es la llave de Maria."
+
+[[prose]]
 ja = "これ|は|何[なん]|です|か|。|チョコレート|です|。|マリア|さん|の|チョコレート|じゃ ありません|。|田[た]中[なか]|さん|の|です|。"
 uses = ["これは何[なん]ですか"]
 en = "What is this? It's chocolate. It isn't Maria's chocolate. It's Mr. Tanaka's."
@@ -72,6 +79,22 @@ en = "Oh, is it? Thank you."
 ru = "Вот как? Спасибо."
 uk = "Он як? Дякую."
 es = "¿Ah, sí? Gracias."
+
+[[dialog]]
+speaker = "田[た]中[なか]"
+ja = "この|鍵[かぎ]|は|誰[だれ]|の|です|か|。"
+en = "And whose key is this?"
+ru = "А чей этот ключ?"
+uk = "А чий цей ключ?"
+es = "¿Y de quién es esta llave?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "あ|、|私[わたし]|の|鍵[かぎ]|です|。|どうもすみません。"
+en = "Oh, it's my key. I'm so sorry."
+ru = "Ой, это мой ключ. Извините."
+uk = "Ой, це мій ключ. Перепрошую."
+es = "Ay, es mi llave. Perdón."
 
 [[dialog]]
 speaker = "マリア"
@@ -129,11 +152,21 @@ es = "¿De quién es el paraguas?"
 ja = "チョコレート|は|誰[だれ]|の|です|か|。"
 choices = ["マリア|さん|の", "田[た]中[なか]|さん|の"]
 answer = "田[た]中[なか]|さん|の"
-source = { prose = [3, 4], dialog = [6, 8] }
+source = { prose = [4, 5], dialog = [8, 10] }
 en = "Whose chocolate is it?"
 ru = "Чей это шоколад?"
 uk = "Чий це шоколад?"
 es = "¿De quién es el chocolate?"
+
+[[question]]
+ja = "鍵[かぎ]|は|誰[だれ]|の|です|か|。"
+choices = ["田[た]中[なか]|さん|の", "マリア|さん|の"]
+answer = "マリア|さん|の"
+source = { prose = [3], dialog = [6, 7] }
+en = "Whose key is it?"
+ru = "Чей это ключ?"
+uk = "Чий це ключ?"
+es = "¿De quién es la llave?"
 
 [[new]]
 ja = "マリア"

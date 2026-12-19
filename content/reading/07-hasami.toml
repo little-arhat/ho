@@ -44,6 +44,20 @@ ru = "Танака-сан учит Марию японскому. А Мария 
 uk = "Танака-сан навчає Марію японської. А Марія навчає Танаку-сана англійської."
 es = "El señor Tanaka le enseña japonés a Maria. Maria le enseña inglés al señor Tanaka."
 
+[[prose]]
+ja = "四[よ]時[じ]|半[はん]|に|、|木[き]村[むら]|さん|が|マリア|さん|に|電[でん]話[わ]|を|かけました=かけます|。|レポート|は|まだ|です|。|ファクス|の|番[ばん]号[ごう]|が|違[ちが]いました=違[ちが]います|。"
+en = "At half past four Mr. Kimura phoned Maria. The report hadn't come yet. The fax number was wrong."
+ru = "В половине пятого Марии позвонил Кимура-сан. Доклад ещё не пришёл. Номер факса был не тот."
+uk = "О пів на п'яту Марії зателефонував Кімура-сан. Доповідь ще не надійшла. Номер факсу був не той."
+es = "A las cuatro y media el señor Kimura llamó a Maria. El informe todavía no había llegado. El número de fax era otro."
+
+[[prose]]
+ja = "マリア|さん|は|また|ファクス|で|レポート|を|送[おく]りました=送[おく]ります|。|そして|、|田[た]中[なか]|さん|に|鋏[はさみ]|を|返[かえ]しました=返[かえ]します|。|ワン|さん|に|も|ホッチキス|と|セロテープ|を|返[かえ]しました=返[かえ]します|。"
+en = "Maria sent the report by fax again. Then she gave the scissors back to Mr. Tanaka. She gave the stapler and the sticky tape back to Wang too."
+ru = "Мария снова отправила доклад факсом. Потом вернула ножницы Танаке-сану. А Вану — степлер и скотч."
+uk = "Марія знову надіслала доповідь факсом. Потім повернула ножиці Танаці-сану. А Вану — степлер і скотч."
+es = "Maria volvió a enviar el informe por fax. Luego le devolvió las tijeras al señor Tanaka. Y a Wang le devolvió la grapadora y la cinta adhesiva."
+
 [[dialog]]
 speaker = "マリア"
 ja = "田[た]中[なか]|さん|、|すみません|。|鋏[はさみ]|を|借[か]ります|。|いい|です|か|。"
@@ -126,7 +140,7 @@ es = "¿Por fax? Los bancos siempre van con fax, ¿verdad?"
 
 [[dialog]]
 speaker = "マリア"
-ja = "はい|。|田[た]中[なか]|さん|、|鋏[はさみ]|、|どうもありがとうございました。"
+ja = "はい|。|田[た]中[なか]|さん|、|鋏[はさみ]|、|どうもありがとうございます。"
 en = "Yes. Mr. Tanaka, thank you very much for the scissors."
 ru = "Да. Танака-сан, спасибо большое за ножницы."
 uk = "Так. Танако-сан, щиро дякую за ножиці."
@@ -140,6 +154,46 @@ en = "You're welcome."
 ru = "Не за что."
 uk = "Нема за що."
 es = "De nada."
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "もしもし|、|マリア|さん|。|銀[ぎん]行[こう]|の|木[き]村[むら]|です|。"
+en = "Hello, Maria. It's Kimura from the bank."
+ru = "Алло, Мария-сан. Это Кимура из банка."
+uk = "Алло, Маріє-сан. Це Кімура з банку."
+es = "¿Diga? Maria, soy Kimura, del banco."
+
+[[dialog]]
+speaker = "マリア"
+ja = "あ|、|木[き]村[むら]|さん|。|レポート|は|もう|もらいました=もらいます|か|。"
+en = "Oh, Mr. Kimura. Have you got the report yet?"
+ru = "А, Кимура-сан. Вы уже получили доклад?"
+uk = "А, Кімуро-сан. Ви вже отримали доповідь?"
+es = "Ah, señor Kimura. ¿Ya ha recibido el informe?"
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "いいえ|、|まだ|です|。|ファクス|の|番[ばん]号[ごう]|は|何[なん]番[ばん]|です|か|。"
+en = "No, not yet. What fax number did you use?"
+ru = "Нет, ещё нет. На какой номер вы отправляли факс?"
+uk = "Ні, ще ні. На який номер ви надсилали факс?"
+es = "No, todavía no. ¿A qué número de fax lo envió?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "えーと|…|あ|、|すみません|。|番[ばん]号[ごう]|が|違[ちが]いました=違[ちが]います|。|これから|また|送[おく]ります|。"
+en = "Let me see… Oh, I'm sorry. The number was wrong. I'll send it again now."
+ru = "Так… Ой, простите. Номер был не тот. Сейчас отправлю ещё раз."
+uk = "Так… Ой, перепрошую. Номер був не той. Зараз надішлю ще раз."
+es = "A ver… Ay, perdone. El número estaba mal. Ahora se lo vuelvo a enviar."
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "分[わ]かりました。|お願[ねが]いします|。"
+en = "All right. Please do."
+ru = "Хорошо. Жду."
+uk = "Добре. Чекаю."
+es = "De acuerdo. Se lo agradezco."
 
 [[question]]
 ja = "マリア|さん|は|何[なに]|で|紙[かみ]|を|切[き]りました=切[き]ります|か|。"
@@ -172,16 +226,6 @@ uk = "Кому Марія надіслала доповідь?"
 es = "¿A quién le envió María el informe?"
 
 [[question]]
-ja = "マリア|さん|は|もう|鋏[はさみ]|を|返[かえ]しました=返[かえ]します|か|。"
-choices = ["はい|、|もう|返[かえ]しました=返[かえ]します", "いいえ|、|まだ|です"]
-answer = "いいえ|、|まだ|です"
-source = { prose = [5] }
-en = "Has Maria given the scissors back yet?"
-ru = "Мария уже вернула ножницы?"
-uk = "Марія вже повернула ножиці?"
-es = "¿María ya ha devuelto las tijeras?"
-
-[[question]]
 ja = "マリア|さん|は|誰[だれ]|に|日[に]本[ほん]語[ご]|を|習[なら]いました=習[なら]います|か|。"
 choices = ["田[た]中[なか]|さん", "ワン|さん"]
 answer = "田[た]中[なか]|さん"
@@ -190,6 +234,26 @@ en = "Who taught Maria Japanese?"
 ru = "У кого Мария училась японскому?"
 uk = "У кого Марія вчилася японської?"
 es = "¿Con quién aprendió japonés María?"
+
+[[question]]
+ja = "木[き]村[むら]|さん|は|四[よ]時[じ]|半[はん]|に|もう|レポート|を|もらいました=もらいます|か|。"
+choices = ["はい|、|もう|もらいました=もらいます", "いいえ|、|まだ|です"]
+answer = "いいえ|、|まだ|です"
+source = { prose = [7], dialog = [15] }
+en = "At half past four, had Kimura got the report yet?"
+ru = "В половине пятого Кимура уже получил доклад?"
+uk = "О пів на п'яту Кімура вже отримав доповідь?"
+es = "A las cuatro y media, ¿Kimura ya había recibido el informe?"
+
+[[question]]
+ja = "マリア|さん|は|ワン|さん|に|何[なに]|を|返[かえ]しました=返[かえ]します|か|。"
+choices = ["鋏[はさみ]", "ホッチキス|と|セロテープ", "パソコン"]
+answer = "ホッチキス|と|セロテープ"
+source = { prose = [8] }
+en = "What did Maria give back to Wang?"
+ru = "Что Мария вернула Вану?"
+uk = "Що Марія повернула Вану?"
+es = "¿Qué le devolvió Maria a Wang?"
 
 [[new]]
 ja = "マリア"
@@ -232,3 +296,10 @@ en = "what language"
 ru = "какой язык"
 uk = "яка мова"
 es = "qué idioma"
+
+[[new]]
+ja = "もしもし"
+en = "hello (on the phone)"
+ru = "алло"
+uk = "алло"
+es = "¿diga? (al teléfono)"

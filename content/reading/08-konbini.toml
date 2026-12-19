@@ -45,6 +45,13 @@ uk = "Продавець дуже привітний. І бадьорий. Ва�
 es = "El dependiente es muy amable. Y alegre. Wang charló un poco con él."
 
 [[prose]]
+ja = "ワン|さん|は|ペキン|から|来[き]ました=来[き]ます|。|ペキン|は|大[おお]きい|町[まち]|です|。|冬[ふゆ]|は|とても|寒[さむ]い|です|。|日[に]本[ほん]|の|冬[ふゆ]|は|あまり|寒[さむ]くない=寒[さむ]い|です|。|店[てん]員[いん]|は|ペキン|の|話[はなし]|を|聞[き]きました=聞[き]きます|。"
+en = "Wang comes from Beijing. Beijing is a big city. Its winters are very cold. Japanese winters aren't so cold. The shop assistant listened to his stories about Beijing."
+ru = "Ван приехал из Пекина. Пекин — большой город. Зимы там очень холодные. А японская зима не такая холодная. Продавец послушал его рассказ о Пекине."
+uk = "Ван приїхав із Пекіна. Пекін — велике місто. Зими там дуже холодні. А японська зима не така холодна. Продавець послухав його розповідь про Пекін."
+es = "Wang viene de Pekín. Pekín es una ciudad grande. Sus inviernos son muy fríos. Los inviernos de Japón no son tan fríos. El dependiente escuchó lo que le contó de Pekín."
+
+[[prose]]
 ja = "家[うち]|で|温[あたた]かい|お弁[べん]当[とう]|を|食[た]べました=食[た]べます|。|コンビニ|の|お弁[べん]当[とう]|は|安[やす]い|です|が|、|おいしい|です|。|ワン|さん|は|もう|寝[ね]ます|。"
 en = "At home he ate the warm bento. Convenience-store bentos are cheap, but good. Now Wang goes to bed."
 ru = "Дома он съел тёплое бэнто. Бэнто из комбини дешёвые, но вкусные. Теперь Ван ложится спать."
@@ -129,6 +136,78 @@ es = "No, gracias. Mi bolsa es grande."
 
 [[dialog]]
 speaker = "店[てん]員[いん]"
+ja = "いつも|夜[よる]|九[く]時[じ]|です|ね|。|お|仕[し]事[ごと]|は|忙[いそが]しい|です|か|。"
+en = "You always come at nine at night. Is your work busy?"
+ru = "Вы всегда приходите в девять вечера. Много работы?"
+uk = "Ви завжди приходите о дев'ятій вечора. Багато роботи?"
+es = "Siempre viene a las nueve de la noche. ¿Tiene mucho trabajo?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "ええ|、|とても|忙[いそが]しい|です|。|仕[し]事[ごと]|は|おもしろい|です|が|、|きつい|です|。"
+en = "Yes, very busy. The work is interesting, but it's hard."
+ru = "Да, очень. Работа интересная, но тяжёлая."
+uk = "Так, дуже. Робота цікава, але важка."
+es = "Sí, muchísimo. El trabajo es interesante, pero duro."
+
+[[dialog]]
+speaker = "店[てん]員[いん]"
+ja = "大[たい]変[へん]ですね。|お国[くに]|は|どちら|です|か|。"
+en = "That's tough. Where are you from?"
+ru = "Тяжело вам. А вы откуда?"
+uk = "Важко вам. А ви звідки?"
+es = "Qué duro. ¿De dónde es usted?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "ペキン|から|来[き]ました=来[き]ます|。"
+en = "I'm from Beijing."
+ru = "Я из Пекина."
+uk = "Я з Пекіна."
+es = "Soy de Pekín."
+
+[[dialog]]
+speaker = "店[てん]員[いん]"
+ja = "ペキン|は|どんな|町[まち]|です|か|。"
+en = "What kind of city is Beijing?"
+ru = "А какой город Пекин?"
+uk = "А яке місто Пекін?"
+es = "¿Y cómo es Pekín?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "大[おお]きい|町[まち]|です|。|とても|にぎやか|です|。|冬[ふゆ]|は|とても|寒[さむ]い|です|よ|。"
+en = "It's a big city. Very lively. And the winters are really cold."
+ru = "Большой город. Очень оживлённый. А зимы там очень холодные."
+uk = "Велике місто. Дуже жваве. А зими там дуже холодні."
+es = "Es una ciudad grande. Muy animada. Y los inviernos son muy fríos."
+
+[[dialog]]
+speaker = "店[てん]員[いん]"
+ja = "そうですか。|日[に]本[ほん]|の|冬[ふゆ]|は|どう|です|か|。"
+en = "Really? What's the winter like in Japan?"
+ru = "Вот как. А японская зима какая?"
+uk = "Он як. А японська зима яка?"
+es = "¿Ah, sí? ¿Y qué tal el invierno en Japón?"
+
+[[dialog]]
+speaker = "ワン"
+ja = "あまり|寒[さむ]くない=寒[さむ]い|です|。|でも|、|今日[きょう]|は|寒[さむ]い|です|ね|。"
+en = "It isn't so cold. But today is cold, isn't it."
+ru = "Не очень холодная. Но сегодня холодно, да?"
+uk = "Не дуже холодна. Але сьогодні холодно, правда?"
+es = "No es muy frío. Pero hoy sí hace frío, ¿eh?"
+
+[[dialog]]
+speaker = "店[てん]員[いん]"
+ja = "そうですね。|お弁[べん]当[とう]|は|もう|温[あたた]かい|です|よ|。|どうぞ|。"
+en = "It is. Your bento is warm now. Here you are."
+ru = "Да уж. Ваш бэнто уже тёплый. Пожалуйста."
+uk = "Атож. Ваше бенто вже тепле. Прошу."
+es = "Sí. Su bento ya está caliente. Aquí tiene."
+
+[[dialog]]
+speaker = "店[てん]員[いん]"
 ja = "６８０円[えん]=円[えん]|です|。"
 en = "That's 680 yen."
 ru = "680 иен."
@@ -196,11 +275,31 @@ es = "¿El dependiente es amable?"
 ja = "コンビニ|の|お弁[べん]当[とう]|は|どう|です|か|。"
 choices = ["安[やす]い|です|が|、|おいしい|です", "高[たか]い|です|が|、|おいしい|です", "安[やす]い|です|が|、|おいしくない=おいしい|です"]
 answer = "安[やす]い|です|が|、|おいしい|です"
-source = { prose = [7] }
+source = { prose = [8] }
 en = "What is the convenience store bento like?"
 ru = "Какой бэнто в комбини?"
 uk = "Яке бенто в комбіні?"
 es = "¿Cómo es el bento de la tienda?"
+
+[[question]]
+ja = "ワン|さん|は|どこ|から|来[き]ました=来[き]ます|か|。"
+choices = ["ロンドン", "ペキン", "バンコク"]
+answer = "ペキン"
+source = { prose = [7], dialog = [13] }
+en = "Where is Wang from?"
+ru = "Откуда Ван?"
+uk = "Звідки Ван?"
+es = "¿De dónde es Wang?"
+
+[[question]]
+ja = "日[に]本[ほん]|の|冬[ふゆ]|は|とても|寒[さむ]い|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [7], dialog = [17] }
+en = "Are Japanese winters very cold?"
+ru = "Японская зима очень холодная?"
+uk = "Японська зима дуже холодна?"
+es = "¿Los inviernos en Japón son muy fríos?"
 
 [[new]]
 ja = "ワン"
@@ -257,3 +356,31 @@ en = "front; before"
 ru = "перед, впереди"
 uk = "перед, попереду"
 es = "delante; antes"
+
+[[new]]
+ja = "冬[ふゆ]"
+en = "winter"
+ru = "зима"
+uk = "зима"
+es = "invierno"
+
+[[new]]
+ja = "日[に]本[ほん]"
+en = "Japan"
+ru = "Япония"
+uk = "Японія"
+es = "Japón"
+
+[[new]]
+ja = "でも"
+en = "but"
+ru = "но"
+uk = "але"
+es = "pero"
+
+[[new]]
+ja = "話[はなし]"
+en = "talk, story"
+ru = "рассказ, разговор"
+uk = "розповідь, розмова"
+es = "charla, historia"

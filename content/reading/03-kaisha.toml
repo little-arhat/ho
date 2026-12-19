@@ -38,6 +38,13 @@ ru = "В IMC все инженеры? Нет, не все. Но я инжене�
 uk = "В IMC усі інженери? Ні, не всі. Але я інженерка."
 es = "¿En IMC todos son ingenieros? No, no todos. Pero yo soy ingeniera."
 
+[[prose]]
+ja = "木[き]村[むら]|さん|は|銀[ぎん]行[こう]員[いん]|です|。|IMCの社[しゃ]員[いん]|じゃ ありません|。|木[き]村[むら]|さん|と|私[わたし]|は|二[に]階[かい]|の|会[かい]議[ぎ]室[しつ]|です|。"
+en = "Mr. Kimura is a bank employee. He doesn't work for IMC. Mr. Kimura and I are in the meeting room on the 2nd floor."
+ru = "Кимура-сан — банковский служащий. Он не сотрудник IMC. Мы с Кимурой-саном в переговорной на втором этаже."
+uk = "Кімура-сан — банківський службовець. Він не працівник IMC. Ми з Кімурою-саном у переговорній на другому поверсі."
+es = "El señor Kimura es empleado de banco. No trabaja en IMC. El señor Kimura y yo estamos en la sala de reuniones del segundo piso."
+
 [[dialog]]
 speaker = "木[き]村[むら]"
 ja = "すみません|。|IMC|は|こちら|です|か|。"
@@ -95,6 +102,23 @@ ru = "О, Кимура-сан. Это переговорная. Проходит
 uk = "О, Кімуро-сан. Це переговорна. Проходьте."
 es = "Ah, señor Kimura. Esta es la sala de reuniones. Pase, por favor."
 
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "マリア|さん|、|IMCの社[しゃ]員[いん]|は|みんな|エンジニア|です|か|。"
+en = "Maria, is everyone at IMC an engineer?"
+ru = "Мария-сан, в IMC все инженеры?"
+uk = "Маріє-сан, в IMC усі інженери?"
+es = "Maria, ¿en IMC todos son ingenieros?"
+
+[[dialog]]
+speaker = "マリア"
+ja = "いいえ|、|違[ちが]います。|でも|、|私[わたし]|は|エンジニア|です|。"
+uses = ["いいえ、違[ちが]います"]
+en = "No, not everyone. But I am an engineer."
+ru = "Нет, не все. Но я инженер."
+uk = "Ні, не всі. Але я інженерка."
+es = "No, no todos. Pero yo sí soy ingeniera."
+
 [[question]]
 ja = "IMC|は|何[なん]|の|会[かい]社[しゃ]|です|か|。"
 choices = ["コンピューター|の|会[かい]社[しゃ]", "自[じ]動[どう]車[しゃ]|の|会[かい]社[しゃ]"]
@@ -134,6 +158,26 @@ en = "Does Kimura work for IMC?"
 ru = "Кимура — сотрудник IMC?"
 uk = "Кімура — співробітник IMC?"
 es = "¿Kimura trabaja en IMC?"
+
+[[question]]
+ja = "マリア|さん|は|エンジニア|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "はい"
+source = { prose = [5], dialog = [9] }
+en = "Is Maria an engineer?"
+ru = "Мария — инженер?"
+uk = "Марія — інженерка?"
+es = "¿Maria es ingeniera?"
+
+[[question]]
+ja = "木[き]村[むら]|さん|と|マリア|さん|は|どこ|です|か|。"
+choices = ["二[に]階[かい]|の|会[かい]議[ぎ]室[しつ]", "四[よん]階[かい]|の|事[じ]務[む]所[しょ]", "一[いっ]階[かい]|の|ロビー"]
+answer = "二[に]階[かい]|の|会[かい]議[ぎ]室[しつ]"
+source = { prose = [6], dialog = [7] }
+en = "Where are Kimura and Maria?"
+ru = "Где Кимура и Мария?"
+uk = "Де Кімура й Марія?"
+es = "¿Dónde están Kimura y Maria?"
 
 [[new]]
 ja = "木[き]村[むら]"
