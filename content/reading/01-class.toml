@@ -79,6 +79,46 @@ ru = "Нет, я не китаянка. Я индонезийка. Очень п
 uk = "Ні, я не китаянка. Я індонезійка. Дуже приємно."
 es = "No, no soy china. Soy indonesia. Mucho gusto."
 
+[[question]]
+ja = "ワン|さん|は|学[がく]生[せい]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "はい"
+source = { prose = [2], dialog = [4] }
+en = "Is Wang a student?"
+ru = "Ван студент?"
+uk = "Ван студент?"
+es = "¿Wang es estudiante?"
+
+[[question]]
+ja = "カリナ|さん|は|中[ちゅう]国[ごく]人[じん]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [3], dialog = [6] }
+en = "Is Karina Chinese?"
+ru = "Карина китаянка?"
+uk = "Каріна китаянка?"
+es = "¿Karina es china?"
+
+[[question]]
+ja = "カリナ|さん|は|何[なん]歳[さい]|です|か|。"
+choices = ["１９|歳[さい]", "２０|歳[さい]", "２５|歳[さい]"]
+answer = "１９|歳[さい]"
+source = { prose = [3] }
+en = "How old is Karina?"
+ru = "Сколько лет Карине?"
+uk = "Скільки років Каріні?"
+es = "¿Cuántos años tiene Karina?"
+
+[[question]]
+ja = "山[やま]田[だ]|さん|は|大[だい]学[がく]|の|先[せん]生[せい]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "はい"
+source = { prose = [1] }
+en = "Is Yamada a university teacher?"
+ru = "Ямада — преподаватель университета?"
+uk = "Ямада — викладачка університету?"
+es = "¿Yamada es profesora de universidad?"
+
 [[new]]
 ja = "山[やま]田[だ]"
 en = "Yamada (a surname)"

@@ -95,6 +95,46 @@ ru = "О, Кимура-сан. Это переговорная. Проходит
 uk = "О, Кімуро-сан. Це переговорна. Проходьте."
 es = "Ah, señor Kimura. Esta es la sala de reuniones. Pase, por favor."
 
+[[question]]
+ja = "IMC|は|何[なん]|の|会[かい]社[しゃ]|です|か|。"
+choices = ["コンピューター|の|会[かい]社[しゃ]", "自[じ]動[どう]車[しゃ]|の|会[かい]社[しゃ]"]
+answer = "コンピューター|の|会[かい]社[しゃ]"
+source = { prose = [1] }
+en = "What kind of company is IMC?"
+ru = "Что это за компания — IMC?"
+uk = "Що це за компанія — IMC?"
+es = "¿Qué tipo de empresa es IMC?"
+
+[[question]]
+ja = "会[かい]議[ぎ]室[しつ]|は|何[なん]階[がい]|です|か|。"
+choices = ["一[いっ]階[かい]", "二[に]階[かい]", "四[よん]階[かい]"]
+answer = "二[に]階[かい]"
+source = { prose = [3] }
+en = "Which floor is the meeting room on?"
+ru = "На каком этаже переговорная?"
+uk = "На якому поверсі переговорна?"
+es = "¿En qué planta está la sala de reuniones?"
+
+[[question]]
+ja = "マリア|さん|の|部[へ]屋[や]|は|何[なん]階[がい]|です|か|。"
+choices = ["一[いっ]階[かい]", "二[に]階[かい]", "四[よん]階[かい]"]
+answer = "四[よん]階[かい]"
+source = { prose = [4], dialog = [4] }
+en = "Which floor is Maria's room on?"
+ru = "На каком этаже кабинет Марии?"
+uk = "На якому поверсі кабінет Марії?"
+es = "¿En qué planta está el despacho de María?"
+
+[[question]]
+ja = "木[き]村[むら]|さん|は|IMCの社[しゃ]員[いん]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { dialog = [3] }
+en = "Does Kimura work for IMC?"
+ru = "Кимура — сотрудник IMC?"
+uk = "Кімура — співробітник IMC?"
+es = "¿Kimura trabaja en IMC?"
+
 [[new]]
 ja = "木[き]村[むら]"
 en = "Kimura (a surname)"

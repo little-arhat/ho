@@ -109,6 +109,56 @@ ru = "Пятого мая. А десятого уезжают обратно."
 uk = "П'ятого травня. А десятого їдуть назад."
 es = "El 5 de mayo. Y se vuelven el día 10."
 
+[[question]]
+ja = "木[き]村[むら]|さん|の|誕[たん]生[じょう]日[び]|は|いつ|です|か|。"
+choices = ["四[し]月[がつ]|三日[みっか]", "五[ご]月[がつ]|五日[いつか]", "九[く]月[がつ]|二十日[はつか]"]
+answer = "四[し]月[がつ]|三日[みっか]"
+source = { prose = [1], dialog = [2] }
+en = "When is Kimura's birthday?"
+ru = "Когда у Кимуры день рождения?"
+uk = "Коли в Кімури день народження?"
+es = "¿Cuándo es el cumpleaños de Kimura?"
+
+[[question]]
+ja = "木[き]村[むら]|さん|は|誕[たん]生[じょう]日[び]|に|どこ|へ|行[い]きます|か|。"
+choices = ["海[うみ]", "京[きょう]都[と]", "東[とう]京[きょう]"]
+answer = "海[うみ]"
+source = { prose = [2], dialog = [4] }
+en = "Where does Kimura go on his birthday?"
+ru = "Куда Кимура едет в свой день рождения?"
+uk = "Куди Кімура їде на свій день народження?"
+es = "¿Adónde va Kimura el día de su cumpleaños?"
+
+[[question]]
+ja = "駅[えき]|から|海[うみ]|まで|何[なん]|で|行[い]きます|か|。"
+choices = ["歩[ある]いて", "電[でん]車[しゃ]|で", "新[しん]幹[かん]線[せん]|で"]
+answer = "電[でん]車[しゃ]|で"
+source = { prose = [2], dialog = [6] }
+en = "How do they get from the station to the sea?"
+ru = "На чём они едут от станции до моря?"
+uk = "Чим вони їдуть від станції до моря?"
+es = "¿Cómo van de la estación al mar?"
+
+[[question]]
+ja = "由[ゆ]紀[き]|さん|の|家[か]族[ぞく]|は|どこ|から|来[き]ます|か|。"
+choices = ["新[しん]大[おお]阪[さか]", "京[きょう]都[と]", "東[とう]京[きょう]"]
+answer = "新[しん]大[おお]阪[さか]"
+source = { prose = [4], dialog = [7] }
+en = "Where is Yuki's family coming from?"
+ru = "Откуда приезжает семья Юки?"
+uk = "Звідки приїжджає родина Юкі?"
+es = "¿De dónde viene la familia de Yuki?"
+
+[[question]]
+ja = "由[ゆ]紀[き]|さん|の|家[か]族[ぞく]|は|いつ|来[き]ます|か|。"
+choices = ["四[し]月[がつ]|三日[みっか]", "五[ご]月[がつ]|五日[いつか]", "五[ご]月[がつ]|十日[とおか]"]
+answer = "五[ご]月[がつ]|五日[いつか]"
+source = { prose = [4], dialog = [9] }
+en = "When is Yuki's family coming?"
+ru = "Когда приезжает семья Юки?"
+uk = "Коли приїжджає родина Юкі?"
+es = "¿Cuándo viene la familia de Yuki?"
+
 [[new]]
 ja = "由[ゆ]紀[き]"
 en = "Yuki (a name)"

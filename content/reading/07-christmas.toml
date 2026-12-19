@@ -124,6 +124,56 @@ ru = "Тогда я тоже напишу по-японски. И отправл
 uk = "Тоді я теж напишу японською. І надішлю професорові Ямаді."
 es = "Entonces yo también las escribo en japonés. Y se las envío al profesor Yamada."
 
+[[question]]
+ja = "マリア|さん|は|お父[とう]さん|に|何[なに]|を|あげました=あげます|か|。"
+choices = ["シャツ", "花[はな]", "カメラ"]
+answer = "シャツ"
+source = { prose = [1], dialog = [4] }
+en = "What did Maria give her father?"
+ru = "Что Мария подарила отцу?"
+uk = "Що Марія подарувала батькові?"
+es = "¿Qué le regaló María a su padre?"
+
+[[question]]
+ja = "マリア|さん|は|お母[かあ]さん|に|何[なに]|を|もらいました=もらいます|か|。"
+choices = ["セーター", "カメラ", "本[ほん]"]
+answer = "セーター"
+source = { prose = [3], dialog = [2] }
+en = "What did Maria get from her mother?"
+ru = "Что Мария получила от мамы?"
+uk = "Що Марія отримала від мами?"
+es = "¿Qué le regaló su madre a María?"
+
+[[question]]
+ja = "カリナ|さん|は|誰[だれ]|に|チョコレート|を|もらいました=もらいます|か|。"
+choices = ["ワン|さん", "マリア|さん", "山[やま]田[だ]|先[せん]生[せい]"]
+answer = "ワン|さん"
+source = { dialog = [5] }
+en = "Who gave Karina chocolate?"
+ru = "Кто подарил Карине шоколад?"
+uk = "Хто подарував Каріні шоколад?"
+es = "¿Quién le regaló chocolate a Karina?"
+
+[[question]]
+ja = "マリア|さん|は|もう|年[ねん]賀[が]状[じょう]|を|書[か]きました=書[か]きます|か|。"
+choices = ["はい|、|もう|書[か]きました=書[か]きます", "いいえ|、|まだ|です"]
+answer = "いいえ|、|まだ|です"
+source = { prose = [5], dialog = [8] }
+en = "Has Maria written her New Year cards yet?"
+ru = "Мария уже написала новогодние открытки?"
+uk = "Марія вже написала новорічні листівки?"
+es = "¿María ya ha escrito sus tarjetas de Año Nuevo?"
+
+[[question]]
+ja = "カリナ|さん|は|何[なん]語[ご]|で|年[ねん]賀[が]状[じょう]|を|書[か]きました=書[か]きます|か|。"
+choices = ["日[に]本[ほん]語[ご]|で", "英[えい]語[ご]|で"]
+answer = "日[に]本[ほん]語[ご]|で"
+source = { dialog = [9] }
+en = "What language did Karina write her cards in?"
+ru = "На каком языке Карина написала открытки?"
+uk = "Якою мовою Каріна написала листівки?"
+es = "¿En qué idioma escribió Karina sus tarjetas?"
+
 [[new]]
 ja = "年[ねん]賀[が]状[じょう]"
 en = "New Year's card"

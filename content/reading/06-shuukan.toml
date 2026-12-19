@@ -132,6 +132,56 @@ ru = "Это хорошо."
 uk = "Це добре."
 es = "Eso está bien."
 
+[[question]]
+ja = "カリナ|さん|は|煙草[たばこ]|を|吸[す]います|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [1], dialog = [2] }
+en = "Does Karina smoke?"
+ru = "Карина курит?"
+uk = "Каріна курить?"
+es = "¿Karina fuma?"
+
+[[question]]
+ja = "カリナ|さん|は|毎[まい]朝[あさ]|何[なに]|を|飲[の]みます|か|。"
+choices = ["牛[ぎゅう]乳[にゅう]", "コーヒー", "お|酒[さけ]"]
+answer = "牛[ぎゅう]乳[にゅう]"
+source = { prose = [2] }
+en = "What does Karina drink every morning?"
+ru = "Что Карина пьёт каждое утро?"
+uk = "Що Каріна п'є щоранку?"
+es = "¿Qué bebe Karina cada mañana?"
+
+[[question]]
+ja = "カリナ|さん|は|土[ど]曜[よう]日[び]|に|どこ|で|本[ほん]|を|読[よ]みます|か|。"
+choices = ["図[と]書[しょ]館[かん]", "家[うち]", "デパート"]
+answer = "図[と]書[しょ]館[かん]"
+source = { prose = [3], dialog = [6] }
+en = "Where does Karina read on Saturdays?"
+ru = "Где Карина читает по субботам?"
+uk = "Де Каріна читає по суботах?"
+es = "¿Dónde lee Karina los sábados?"
+
+[[question]]
+ja = "カリナ|さん|は|誰[だれ]|に|手[て]紙[がみ]|を|書[か]きます|か|。"
+choices = ["家[か]族[ぞく]|に", "山[やま]田[だ]|先[せん]生[せい]|に", "友[とも]達[だち]|に"]
+answer = "家[か]族[ぞく]|に"
+source = { dialog = [8] }
+en = "Who does Karina write letters to?"
+ru = "Кому Карина пишет письма?"
+uk = "Кому Каріна пише листи?"
+es = "¿A quién escribe cartas Karina?"
+
+[[question]]
+ja = "カリナ|さん|は|よく|肉[にく]|を|食[た]べます|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [5] }
+en = "Does Karina often eat meat?"
+ru = "Карина часто ест мясо?"
+uk = "Каріна часто їсть м'ясо?"
+es = "¿Karina come carne a menudo?"
+
 [[new]]
 ja = "静[しず]か"
 en = "quiet"

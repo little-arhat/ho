@@ -18,9 +18,14 @@ HEAD = 'lesson = 1\ntitle = { en = "t", ru = "т", uk = "т", es = "t" }\nscene 
 TR = 'en = "e"\nru = "р"\nuk = "у"\nes = "s"\n'
 
 
-def text(tmp_path, paragraphs, new="", name="01-t.toml", dialog=(("私[わたし]", "はい"),)):
+QUESTION = ('[[question]]\nja = "はい"\nchoices = ["はい", "いいえ"]\nanswer = "はい"\n'
+            'source = { prose = [1] }\n' + TR)
+QUESTIONS = QUESTION * 3
+
+
+def text(tmp_path, paragraphs, new="", name="01-t.toml", dialog=(("私[わたし]", "はい"),), questions=QUESTIONS):
     body = (HEAD + "".join(f'[[prose]]\nja = "{p}"\n{TR}' for p in paragraphs)
-            + "".join(f'[[dialog]]\nspeaker = "{s}"\nja = "{j}"\n{TR}' for s, j in dialog) + new)
+            + "".join(f'[[dialog]]\nspeaker = "{s}"\nja = "{j}"\n{TR}' for s, j in dialog) + questions + new)
     f = tmp_path / name
     f.write_text(body)
     return f
@@ -114,14 +119,14 @@ def test_uses_must_be_a_phrase_the_line_says(tmp_path):
 
 
 def test_a_scene_has_no_lesson_and_draws_on_every_lesson(tmp_path):
-    f = text(tmp_path, ["鋏[はさみ]|で|紙[かみ]|を|切[き]ります|。"], name="shop.toml")
+    f = text(tmp_path, ["鋏[はさみ]|で|紙[かみ]|を|切[き]ります|。"], name="shop.toml", questions="")
     f.write_text(f.read_text().replace("lesson = 1\n", ""))
     s = load_scene(f, LESSONS, PHRASES)
     assert s.lesson is None and s.id == "shop" and 7 in s.lessons
 
 
 def test_a_scene_name_is_lowercase_words(tmp_path):
-    f = text(tmp_path, ["はい"], name="01-shop.toml")
+    f = text(tmp_path, ["はい"], name="01-shop.toml", questions="")
     f.write_text(f.read_text().replace("lesson = 1\n", ""))
     with pytest.raises(ContentError, match="lowercase"):
         load_scene(f, LESSONS, PHRASES)
@@ -129,3 +134,52 @@ def test_a_scene_name_is_lowercase_words(tmp_path):
 
 def test_real_scenes_load():
     load_scenes(ROOT / "content/scenes", LESSONS, PHRASES)
+
+
+def question(body):
+    return f"[[question]]\n{body}\n{TR}"
+
+
+def test_questions_link_their_words_and_point_at_the_answer(tmp_path):
+    q = question('ja = "先[せん]生[せい]|は|だれ|です|か|。"\nchoices = ["私[わたし]", "学[がく]生[せい]"]\n'
+                 'answer = "学[がく]生[せい]"\nsource = { prose = [2], dialog = [1] }')
+    r = load_reading(text(tmp_path, ["はい", "学[がく]生[せい]|です"], questions=QUESTIONS + q), LESSONS, PHRASES)
+    last = r.questions[-1]
+    assert len(r.questions) == 4 and last.ja == "先[せん]生[せい]はだれですか。"
+    assert [r.words[t.word].ja for t in last.choices[1]] == ["学[がく]生[せい]"]
+    assert last.answer == 1 and last.prose == (1,) and last.dialog == (0,)
+
+
+def test_a_lesson_text_needs_questions(tmp_path):
+    with pytest.raises(ContentError, match="at least 3"):
+        load_reading(text(tmp_path, ["はい"], questions=QUESTION * 2), LESSONS, PHRASES)
+
+
+def test_question_words_are_checked_like_the_text(tmp_path):
+    q = question('ja = "駅[えき]|です|か"\nchoices = ["はい", "いいえ"]\nanswer = "はい"\nsource = { prose = [1] }')
+    with pytest.raises(ContentError, match="question #4.*駅"):
+        load_reading(text(tmp_path, ["はい"], questions=QUESTIONS + q), LESSONS, PHRASES)
+
+
+@pytest.mark.parametrize("body, error", [
+    ('choices = ["はい"]\nanswer = "はい"\nsource = { prose = [1] }', "2–4 different"),
+    ('choices = ["はい", "はい"]\nanswer = "はい"\nsource = { prose = [1] }', "2–4 different"),
+    ('choices = ["はい", "いいえ"]\nanswer = "そう"\nsource = { prose = [1] }', "not one of the choices"),
+    ('choices = ["はい", "いいえ"]\nanswer = "はい"\nsource = { prose = [2] }', "prose numbers 1–1"),
+    ('choices = ["はい", "いいえ"]\nanswer = "はい"\nsource = { dialog = [0] }', "dialog numbers 1–1"),
+    ('choices = ["はい", "いいえ"]\nanswer = "はい"\nsource = { prose = [1, 1] }', "each once"),
+    ('choices = ["はい", "いいえ"]\nanswer = "はい"\nsource = { prose = [true] }', "prose numbers"),
+    ('choices = ["はい", "いいえ"]\nanswer = "はい"\nsource = {}', "names no paragraph"),
+    ('choices = ["はい", "いいえ"]\nanswer = "はい"\nsource = { text = [1] }', "unknown"),
+])
+def test_bad_questions_are_errors(tmp_path, body, error):
+    q = question(f'ja = "はい"\n{body}')
+    with pytest.raises(ContentError, match=error):
+        load_reading(text(tmp_path, ["はい"], questions=QUESTIONS + q), LESSONS, PHRASES)
+
+
+def test_a_scene_has_no_questions(tmp_path):
+    f = text(tmp_path, ["はい"], name="shop.toml")
+    f.write_text(f.read_text().replace("lesson = 1\n", ""))
+    with pytest.raises(ContentError, match="unknown.*question"):
+        load_scene(f, LESSONS, PHRASES)

@@ -141,6 +141,56 @@ ru = "Не за что."
 uk = "Нема за що."
 es = "De nada."
 
+[[question]]
+ja = "マリア|さん|は|何[なに]|で|紙[かみ]|を|切[き]りました=切[き]ります|か|。"
+choices = ["鋏[はさみ]|で", "ナイフ|で"]
+answer = "鋏[はさみ]|で"
+source = { prose = [2], dialog = [1, 3] }
+en = "What did Maria cut the paper with?"
+ru = "Чем Мария резала бумагу?"
+uk = "Чим Марія різала папір?"
+es = "¿Con qué cortó María el papel?"
+
+[[question]]
+ja = "マリア|さん|は|誰[だれ]|に|ホッチキス|を|借[か]りました=借[か]ります|か|。"
+choices = ["田[た]中[なか]|さん", "ワン|さん", "木[き]村[むら]|さん"]
+answer = "ワン|さん"
+source = { prose = [3] }
+en = "Who did Maria borrow the stapler from?"
+ru = "У кого Мария взяла степлер?"
+uk = "У кого Марія позичила степлер?"
+es = "¿A quién le pidió prestada la grapadora María?"
+
+[[question]]
+ja = "マリア|さん|は|レポート|を|誰[だれ]|に|送[おく]りました=送[おく]ります|か|。"
+choices = ["田[た]中[なか]|さん", "ワン|さん", "木[き]村[むら]|さん"]
+answer = "木[き]村[むら]|さん"
+source = { prose = [4], dialog = [9] }
+en = "Who did Maria send the report to?"
+ru = "Кому Мария отправила доклад?"
+uk = "Кому Марія надіслала доповідь?"
+es = "¿A quién le envió María el informe?"
+
+[[question]]
+ja = "マリア|さん|は|もう|鋏[はさみ]|を|返[かえ]しました=返[かえ]します|か|。"
+choices = ["はい|、|もう|返[かえ]しました=返[かえ]します", "いいえ|、|まだ|です"]
+answer = "いいえ|、|まだ|です"
+source = { prose = [5] }
+en = "Has Maria given the scissors back yet?"
+ru = "Мария уже вернула ножницы?"
+uk = "Марія вже повернула ножиці?"
+es = "¿María ya ha devuelto las tijeras?"
+
+[[question]]
+ja = "マリア|さん|は|誰[だれ]|に|日[に]本[ほん]語[ご]|を|習[なら]いました=習[なら]います|か|。"
+choices = ["田[た]中[なか]|さん", "ワン|さん"]
+answer = "田[た]中[なか]|さん"
+source = { prose = [6], dialog = [7] }
+en = "Who taught Maria Japanese?"
+ru = "У кого Мария училась японскому?"
+uk = "У кого Марія вчилася японської?"
+es = "¿Con quién aprendió japonés María?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"

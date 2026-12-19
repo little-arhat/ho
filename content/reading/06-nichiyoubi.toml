@@ -132,6 +132,56 @@ ru = "Хорошо, в субботу в десять на станции."
 uk = "Добре, у суботу о десятій на станції."
 es = "Vale, el sábado a las diez en la estación."
 
+[[question]]
+ja = "木[き]村[むら]|さん|は|朝[あさ]ご飯[はん]|に|何[なに]|を|食[た]べました=食[た]べます|か|。"
+choices = ["パン|と|卵[たまご]", "魚[さかな]|と|野[や]菜[さい]", "お弁[べん]当[とう]"]
+answer = "パン|と|卵[たまご]"
+source = { prose = [1] }
+en = "What did Kimura have for breakfast?"
+ru = "Что Кимура ел на завтрак?"
+uk = "Що Кімура їв на сніданок?"
+es = "¿Qué desayunó Kimura?"
+
+[[question]]
+ja = "木[き]村[むら]|さん|は|公[こう]園[えん]|で|何[なに]|を|しました=します|か|。"
+choices = ["テニス", "花[はな]見[み]", "宿[しゅく]題[だい]"]
+answer = "テニス"
+source = { prose = [2], dialog = [2] }
+en = "What did Kimura do in the park?"
+ru = "Что Кимура делал в парке?"
+uk = "Що Кімура робив у парку?"
+es = "¿Qué hizo Kimura en el parque?"
+
+[[question]]
+ja = "ワン|さん|は|日[にち]曜[よう]日[び]|に|何[なに]|を|しました=します|か|。"
+choices = ["テニス|を|しました=します", "家[うち]|で|宿[しゅく]題[だい]|を|しました=します", "映[えい]画[が]|を|見[み]ました=見[み]ます"]
+answer = "家[うち]|で|宿[しゅく]題[だい]|を|しました=します"
+source = { dialog = [3] }
+en = "What did Wang do on Sunday?"
+ru = "Что Ван делал в воскресенье?"
+uk = "Що Ван робив у неділю?"
+es = "¿Qué hizo Wang el domingo?"
+
+[[question]]
+ja = "ワン|さん|は|お|酒[さけ]|を|よく|飲[の]みます|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { dialog = [9] }
+en = "Does Wang drink alcohol often?"
+ru = "Ван часто пьёт алкоголь?"
+uk = "Ван часто п'є алкоголь?"
+es = "¿Wang bebe alcohol a menudo?"
+
+[[question]]
+ja = "ワン|さん|と|木[き]村[むら]|さん|は|土[ど]曜[よう]日[び]|の|何[なん]時[じ]|に|どこ|で|会[あ]います|か|。"
+choices = ["十[じゅう]時[じ]=時[じ]|に|駅[えき]|で", "十[じゅう]時[じ]=時[じ]|に|公[こう]園[えん]|で", "八[はち]時[じ]=時[じ]|に|駅[えき]|で"]
+answer = "十[じゅう]時[じ]=時[じ]|に|駅[えき]|で"
+source = { dialog = [10, 11] }
+en = "When and where are Wang and Kimura meeting on Saturday?"
+ru = "Во сколько и где Ван и Кимура встретятся в субботу?"
+uk = "О котрій і де Ван і Кімура зустрінуться в суботу?"
+es = "¿A qué hora y dónde quedan Wang y Kimura el sábado?"
+
 [[new]]
 ja = "公[こう]園[えん]"
 en = "park"

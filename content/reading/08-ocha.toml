@@ -168,6 +168,66 @@ ru = "Что ты, не за что."
 uk = "Що ти, нема за що."
 es = "De nada."
 
+[[question]]
+ja = "田[た]中[なか]|さん|の|家[うち]|は|どんな|家[うち]|です|か|。"
+choices = ["古[ふる]い|です|が|、|広[ひろ]い|です", "新[あたら]しい|です|が|、|狭[せま]い|です"]
+answer = "古[ふる]い|です|が|、|広[ひろ]い|です"
+source = { prose = [2], dialog = [4] }
+en = "What kind of house is Tanaka's?"
+ru = "Какой дом у Танаки?"
+uk = "Який будинок у Танаки?"
+es = "¿Cómo es la casa de Tanaka?"
+
+[[question]]
+ja = "カリナ|さん|の|部[へ]屋[や]|は|どう|です|か|。"
+choices = ["狭[せま]い|です|が|、|便[べん]利[り]|です", "広[ひろ]い|です|が|、|古[ふる]い|です"]
+answer = "狭[せま]い|です|が|、|便[べん]利[り]|です"
+source = { prose = [3] }
+en = "What is Karina's room like?"
+ru = "Какая комната у Карины?"
+uk = "Яка кімната в Каріни?"
+es = "¿Cómo es la habitación de Karina?"
+
+[[question]]
+ja = "カリナ|さん|は|お母[かあ]さん|に|何[なに]|を|あげました=あげます|か|。"
+choices = ["インドネシア|の|コーヒー", "日[に]本[ほん]|の|お茶[ちゃ]", "お菓[か]子[し]"]
+answer = "インドネシア|の|コーヒー"
+source = { prose = [4] }
+en = "What did Karina give Tanaka's mother?"
+ru = "Что Карина подарила маме Танаки?"
+uk = "Що Каріна подарувала мамі Танаки?"
+es = "¿Qué le regaló Karina a la madre de Tanaka?"
+
+[[question]]
+ja = "カリナ|さん|は|お菓[か]子[し]|を|食[た]べました=食[た]べます|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { dialog = [9, 10] }
+en = "Did Karina have any sweets?"
+ru = "Карина ела сладости?"
+uk = "Каріна їла солодощі?"
+es = "¿Karina comió dulces?"
+
+[[question]]
+ja = "日[に]本[ほん]|の|冬[ふゆ]|は|どう|です|か|。"
+choices = ["寒[さむ]い|です", "暑[あつ]い|です"]
+answer = "寒[さむ]い|です"
+source = { prose = [6] }
+en = "What is winter like in Japan?"
+ru = "Какая зима в Японии?"
+uk = "Яка зима в Японії?"
+es = "¿Cómo es el invierno en Japón?"
+
+[[question]]
+ja = "カリナ|さん|は|何[なん]時[じ]|に|アパート|へ|帰[かえ]りました=帰[かえ]ります|か|。"
+choices = ["四[よ]時[じ]", "七[しち]時[じ]", "九[く]時[じ]"]
+answer = "九[く]時[じ]"
+source = { prose = [7], dialog = [11] }
+en = "What time did Karina go back to her flat?"
+ru = "Во сколько Карина вернулась домой?"
+uk = "О котрій Каріна повернулася додому?"
+es = "¿A qué hora volvió Karina a su piso?"
+
 [[new]]
 ja = "カリナ"
 en = "Karina (a name)"

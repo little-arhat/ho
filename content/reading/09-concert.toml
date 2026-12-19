@@ -165,6 +165,66 @@ ru = "Хорошо. Тогда до субботы."
 uk = "Добре. Тоді до суботи."
 es = "Entendido. Pues hasta el sábado."
 
+[[question]]
+ja = "ワン|さん|は|何[なに]|が|あります|か|。"
+choices = ["コンサート|の|チケット", "映[えい]画[が]|の|チケット"]
+answer = "コンサート|の|チケット"
+source = { prose = [1], dialog = [5] }
+en = "What does Wang have?"
+ru = "Что есть у Вана?"
+uk = "Що є у Вана?"
+es = "¿Qué tiene Wang?"
+
+[[question]]
+ja = "コンサート|は|いつ|です|か|。"
+choices = ["金[きん]曜[よう]日[び]|の|夜[よる]", "土[ど]曜[よう]日[び]|の|夜[よる]", "日[にち]曜[よう]日[び]|の|朝[あさ]"]
+answer = "土[ど]曜[よう]日[び]|の|夜[よる]"
+source = { prose = [1], dialog = [5] }
+en = "When is the concert?"
+ru = "Когда концерт?"
+uk = "Коли концерт?"
+es = "¿Cuándo es el concierto?"
+
+[[question]]
+ja = "どうして|カリナ|さん|は|コンサート|へ|行[い]きません=行[い]きます|か|。"
+choices = ["友[とも]達[だち]|と|約[やく]束[そく]|が|あります|から", "ジャズ|が|好[す]き|じゃ ありません|から"]
+answer = "友[とも]達[だち]|と|約[やく]束[そく]|が|あります|から"
+source = { prose = [3], dialog = [8] }
+en = "Why isn't Karina going to the concert?"
+ru = "Почему Карина не идёт на концерт?"
+uk = "Чому Каріна не йде на концерт?"
+es = "¿Por qué no va Karina al concierto?"
+
+[[question]]
+ja = "アンナ|さん|は|ジャズ|が|分[わ]かります|か|。"
+choices = ["よく|分[わ]かります", "あまり|分[わ]かりません=分[わ]かります"]
+answer = "あまり|分[わ]かりません=分[わ]かります"
+source = { prose = [5], dialog = [11] }
+en = "Does Anna know about jazz?"
+ru = "Анна разбирается в джазе?"
+uk = "Анна знається на джазі?"
+es = "¿Anna sabe de jazz?"
+
+[[question]]
+ja = "どうして|アンナ|さん|は|コンサート|へ|行[い]きます|か|。"
+choices = ["音[おん]楽[がく]|が|好[す]き|です|から", "ジャズ|が|よく|分[わ]かります|から"]
+answer = "音[おん]楽[がく]|が|好[す]き|です|から"
+source = { prose = [5], dialog = [11] }
+en = "Why is Anna going to the concert?"
+ru = "Почему Анна идёт на концерт?"
+uk = "Чому Анна йде на концерт?"
+es = "¿Por qué va Anna al concierto?"
+
+[[question]]
+ja = "コンサート|は|何[なん]時[じ]|から|です|か|。"
+choices = ["四[よ]時[じ]|から", "七[しち]時[じ]|から", "九[く]時[じ]|から"]
+answer = "七[しち]時[じ]|から"
+source = { dialog = [13] }
+en = "What time does the concert start?"
+ru = "Во сколько начинается концерт?"
+uk = "О котрій починається концерт?"
+es = "¿A qué hora empieza el concierto?"
+
 [[new]]
 ja = "ワン"
 en = "Wang (a name)"

@@ -24,6 +24,19 @@ Its words may come from any lesson, the rest declared under [[new]].
 
 A paragraph or line may list the phrase-book phrases it says (`uses`, each
 the phrase's `ja` exactly); each must be a phrase and appear in the line.
+
+A lesson text ends with comprehension questions (`[[question]]`, at least
+MIN_QUESTIONS), in Japanese, tokenized like the text and held to the same
+words. Each question lists its `choices` (Japanese, in the order shown), the
+right one as `answer` (one of the choices, exactly), and `source`: the prose
+paragraphs and dialog lines, numbered from 1, that hold the answer, so that a
+wrong answer can point the reader back to them.
+
+    [[question]]
+    ja = "ワン|さん|は|チケット|が|何[なん]枚[まい]|あります|か|。"
+    choices = ["一[いち]枚[まい]", "二[に]枚[まい]", "三[さん]枚[まい]"]
+    answer = "二[に]枚[まい]"
+    source = { prose = [1], dialog = [5] }
 """
 
 from __future__ import annotations
@@ -45,6 +58,7 @@ from ho.phrasebook import Phrase, appears_in
 _ID = re.compile(r"\d\d-[a-z0-9-]+")
 _SCENE_ID = re.compile(r"[a-z][a-z0-9-]*")
 _NEEDS_LINK = re.compile(f"[{furigana.KANJI}ァ-ヺー]")
+MIN_QUESTIONS = 3
 
 
 @dataclass(frozen=True)
@@ -84,6 +98,20 @@ class Line:
 
 
 @dataclass(frozen=True)
+class Question:
+    tokens: tuple[Token, ...]
+    tr: Text
+    choices: tuple[tuple[Token, ...], ...]  # in the order shown
+    answer: int  # index into choices
+    prose: tuple[int, ...]  # indexes of the paragraphs that hold the answer
+    dialog: tuple[int, ...]  # indexes of the dialog lines that hold the answer
+
+    @property
+    def ja(self) -> str:
+        return "".join(t.ja for t in self.tokens)
+
+
+@dataclass(frozen=True)
 class Reading:
     id: str
     lesson: int | None  # None: a scene, not tied to a lesson
@@ -92,6 +120,7 @@ class Reading:
     scene: str  # the illustration's prompt, kept so it can be redrawn
     prose: tuple[Paragraph, ...]
     dialog: tuple[Line, ...]
+    questions: tuple[Question, ...]  # comprehension questions; none for a scene
     words: tuple[Word, ...]
     image: Path | None  # the illustration, once it has been drawn
 
@@ -163,6 +192,36 @@ def _uses(row: dict[str, Any], tokens: tuple[Token, ...], phrases: Mapping[str, 
     return tuple(uses)
 
 
+def _source(row: dict[str, Any], sizes: dict[str, int], where: str) -> dict[str, tuple[int, ...]]:
+    source = row["source"]
+    if not isinstance(source, dict):
+        raise ContentError(f"{where}: source is a table: {{ prose = [1], dialog = [2] }}")
+    check_keys(source, set(), set(sizes), f"{where} source")
+    out = {}
+    for form, size in sizes.items():
+        numbers = source.get(form, [])
+        if (not isinstance(numbers, list) or len(set(numbers)) != len(numbers)
+                or any(type(n) is not int or not 1 <= n <= size for n in numbers)):
+            raise ContentError(f"{where}: source {form} lists {form} numbers 1–{size}, each once")
+        out[form] = tuple(n - 1 for n in numbers)
+    if not any(out.values()):
+        raise ContentError(f"{where}: source names no paragraph or line that holds the answer")
+    return out
+
+
+def _question(row: dict[str, Any], link: _Linker, sizes: dict[str, int], where: str) -> Question:
+    check_keys(row, {"ja", "choices", "answer", "source", *LANGS}, set(), where)
+    choices = row["choices"]
+    if not isinstance(choices, list) or not 2 <= len(choices) <= 4 or len(set(choices)) != len(choices):
+        raise ContentError(f"{where}: choices are 2–4 different answers")
+    if row["answer"] not in choices:
+        raise ContentError(f"{where}: answer {row['answer']!r} is not one of the choices")
+    source = _source(row, sizes, where)
+    return Question(link.tokens(row["ja"], where), translations({k: row[k] for k in LANGS}, where),
+                    tuple(link.tokens(c, f"{where} choice") for c in choices), choices.index(row["answer"]),
+                    source["prose"], source["dialog"])
+
+
 def _text(path: Path, data: dict[str, Any], lesson: int | None, known: dict[str, Word], scope: str,
           phrases: Mapping[str, tuple[Phrase, ...]]) -> Reading:
     where = str(path)
@@ -185,13 +244,16 @@ def _text(path: Path, data: dict[str, Any], lesson: int | None, known: dict[str,
         tokens = link.tokens(row["ja"], w)
         dialog.append(Line(speaker, tokens, translations({k: row[k] for k in LANGS}, w),
                            _uses(row, tokens, phrases, w)))
+    sizes = {"prose": len(prose), "dialog": len(dialog)}
+    questions = tuple(_question(row, link, sizes, f"{where} question #{i + 1}")
+                      for i, row in enumerate(data.get("question", [])))
     unused = sorted(set(new) - set(link.index))
     if unused:
         raise ContentError(f"{where}: new words never used: {', '.join(unused)}")
     drawn = ({lesson} if lesson is not None else set()) | {w.lesson for w in link.words if w.lesson is not None}
     image = path.with_suffix(".jpg")
     return Reading(path.stem, lesson, tuple(sorted(drawn)), translations(data["title"], f"{where} title"),
-                   data["scene"].strip(), tuple(prose), tuple(dialog), tuple(link.words),
+                   data["scene"].strip(), tuple(prose), tuple(dialog), questions, tuple(link.words),
                    image if image.exists() else None)
 
 
@@ -200,7 +262,9 @@ def load_reading(path: Path, lessons: tuple[Lesson, ...], phrases: Mapping[str, 
     if not _ID.fullmatch(path.stem):
         raise ContentError(f"{where}: name must be NN-words.toml, NN the lesson")
     data = tomllib.loads(path.read_text(encoding="utf-8"))
-    check_keys(data, {"lesson", "title", "scene", "prose", "dialog"}, {"new"}, where)
+    check_keys(data, {"lesson", "title", "scene", "prose", "dialog", "question"}, {"new"}, where)
+    if not isinstance(data["question"], list) or len(data["question"]) < MIN_QUESTIONS:
+        raise ContentError(f"{where}: a lesson text needs at least {MIN_QUESTIONS} [[question]]s")
     lesson = data["lesson"]
     if f"{lesson:02d}" != path.stem[:2] or lesson not in {x.number for x in lessons}:
         raise ContentError(f"{where}: lesson {lesson} must exist and match the file name")

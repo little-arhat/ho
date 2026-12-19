@@ -163,6 +163,76 @@ ru = "А я плохо знаю катакану, так что, Анна, по�
 uk = "А я погано знаю катакану, тож, Анно, допоможи, будь ласка."
 es = "Yo voy mal con el katakana, así que, Anna, ayúdame, por favor."
 
+[[question]]
+ja = "アンナ|さん|は|ひらがな|が|分[わ]かります|か|。"
+choices = ["よく|分[わ]かります", "少[すこ]し|分[わ]かります", "全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります"]
+answer = "よく|分[わ]かります"
+source = { prose = [2], dialog = [2] }
+en = "Does Anna know hiragana?"
+ru = "Анна знает хирагану?"
+uk = "Анна знає хірагану?"
+es = "¿Anna sabe hiragana?"
+
+[[question]]
+ja = "アンナ|さん|は|漢[かん]字[じ]|が|分[わ]かります|か|。"
+choices = ["よく|分[わ]かります", "少[すこ]し|分[わ]かります", "全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります"]
+answer = "少[すこ]し|分[わ]かります"
+source = { prose = [2], dialog = [2] }
+en = "Does Anna know kanji?"
+ru = "Анна знает кандзи?"
+uk = "Анна знає кандзі?"
+es = "¿Anna sabe kanji?"
+
+[[question]]
+ja = "どうして|ワン|さん|は|漢[かん]字[じ]|が|よく|分[わ]かります|か|。"
+choices = ["中[ちゅう]国[ごく]人[じん]|です|から", "毎[まい]日[にち]|勉[べん]強[きょう]します|から"]
+answer = "中[ちゅう]国[ごく]人[じん]|です|から"
+source = { prose = [3] }
+en = "Why does Wang know kanji well?"
+ru = "Почему Ван хорошо знает кандзи?"
+uk = "Чому Ван добре знає кандзі?"
+es = "¿Por qué Wang se sabe bien los kanji?"
+
+[[question]]
+ja = "ワン|さん|は|かたかな|が|上[じょう]手[ず]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [3], dialog = [6, 14] }
+en = "Is Wang good at katakana?"
+ru = "Ван хорошо знает катакану?"
+uk = "Ван добре знає катакану?"
+es = "¿Wang va bien con el katakana?"
+
+[[question]]
+ja = "ワン|さん|は|字[じ]|が|きれい|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "はい"
+source = { prose = [4], dialog = [9] }
+en = "Does Wang have nice handwriting?"
+ru = "У Вана красивый почерк?"
+uk = "У Вана гарний почерк?"
+es = "¿Wang tiene buena letra?"
+
+[[question]]
+ja = "どうして|アンナ|さん|は|日[に]本[ほん]語[ご]|を|勉[べん]強[きょう]します|か|。"
+choices = ["歌[か]舞[ぶ]伎[き]|が|好[す]き|です|から", "漢[かん]字[じ]|が|好[す]き|です|から", "音[おん]楽[がく]|が|好[す]き|です|から"]
+answer = "歌[か]舞[ぶ]伎[き]|が|好[す]き|です|から"
+source = { prose = [5], dialog = [8] }
+en = "Why does Anna study Japanese?"
+ru = "Почему Анна учит японский?"
+uk = "Чому Анна вчить японську?"
+es = "¿Por qué estudia japonés Anna?"
+
+[[question]]
+ja = "アンナ|さん|は|ワン|さん|に|何[なに]|を|教[おし]えました=教[おし]えます|か|。"
+choices = ["ひらがな", "かたかな", "漢[かん]字[じ]"]
+answer = "かたかな"
+source = { prose = [6] }
+en = "What did Anna teach Wang?"
+ru = "Чему Анна учила Вана?"
+uk = "Чого Анна вчила Вана?"
+es = "¿Qué le enseñó Anna a Wang?"
+
 [[new]]
 ja = "ワン"
 en = "Wang (a name)"

@@ -110,6 +110,46 @@ ru = "Тогда возьмём это."
 uk = "Тоді візьмемо це."
 es = "Entonces nos llevamos este."
 
+[[question]]
+ja = "ワイン|の|売[う]り場[ば]|は|何[なん]階[がい]|です|か|。"
+choices = ["一[いっ]階[かい]", "地[ち]下[か]一[いっ]階[かい]", "地[ち]下[か]二[に]階[かい]"]
+answer = "地[ち]下[か]一[いっ]階[かい]"
+source = { prose = [1] }
+en = "Which floor is the wine department on?"
+ru = "На каком этаже винный отдел?"
+uk = "На якому поверсі винний відділ?"
+es = "¿En qué planta está la sección de vinos?"
+
+[[question]]
+ja = "スイス|の|ワイン|は|いくら|です|か|。"
+choices = ["２，５００|円[えん]", "５，０００|円[えん]"]
+answer = "５，０００|円[えん]"
+source = { prose = [3], dialog = [6] }
+en = "How much is the Swiss wine?"
+ru = "Сколько стоит швейцарское вино?"
+uk = "Скільки коштує швейцарське вино?"
+es = "¿Cuánto cuesta el vino suizo?"
+
+[[question]]
+ja = "アンナ|さん|の|お国[くに]|は|どこ|です|か|。"
+choices = ["アメリカ", "イタリア", "スイス"]
+answer = "アメリカ"
+source = { prose = [4], dialog = [8] }
+en = "Where is Anna from?"
+ru = "Откуда Анна?"
+uk = "Звідки Анна?"
+es = "¿De dónde es Anna?"
+
+[[question]]
+ja = "田[た]中[なか]|さん|の|家[うち]|は|どこ|です|か|。"
+choices = ["新[しん]大[おお]阪[さか]", "イタリア", "アメリカ"]
+answer = "新[しん]大[おお]阪[さか]"
+source = { prose = [5] }
+en = "Where is Tanaka's home?"
+ru = "Где живёт Танака?"
+uk = "Де живе Танака?"
+es = "¿Dónde vive Tanaka?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"

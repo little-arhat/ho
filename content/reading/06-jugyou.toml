@@ -125,6 +125,56 @@ ru = "Давай. В библиотеке."
 uk = "Давай. У бібліотеці."
 es = "Vale. Hagámoslos en la biblioteca."
 
+[[question]]
+ja = "日[に]本[ほん]語[ご]|の|授[じゅ]業[ぎょう]|は|何[なん]曜[よう]日[び]|です|か|。"
+choices = ["月[げつ]曜[よう]日[び]|と|水[すい]曜[よう]日[び]", "火[か]曜[よう]日[び]|と|木[もく]曜[よう]日[び]"]
+answer = "月[げつ]曜[よう]日[び]|と|水[すい]曜[よう]日[び]"
+source = { prose = [1] }
+en = "Which days is the Japanese class?"
+ru = "В какие дни занятия японским?"
+uk = "У які дні заняття з японської?"
+es = "¿Qué días hay clase de japonés?"
+
+[[question]]
+ja = "レポート|は|いつ|まで|です|か|。"
+choices = ["明日[あした]", "来[らい]週[しゅう]|の|月[げつ]曜[よう]日[び]", "来[らい]週[しゅう]|の|水[すい]曜[よう]日[び]"]
+answer = "来[らい]週[しゅう]|の|月[げつ]曜[よう]日[び]"
+source = { dialog = [5] }
+en = "When is the report due?"
+ru = "К какому дню нужно сдать доклад?"
+uk = "До якого дня треба здати доповідь?"
+es = "¿Para cuándo es el informe?"
+
+[[question]]
+ja = "ワン|さん|は|昼[ひる]ご飯[はん]|に|何[なに]|を|食[た]べました=食[た]べます|か|。"
+choices = ["魚[さかな]", "パン|と|野[や]菜[さい]", "肉[にく]"]
+answer = "魚[さかな]"
+source = { prose = [3] }
+en = "What did Wang have for lunch?"
+ru = "Что Ван ел на обед?"
+uk = "Що Ван їв на обід?"
+es = "¿Qué comió Wang?"
+
+[[question]]
+ja = "ワン|さん|と|カリナ|さん|は|どこ|で|宿[しゅく]題[だい]|を|しました=します|か|。"
+choices = ["図[と]書[しょ]館[かん]", "食[しょく]堂[どう]", "家[うち]"]
+answer = "図[と]書[しょ]館[かん]"
+source = { prose = [4], dialog = [11] }
+en = "Where did Wang and Karina do their homework?"
+ru = "Где Ван и Карина делали домашнее задание?"
+uk = "Де Ван і Каріна робили домашнє завдання?"
+es = "¿Dónde hicieron los deberes Wang y Karina?"
+
+[[question]]
+ja = "宿[しゅく]題[だい]|は|何[なん]時[じ]|に|終[お]わりました=終[お]わります|か|。"
+choices = ["九[く]時[じ]", "十[じゅう]二[に]時[じ]=時[じ]", "四[よ]時[じ]"]
+answer = "四[よ]時[じ]"
+source = { prose = [5] }
+en = "What time did they finish the homework?"
+ru = "Во сколько они закончили домашнее задание?"
+uk = "О котрій вони закінчили домашнє завдання?"
+es = "¿A qué hora terminaron los deberes?"
+
 [[new]]
 ja = "ワン"
 en = "Wang (a name)"

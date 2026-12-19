@@ -97,6 +97,46 @@ ru = "Я Мария. Очень приятно познакомиться."
 uk = "Я Марія. Дуже приємно познайомитися."
 es = "Soy Maria. Encantada de conocerle."
 
+[[question]]
+ja = "木[き]村[むら]|さん|は|IMCの社[しゃ]員[いん]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [1], dialog = [6] }
+en = "Does Kimura work for IMC?"
+ru = "Кимура — сотрудник IMC?"
+uk = "Кімура — співробітник IMC?"
+es = "¿Kimura trabaja en IMC?"
+
+[[question]]
+ja = "アンナ|さん|は|学[がく]生[せい]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [2], dialog = [4] }
+en = "Is Anna a student?"
+ru = "Анна студентка?"
+uk = "Анна студентка?"
+es = "¿Anna es estudiante?"
+
+[[question]]
+ja = "銀[ぎん]行[こう]員[いん]|は|だれ|です|か|。"
+choices = ["木[き]村[むら]|さん", "アンナ|さん", "マリア|さん"]
+answer = "木[き]村[むら]|さん"
+source = { prose = [1], dialog = [6] }
+en = "Who is the bank clerk?"
+ru = "Кто банковский служащий?"
+uk = "Хто банківський службовець?"
+es = "¿Quién es empleado de banco?"
+
+[[question]]
+ja = "アンナ|さん|は|何[なん]歳[さい]|です|か|。"
+choices = ["２０|歳[さい]", "３０|歳[さい]", "４０|歳[さい]"]
+answer = "３０|歳[さい]"
+source = { prose = [3] }
+en = "How old is Anna?"
+ru = "Сколько лет Анне?"
+uk = "Скільки років Анні?"
+es = "¿Cuántos años tiene Anna?"
+
 [[new]]
 ja = "木[き]村[むら]"
 en = "Kimura (a surname)"

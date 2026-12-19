@@ -386,6 +386,10 @@ a.rd-tag:hover { border-color: var(--accent); color: var(--accent); }
 .pop-ja { font: 700 22px/2 var(--f-jp); }
 .pop-src { font: 500 11px var(--f-mono); color: var(--muted); margin-top: 4px; }
 .rt-legend { font-size: 12px; color: var(--muted); margin-top: 24px; }
+.rt-quiz { margin-top: 32px; display: grid; gap: 12px; }
+.rt-q .rt-ja { padding-right: 24px; }
+.rt-c.ok:disabled { opacity: 1; }
+.rt-p.rt-hit { background: var(--tip-soft); box-shadow: 0 0 0 8px var(--tip-soft); border-radius: 4px; }
 .rt-legend .rt-w { cursor: default; }
 
 /* Kanji index filter, book numbers; drill controls */

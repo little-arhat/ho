@@ -97,6 +97,36 @@ ru = "Большое спасибо."
 uk = "Щиро дякую."
 es = "Muchas gracias."
 
+[[question]]
+ja = "マリア|さん|の|コーヒー|は|何[なん]|です|か|。"
+choices = ["ラテ", "エスプレッソ"]
+answer = "ラテ"
+source = { prose = [1], dialog = [2] }
+en = "What is Maria's coffee?"
+ru = "Какой кофе у Марии?"
+uk = "Яка кава в Марії?"
+es = "¿Qué café toma María?"
+
+[[question]]
+ja = "あれ|は|チョコレート|です|か|、|ミルク|です|か|。"
+choices = ["チョコレート", "ミルク"]
+answer = "チョコレート"
+source = { prose = [3] }
+en = "Is that chocolate or milk?"
+ru = "То — шоколад или молоко?"
+uk = "То — шоколад чи молоко?"
+es = "¿Aquello es chocolate o leche?"
+
+[[question]]
+ja = "ワン|さん|の|コーヒー|は|多[おお]め|です|か|、|少[すく]なめ|です|か|。"
+choices = ["多[おお]め", "少[すく]なめ"]
+answer = "少[すく]なめ"
+source = { prose = [4], dialog = [6] }
+en = "Is Wang's coffee a large one or a small one?"
+ru = "У Вана большая порция кофе или маленькая?"
+uk = "У Вана велика порція кави чи мала?"
+es = "¿El café de Wang es grande o pequeño?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"

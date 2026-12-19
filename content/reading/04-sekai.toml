@@ -110,6 +110,56 @@ ru = "Сложно! Ну, а я сегодня лягу в одиннадцат�
 uk = "Складно! Ну, а я сьогодні ляжу об одинадцятій."
 es = "¡Qué lío! Bueno, yo esta noche me acuesto a las once."
 
+[[question]]
+ja = "今[いま]|、|東[とう]京[きょう]|は|何[なん]時[じ]|です|か|。"
+choices = ["午[ご]前[ぜん]|七[しち]時[じ]", "午[ご]後[ご]|八[はち]時[じ]=時[じ]", "午[ご]後[ご]|九[く]時[じ]"]
+answer = "午[ご]後[ご]|九[く]時[じ]"
+source = { prose = [1], dialog = [3] }
+en = "What time is it in Tokyo now?"
+ru = "Который сейчас час в Токио?"
+uk = "Котра зараз година в Токіо?"
+es = "¿Qué hora es ahora en Tokio?"
+
+[[question]]
+ja = "ロンドン|は|今[いま]|、|何[なん]時[じ]|です|か|。"
+choices = ["午[ご]前[ぜん]|四[よ]時[じ]", "昼[ひる]|の|十[じゅう]二[に]時[じ]=時[じ]", "午[ご]後[ご]|七[しち]時[じ]"]
+answer = "昼[ひる]|の|十[じゅう]二[に]時[じ]=時[じ]"
+source = { prose = [2] }
+en = "What time is it in London now?"
+ru = "Который сейчас час в Лондоне?"
+uk = "Котра зараз година в Лондоні?"
+es = "¿Qué hora es ahora en Londres?"
+
+[[question]]
+ja = "アンナ|さん|は|何[なん]時[じ]|から|何[なん]時[じ]|まで|働[はたら]きます|か|。"
+choices = ["七[しち]時[じ]|から|四[よ]時[じ]|まで", "九[く]時[じ]から|五[ご]時[じ]まで", "九[く]時[じ]|から|七[しち]時[じ]|まで"]
+answer = "九[く]時[じ]から|五[ご]時[じ]まで"
+source = { prose = [4], dialog = [6] }
+en = "What hours does Anna work?"
+ru = "С какого и до какого часа работает Анна?"
+uk = "З котрої до котрої працює Анна?"
+es = "¿De qué hora a qué hora trabaja Anna?"
+
+[[question]]
+ja = "東[とう]京[きょう]|は|今日[きょう]|、|何[なん]曜[よう]日[び]|です|か|。"
+choices = ["水[すい]曜[よう]日[び]", "木[もく]曜[よう]日[び]", "金[きん]曜[よう]日[び]"]
+answer = "木[もく]曜[よう]日[び]"
+source = { prose = [5], dialog = [7] }
+en = "What day is it in Tokyo today?"
+ru = "Какой сегодня день недели в Токио?"
+uk = "Який сьогодні день тижня в Токіо?"
+es = "¿Qué día es hoy en Tokio?"
+
+[[question]]
+ja = "ニューヨーク|は|今[いま]|、|朝[あさ]|です|か|、|晩[ばん]|です|か|。"
+choices = ["朝[あさ]", "晩[ばん]"]
+answer = "朝[あさ]"
+source = { prose = [5], dialog = [8] }
+en = "Is it morning or evening in New York now?"
+ru = "В Нью-Йорке сейчас утро или вечер?"
+uk = "У Нью-Йорку зараз ранок чи вечір?"
+es = "¿En Nueva York ahora es por la mañana o por la noche?"
+
 [[new]]
 ja = "東[とう]京[きょう]"
 en = "Tokyo"

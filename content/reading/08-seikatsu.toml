@@ -165,6 +165,66 @@ ru = "Спасибо. С удовольствием."
 uk = "Дякую. Із задоволенням."
 es = "Gracias. Con mucho gusto."
 
+[[question]]
+ja = "寮[りょう]|の|部[へ]屋[や]|は|どう|です|か|。"
+choices = ["狭[せま]い|です|が|、|きれい|です", "広[ひろ]い|です|が|、|うるさい|です"]
+answer = "狭[せま]い|です|が|、|きれい|です"
+source = { prose = [2], dialog = [6] }
+en = "What is the dorm room like?"
+ru = "Какая комната в общежитии?"
+uk = "Яка кімната в гуртожитку?"
+es = "¿Cómo es la habitación de la residencia?"
+
+[[question]]
+ja = "寮[りょう]|の|レストラン|は|何[なん]時[じ]|まで|です|か|。"
+choices = ["七[しち]時[じ]|まで", "九[く]時[じ]|まで"]
+answer = "九[く]時[じ]|まで"
+source = { prose = [3] }
+en = "Until what time is the dorm restaurant open?"
+ru = "До скольки работает столовая в общежитии?"
+uk = "До котрої працює їдальня в гуртожитку?"
+es = "¿Hasta qué hora abre el restaurante de la residencia?"
+
+[[question]]
+ja = "大[だい]学[がく]|の|町[まち]|は|どんな|町[まち]|です|か|。"
+choices = ["古[ふる]い|です|が|、|にぎやか|です", "新[あたら]しい|です|が|、|静[しず]か|です"]
+answer = "古[ふる]い|です|が|、|にぎやか|です"
+source = { prose = [4], dialog = [10] }
+en = "What kind of town is the university town?"
+ru = "Какой город, где университет?"
+uk = "Яке місто, де університет?"
+es = "¿Cómo es la ciudad de la universidad?"
+
+[[question]]
+ja = "マリア|さん|は|古[ふる]着[ぎ]屋[や]|で|何[なに]|を|買[か]いました=買[か]います|か|。"
+choices = ["白[しろ]い|シャツ", "白[しろ]い|靴[くつ]"]
+answer = "白[しろ]い|シャツ"
+source = { prose = [4] }
+en = "What did Maria buy at the second-hand shop?"
+ru = "Что Мария купила в секонд-хенде?"
+uk = "Що Марія купила в секонд-хенді?"
+es = "¿Qué compró María en la tienda de segunda mano?"
+
+[[question]]
+ja = "ブラジル|の|湿[しつ]度[ど]|は|高[たか]い|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [5], dialog = [12] }
+en = "Is the humidity high in Brazil?"
+ru = "В Бразилии высокая влажность?"
+uk = "У Бразилії висока вологість?"
+es = "¿En Brasil hay mucha humedad?"
+
+[[question]]
+ja = "今日[きょう]|、|マリア|さん|は|大[だい]学[がく]|へ|行[い]きます|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [6] }
+en = "Is Maria going to the university today?"
+ru = "Мария сегодня пойдёт в университет?"
+uk = "Марія сьогодні піде до університету?"
+es = "¿María va a la universidad hoy?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"

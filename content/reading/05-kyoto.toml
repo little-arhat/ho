@@ -111,6 +111,56 @@ ru = "Тяжело вам."
 uk = "Важко вам."
 es = "Qué duro."
 
+[[question]]
+ja = "マリア|さん|は|誰[だれ]|と|京[きょう]都[と]|へ|行[い]きます|か|。"
+choices = ["カリナ|さん", "ワン|さん", "家[か]族[ぞく]"]
+answer = "カリナ|さん"
+source = { prose = [1], dialog = [4] }
+en = "Who is Maria going to Kyoto with?"
+ru = "С кем Мария едет в Киото?"
+uk = "З ким Марія їде до Кіото?"
+es = "¿Con quién va María a Kioto?"
+
+[[question]]
+ja = "マリア|さん|は|駅[えき]|まで|何[なん]|で|行[い]きます|か|。"
+choices = ["バス", "新[しん]幹[かん]線[せん]", "タクシー"]
+answer = "バス"
+source = { prose = [2], dialog = [6] }
+en = "How does Maria get to the station?"
+ru = "На чём Мария едет до станции?"
+uk = "Чим Марія їде до станції?"
+es = "¿Cómo va María a la estación?"
+
+[[question]]
+ja = "マリア|さん|は|いつ|帰[かえ]ります|か|。"
+choices = ["土[ど]曜[よう]日[び]", "日[にち]曜[よう]日[び]", "月[げつ]曜[よう]日[び]"]
+answer = "日[にち]曜[よう]日[び]"
+source = { prose = [3], dialog = [8] }
+en = "When is Maria coming back?"
+ru = "Когда Мария вернётся?"
+uk = "Коли Марія повернеться?"
+es = "¿Cuándo vuelve María?"
+
+[[question]]
+ja = "ワン|さん|は|土[ど]曜[よう]日[び]|、|どこ|へ|行[い]きます|か|。"
+choices = ["京[きょう]都[と]|へ|行[い]きます", "どこ|へ|も|行[い]きません=行[い]きます"]
+answer = "どこ|へ|も|行[い]きません=行[い]きます"
+source = { dialog = [9] }
+en = "Where is Wang going on Saturday?"
+ru = "Куда Ван пойдёт в субботу?"
+uk = "Куди Ван піде в суботу?"
+es = "¿Adónde va Wang el sábado?"
+
+[[question]]
+ja = "去[きょ]年[ねん]|、|マリア|さん|は|誰[だれ]|と|京[きょう]都[と]|へ|行[い]きました=行[い]きます|か|。"
+choices = ["一[ひと]人[り]で", "友[とも]達[だち]|と", "家[か]族[ぞく]|と"]
+answer = "一[ひと]人[り]で"
+source = { prose = [4] }
+en = "Who did Maria go to Kyoto with last year?"
+ru = "С кем Мария ездила в Киото в прошлом году?"
+uk = "З ким Марія їздила до Кіото торік?"
+es = "¿Con quién fue María a Kioto el año pasado?"
+
 [[new]]
 ja = "京[きょう]都[と]"
 en = "Kyoto"

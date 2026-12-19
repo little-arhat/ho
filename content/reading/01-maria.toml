@@ -80,6 +80,46 @@ ru = "Сорок пять. Очень приятно."
 uk = "Сорок п'ять. Дуже приємно."
 es = "Cuarenta y cinco. Mucho gusto."
 
+[[question]]
+ja = "マリア|さん|は|学[がく]生[せい]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [2], dialog = [1, 3] }
+en = "Is Maria a student?"
+ru = "Мария студентка?"
+uk = "Марія студентка?"
+es = "¿María es estudiante?"
+
+[[question]]
+ja = "マリア|さん|は|何[なん]歳[さい]|です|か|。"
+choices = ["２５|歳[さい]", "３５|歳[さい]", "４５|歳[さい]"]
+answer = "２５|歳[さい]"
+source = { prose = [1] }
+en = "How old is Maria?"
+ru = "Сколько лет Марии?"
+uk = "Скільки років Марії?"
+es = "¿Cuántos años tiene María?"
+
+[[question]]
+ja = "医[い]者[しゃ]|は|だれ|です|か|。"
+choices = ["マリア|さん", "田[た]中[なか]|さん"]
+answer = "田[た]中[なか]|さん"
+source = { prose = [3], dialog = [4] }
+en = "Who is the doctor?"
+ru = "Кто врач?"
+uk = "Хто лікар?"
+es = "¿Quién es médico?"
+
+[[question]]
+ja = "田[た]中[なか]|さん|は|何[なん]歳[さい]|です|か|。"
+choices = ["２５|歳[さい]", "３５|歳[さい]", "４５|歳[さい]"]
+answer = "４５|歳[さい]"
+source = { dialog = [6] }
+en = "How old is Tanaka?"
+ru = "Сколько лет Танаке?"
+uk = "Скільки років Танаці?"
+es = "¿Cuántos años tiene Tanaka?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"

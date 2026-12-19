@@ -152,6 +152,56 @@ ru = "Спасибо за покупку."
 uk = "Дякуємо за покупку."
 es = "Muchas gracias."
 
+[[question]]
+ja = "ワン|さん|の|仕[し]事[ごと]|は|どう|です|か|。"
+choices = ["おもしろい|です|が|、|きつい|です", "あまり|おもしろくない=おもしろい|です"]
+answer = "おもしろい|です|が|、|きつい|です"
+source = { prose = [1] }
+en = "What is Wang's job like?"
+ru = "Какая у Вана работа?"
+uk = "Яка в Вана робота?"
+es = "¿Cómo es el trabajo de Wang?"
+
+[[question]]
+ja = "ワン|さん|は|どんな|お茶[ちゃ]|を|買[か]いました=買[か]います|か|。"
+choices = ["温[あたた]かい|お茶[ちゃ]", "冷[つめ]たい|お茶[ちゃ]"]
+answer = "温[あたた]かい|お茶[ちゃ]"
+source = { prose = [4], dialog = [6] }
+en = "What kind of tea did Wang buy?"
+ru = "Какой чай купил Ван?"
+uk = "Який чай купив Ван?"
+es = "¿Qué té compró Wang?"
+
+[[question]]
+ja = "ワン|さん|は|レジ袋[ぶくろ]|を|もらいました=もらいます|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [5], dialog = [9] }
+en = "Did Wang take a plastic bag?"
+ru = "Ван взял пакет?"
+uk = "Ван узяв пакет?"
+es = "¿Wang se llevó una bolsa?"
+
+[[question]]
+ja = "店[てん]員[いん]|は|親[しん]切[せつ]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "はい"
+source = { prose = [6] }
+en = "Is the shop assistant kind?"
+ru = "Продавец доброжелательный?"
+uk = "Продавець привітний?"
+es = "¿El dependiente es amable?"
+
+[[question]]
+ja = "コンビニ|の|お弁[べん]当[とう]|は|どう|です|か|。"
+choices = ["安[やす]い|です|が|、|おいしい|です", "高[たか]い|です|が|、|おいしい|です", "安[やす]い|です|が|、|おいしくない=おいしい|です"]
+answer = "安[やす]い|です|が|、|おいしい|です"
+source = { prose = [7] }
+en = "What is the convenience store bento like?"
+ru = "Какой бэнто в комбини?"
+uk = "Яке бенто в комбіні?"
+es = "¿Cómo es el bento de la tienda?"
+
 [[new]]
 ja = "ワン"
 en = "Wang (a name)"

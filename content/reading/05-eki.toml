@@ -119,6 +119,56 @@ ru = "Не за что."
 uk = "Нема за що."
 es = "De nada."
 
+[[question]]
+ja = "マリア|さん|は|今日[きょう]|、|どこ|へ|行[い]きます|か|。"
+choices = ["京[きょう]都[と]", "新[しん]大[おお]阪[さか]"]
+answer = "京[きょう]都[と]"
+source = { prose = [1], dialog = [1] }
+en = "Where is Maria going today?"
+ru = "Куда Мария едет сегодня?"
+uk = "Куди Марія їде сьогодні?"
+es = "¿Adónde va María hoy?"
+
+[[question]]
+ja = "マリア|さん|は|何[なん]|で|京[きょう]都[と]|へ|行[い]きます|か|。"
+choices = ["新[しん]幹[かん]線[せん]|で", "電[でん]車[しゃ]|で", "タクシー|で"]
+answer = "電[でん]車[しゃ]|で"
+source = { prose = [2] }
+en = "How is Maria getting to Kyoto?"
+ru = "На чём Мария едет в Киото?"
+uk = "Чим Марія їде до Кіото?"
+es = "¿Cómo va María a Kioto?"
+
+[[question]]
+ja = "急[きゅう]行[こう]|は|何[なん]番[ばん]線[せん]=番[ばん]線[せん]|です|か|。"
+choices = ["一[いち]番[ばん]線[せん]", "三[さん]番[ばん]線[せん]=番[ばん]線[せん]"]
+answer = "三[さん]番[ばん]線[せん]=番[ばん]線[せん]"
+source = { prose = [3], dialog = [2] }
+en = "Which track does the express leave from?"
+ru = "С какого пути отходит экспресс?"
+uk = "З якої колії відходить експрес?"
+es = "¿De qué vía sale el exprés?"
+
+[[question]]
+ja = "次[つぎ]|の|電[でん]車[しゃ]|は|何[なん]時[じ]|です|か|。"
+choices = ["九[く]時[じ]|十[じゅっ]分[ぷん]", "九[く]時[じ]|半[はん]"]
+answer = "九[く]時[じ]|十[じゅっ]分[ぷん]"
+source = { prose = [4], dialog = [4] }
+en = "What time is the next train?"
+ru = "Во сколько следующий поезд?"
+uk = "О котрій наступний потяг?"
+es = "¿A qué hora sale el próximo tren?"
+
+[[question]]
+ja = "京[きょう]都[と]|の|駅[えき]|の|タクシー|乗[の]り場[ば]|は|どこ|です|か|。"
+choices = ["駅[えき]|の|地[ち]下[か]", "一[いち]番[ばん]線[せん]", "美[び]術[じゅつ]館[かん]"]
+answer = "駅[えき]|の|地[ち]下[か]"
+source = { prose = [5], dialog = [8] }
+en = "Where is the taxi rank at Kyoto station?"
+ru = "Где стоянка такси на вокзале в Киото?"
+uk = "Де стоянка таксі на вокзалі в Кіото?"
+es = "¿Dónde está la parada de taxis de la estación de Kioto?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"

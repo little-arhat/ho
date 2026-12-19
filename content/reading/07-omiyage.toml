@@ -151,6 +151,66 @@ ru = "Нет, ещё нет. Сейчас попробую."
 uk = "Ні, ще ні. Зараз скуштую."
 es = "No, todavía no. Ahora lo pruebo."
 
+[[question]]
+ja = "マリア|さん|は|どこ|で|お土産[みやげ]|を|買[か]いました=買[か]います|か|。"
+choices = ["スペイン", "イタリア"]
+answer = "スペイン"
+source = { prose = [1] }
+en = "Where did Maria buy the souvenir?"
+ru = "Где Мария купила сувенир?"
+uk = "Де Марія купила сувенір?"
+es = "¿Dónde compró María el recuerdo?"
+
+[[question]]
+ja = "マリア|さん|は|イタリア|で|スペイン語[ご]|で|話[はな]しました=話[はな]します|か|、|英[えい]語[ご]|で|話[はな]しました=話[はな]します|か|。"
+choices = ["スペイン語[ご]|で", "英[えい]語[ご]|で"]
+answer = "英[えい]語[ご]|で"
+source = { prose = [2] }
+en = "Did Maria speak Spanish or English in Italy?"
+ru = "Мария говорила в Италии по-испански или по-английски?"
+uk = "Марія розмовляла в Італії іспанською чи англійською?"
+es = "¿María habló en español o en inglés en Italia?"
+
+[[question]]
+ja = "由[ゆ]紀[き]|さん|は|マリア|さん|の|何[なん]|の|先[せん]生[せい]|です|か|。"
+choices = ["日[に]本[ほん]語[ご]", "英[えい]語[ご]", "スペイン語[ご]"]
+answer = "日[に]本[ほん]語[ご]"
+source = { prose = [3] }
+en = "What does Yuki teach Maria?"
+ru = "Чему Юки учит Марию?"
+uk = "Чого Юкі вчить Марію?"
+es = "¿Qué le enseña Yuki a María?"
+
+[[question]]
+ja = "お土産[みやげ]|は|何[なん]|です|か|。"
+choices = ["スペイン|の|チョコレート", "スペイン|の|お菓[か]子[し]"]
+answer = "スペイン|の|チョコレート"
+source = { prose = [4], dialog = [5] }
+en = "What is the souvenir?"
+ru = "Какой сувенир?"
+uk = "Який сувенір?"
+es = "¿Qué es el recuerdo?"
+
+[[question]]
+ja = "マリア|さん|は|何[なに]|で|お菓[か]子[し]|を|食[た]べました=食[た]べます|か|。"
+choices = ["箸[はし]|で", "フォーク|で"]
+answer = "箸[はし]|で"
+source = { prose = [5], dialog = [9] }
+en = "What did Maria eat the sweets with?"
+ru = "Чем Мария ела сладости?"
+uk = "Чим Марія їла солодощі?"
+es = "¿Con qué comió María los dulces?"
+
+[[question]]
+ja = "由[ゆ]紀[き]|さん|の|お母[かあ]さん|は|もう|チョコレート|を|食[た]べました=食[た]べます|か|。"
+choices = ["はい|、|もう|食[た]べました=食[た]べます", "いいえ|、|まだ|です"]
+answer = "いいえ|、|まだ|です"
+source = { dialog = [13] }
+en = "Has Yuki's mother eaten the chocolate yet?"
+ru = "Мама Юки уже съела шоколад?"
+uk = "Мама Юкі вже з'їла шоколад?"
+es = "¿La madre de Yuki ya se ha comido el chocolate?"
+
 [[new]]
 ja = "由[ゆ]紀[き]"
 en = "Yuki (a name)"

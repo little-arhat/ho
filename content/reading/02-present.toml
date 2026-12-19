@@ -105,6 +105,36 @@ ru = "Большое спасибо."
 uk = "Щиро дякую."
 es = "Muchas gracias."
 
+[[question]]
+ja = "時[と]計[けい]|は|誰[だれ]|の|です|か|。"
+choices = ["マリア|さん|の", "田[た]中[なか]|さん|の"]
+answer = "マリア|さん|の"
+source = { prose = [1], dialog = [2] }
+en = "Whose watch is it?"
+ru = "Чьи это часы?"
+uk = "Чий це годинник?"
+es = "¿De quién es el reloj?"
+
+[[question]]
+ja = "傘[かさ]|は|誰[だれ]|の|です|か|。"
+choices = ["マリア|さん|の", "田[た]中[なか]|さん|の"]
+answer = "田[た]中[なか]|さん|の"
+source = { prose = [2], dialog = [4] }
+en = "Whose umbrella is it?"
+ru = "Чей это зонт?"
+uk = "Чия це парасолька?"
+es = "¿De quién es el paraguas?"
+
+[[question]]
+ja = "チョコレート|は|誰[だれ]|の|です|か|。"
+choices = ["マリア|さん|の", "田[た]中[なか]|さん|の"]
+answer = "田[た]中[なか]|さん|の"
+source = { prose = [3, 4], dialog = [6, 8] }
+en = "Whose chocolate is it?"
+ru = "Чей это шоколад?"
+uk = "Чий це шоколад?"
+es = "¿De quién es el chocolate?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"

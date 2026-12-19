@@ -101,6 +101,56 @@ ru = "Понятно. Большое спасибо."
 uk = "Зрозуміло. Щиро дякую."
 es = "Entendido. Muchas gracias."
 
+[[question]]
+ja = "図[と]書[しょ]館[かん]|は|何[なん]時[じ]|から|何[なん]時[じ]|まで|です|か|。"
+choices = ["午[ご]前[ぜん]|九[く]時[じ]|から|午[ご]後[ご]|七[しち]時[じ]|まで", "午[ご]前[ぜん]|九[く]時[じ]|から|午[ご]後[ご]|五[ご]時[じ]まで"]
+answer = "午[ご]前[ぜん]|九[く]時[じ]|から|午[ご]後[ご]|七[しち]時[じ]|まで"
+source = { prose = [2], dialog = [3] }
+en = "What are the library's opening hours?"
+ru = "С какого и до какого часа работает библиотека?"
+uk = "З котрої до котрої працює бібліотека?"
+es = "¿De qué hora a qué hora abre la biblioteca?"
+
+[[question]]
+ja = "土[ど]曜[よう]日[び]|は|何[なん]時[じ]|まで|です|か|。"
+choices = ["五[ご]時[じ]まで", "七[しち]時[じ]|まで"]
+answer = "五[ご]時[じ]まで"
+source = { prose = [3], dialog = [5] }
+en = "Until what time is it open on Saturdays?"
+ru = "До скольки она работает в субботу?"
+uk = "До котрої вона працює в суботу?"
+es = "¿Hasta qué hora abre los sábados?"
+
+[[question]]
+ja = "図[と]書[しょ]館[かん]|の|休[やす]み|は|何[なん]曜[よう]日[び]|です|か|。"
+choices = ["月[げつ]曜[よう]日[び]", "水[すい]曜[よう]日[び]", "日[にち]曜[よう]日[び]"]
+answer = "月[げつ]曜[よう]日[び]"
+source = { prose = [3], dialog = [6, 7] }
+en = "Which day is the library closed?"
+ru = "В какой день у библиотеки выходной?"
+uk = "Коли в бібліотеки вихідний?"
+es = "¿Qué día cierra la biblioteca?"
+
+[[question]]
+ja = "美[び]術[じゅつ]館[かん]|は|何[なん]時[じ]|に|終[お]わります|か|。"
+choices = ["四[よ]時[じ]|半[はん]", "七[しち]時[じ]", "九[く]時[じ]"]
+answer = "四[よ]時[じ]|半[はん]"
+source = { prose = [4] }
+en = "What time does the art museum close?"
+ru = "Во сколько закрывается художественный музей?"
+uk = "О котрій зачиняється художній музей?"
+es = "¿A qué hora cierra el museo de arte?"
+
+[[question]]
+ja = "マリア|さん|は|今日[きょう]|、|何[なん]時[じ]|に|寝[ね]ます|か|。"
+choices = ["四[よ]時[じ]", "七[しち]時[じ]", "九[く]時[じ]"]
+answer = "九[く]時[じ]"
+source = { prose = [5] }
+en = "What time is Maria going to bed today?"
+ru = "Во сколько Мария сегодня ляжет спать?"
+uk = "О котрій Марія сьогодні ляже спати?"
+es = "¿A qué hora se acostará María hoy?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"

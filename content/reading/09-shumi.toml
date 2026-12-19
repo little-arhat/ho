@@ -179,6 +179,66 @@ ru = "Отличная идея. Пойдём."
 uk = "Чудова ідея. Ходімо."
 es = "¡Buena idea! Vamos."
 
+[[question]]
+ja = "マリア|さん|は|音[おん]楽[がく]|が|好[す]き|です|か|。"
+choices = ["とても|好[す]き|です", "あまり|好[す]き|じゃ ありません"]
+answer = "とても|好[す]き|です"
+source = { prose = [2], dialog = [2] }
+en = "Does Maria like music?"
+ru = "Мария любит музыку?"
+uk = "Марія любить музику?"
+es = "¿A María le gusta la música?"
+
+[[question]]
+ja = "マリア|さん|は|毎[まい]週[しゅう]|金[きん]曜[よう]日[び]|に|何[なに]|を|します|か|。"
+choices = ["ダンス", "野[や]球[きゅう]", "カラオケ"]
+answer = "ダンス"
+source = { prose = [3] }
+en = "What does Maria do every Friday?"
+ru = "Чем Мария занимается каждую пятницу?"
+uk = "Що Марія робить щоп'ятниці?"
+es = "¿Qué hace María todos los viernes?"
+
+[[question]]
+ja = "田[た]中[なか]|さん|は|日[にち]曜[よう]日[び]|に|何[なに]|を|します|か|。"
+choices = ["ダンス", "野[や]球[きゅう]", "カラオケ"]
+answer = "野[や]球[きゅう]"
+source = { prose = [4], dialog = [7] }
+en = "What does Tanaka do on Sundays?"
+ru = "Чем Танака занимается по воскресеньям?"
+uk = "Що Танака робить у неділю?"
+es = "¿Qué hace Tanaka los domingos?"
+
+[[question]]
+ja = "田[た]中[なか]|さん|は|歌[うた]|が|上[じょう]手[ず]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [5], dialog = [5] }
+en = "Is Tanaka a good singer?"
+ru = "Танака хорошо поёт?"
+uk = "Танака добре співає?"
+es = "¿Tanaka canta bien?"
+
+[[question]]
+ja = "マリア|さん|は|野[や]球[きゅう]|が|分[わ]かります|か|。"
+choices = ["よく|分[わ]かります", "少[すこ]し|分[わ]かります", "全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります"]
+answer = "全[ぜん]然[ぜん]|分[わ]かりません=分[わ]かります"
+source = { prose = [6], dialog = [8] }
+en = "Does Maria understand baseball?"
+ru = "Мария понимает бейсбол?"
+uk = "Марія розуміє бейсбол?"
+es = "¿María entiende el béisbol?"
+
+[[question]]
+ja = "マリア|さん|と|田[た]中[なか]|さん|は|土[ど]曜[よう]日[び]|に|どこ|へ|行[い]きます|か|。"
+choices = ["カラオケ", "コンサート", "野[や]球[きゅう]"]
+answer = "カラオケ"
+source = { prose = [7], dialog = [15, 16] }
+en = "Where are Maria and Tanaka going on Saturday?"
+ru = "Куда Мария и Танака пойдут в субботу?"
+uk = "Куди Марія й Танака підуть у суботу?"
+es = "¿Adónde van María y Tanaka el sábado?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"

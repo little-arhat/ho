@@ -103,6 +103,46 @@ ru = "Так… Это ваш, Ван-сан."
 uk = "Так… Це ваш, Ван-сане."
 es = "A ver… Es tuyo, Wang."
 
+[[question]]
+ja = "その|辞[じ]書[しょ]|は|何[なん]|の|辞[じ]書[しょ]|です|か|。"
+choices = ["英[えい]語[ご]|の|辞[じ]書[しょ]", "日[に]本[ほん]語[ご]|の|辞[じ]書[しょ]"]
+answer = "英[えい]語[ご]|の|辞[じ]書[しょ]"
+source = { prose = [2], dialog = [2] }
+en = "What kind of dictionary is that?"
+ru = "Что это за словарь?"
+uk = "Що це за словник?"
+es = "¿Qué diccionario es ese?"
+
+[[question]]
+ja = "その|本[ほん]|は|英[えい]語[ご]|の|本[ほん]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { prose = [2], dialog = [4] }
+en = "Is that book in English?"
+ru = "Эта книга на английском?"
+uk = "Ця книжка англійською?"
+es = "¿Ese libro está en inglés?"
+
+[[question]]
+ja = "あれ|は|パソコン|です|か|、|テレビ|です|か|。"
+choices = ["パソコン", "テレビ"]
+answer = "パソコン"
+source = { prose = [3], dialog = [5] }
+en = "Is that a computer or a TV?"
+ru = "То — компьютер или телевизор?"
+uk = "То — комп'ютер чи телевізор?"
+es = "¿Aquello es un ordenador o una tele?"
+
+[[question]]
+ja = "鉛[えん]筆[ぴつ]|は|誰[だれ]|の|です|か|。"
+choices = ["ワン|さん|の", "マリア|さん|の"]
+answer = "ワン|さん|の"
+source = { prose = [4], dialog = [8] }
+en = "Whose pencil is it?"
+ru = "Чей это карандаш?"
+uk = "Чий це олівець?"
+es = "¿De quién es el lápiz?"
+
 [[new]]
 ja = "ワン"
 en = "Wang (a name)"

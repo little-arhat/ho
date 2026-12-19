@@ -11,7 +11,7 @@
     {% if next %}<a href="../{{ next.id }}/">{{ next.title.en }} →</a>{% endif %}
   </span>
 </nav>
-<article class="rtext">
+<article class="rtext" id="article">
   <header class="lesson-head">
     {% if text.lesson is not none %}
     <div class="lesson-no">After lesson {{ text.lesson }}</div>
@@ -52,6 +52,20 @@
     {% endfor %}
     </section>
   </div>
+  {% if text.questions %}
+  <section class="rt-quiz" aria-labelledby="quiz-h">
+    <h2 class="sec" id="quiz-h" lang="ja">{{ "質[しつ]問[もん]" | ruby }}</h2>
+    {% for q in text.questions %}
+    <div class="exercise rt-q" data-n="{{ loop.index }}" data-answer="{{ q.answer }}" data-prose="{{ q.prose | join(' ') }}" data-dialog="{{ q.dialog | join(' ') }}">
+      <p class="rt-ja" lang="ja">{{ tokens(q.tokens) }}</p>
+      {{ say(q.ja) }}
+      <div class="opts" role="group" aria-label="Answers">{% for c in q.choices %}<button type="button" class="btn rt-c" lang="ja">{% for t in c %}{{ t.ja | ruby }}{% endfor %}</button>{% endfor %}</div>
+      <p class="verdict rt-verdict" lang="ja" aria-live="polite"></p>
+      <details class="rt-tr"><summary>Translation</summary>{{ tr(q.tr, "p") }}</details>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
   <div class="rt-pop" id="pop" hidden></div>
   <p class="rt-legend"><span class="rt-w">word</span> tap for its meaning · <span class="rt-w new">new word</span> not in the lessons yet</p>
 </article>

@@ -104,6 +104,56 @@ ru = "Тогда я возьму его."
 uk = "Тоді я візьму її."
 es = "Entonces me llevo esta."
 
+[[question]]
+ja = "靴[くつ]|の|売[う]り場[ば]|は|何[なん]階[がい]|です|か|。"
+choices = ["一[いっ]階[かい]", "三[さん]階[がい]", "五[ご]階[かい]"]
+answer = "三[さん]階[がい]"
+source = { prose = [1] }
+en = "Which floor is the shoe department on?"
+ru = "На каком этаже обувной отдел?"
+uk = "На якому поверсі взуттєвий відділ?"
+es = "¿En qué planta está la zapatería?"
+
+[[question]]
+ja = "おもちゃ|は|どこ|です|か|。"
+choices = ["三[さん]階[がい]", "五[ご]階[かい]", "地[ち]下[か]一[いっ]階[かい]"]
+answer = "五[ご]階[かい]"
+source = { prose = [2] }
+en = "Where are the toys?"
+ru = "Где игрушки?"
+uk = "Де іграшки?"
+es = "¿Dónde están los juguetes?"
+
+[[question]]
+ja = "駐[ちゅう]車[しゃ]場[じょう]|は|どこ|です|か|。"
+choices = ["屋[おく]上[じょう]", "地[ち]下[か]一[いっ]階[かい]", "地[ち]下[か]二[に]階[かい]"]
+answer = "地[ち]下[か]二[に]階[かい]"
+source = { prose = [3] }
+en = "Where is the car park?"
+ru = "Где парковка?"
+uk = "Де парковка?"
+es = "¿Dónde está el aparcamiento?"
+
+[[question]]
+ja = "ネクタイ|は|いくら|です|か|。"
+choices = ["３００|円[えん]", "３，０００|円[えん]", "５，０００|円[えん]"]
+answer = "３，０００|円[えん]"
+source = { prose = [4], dialog = [8] }
+en = "How much is the tie?"
+ru = "Сколько стоит галстук?"
+uk = "Скільки коштує краватка?"
+es = "¿Cuánto cuesta la corbata?"
+
+[[question]]
+ja = "ネクタイ|は|どこ|の|です|か|。"
+choices = ["イタリア", "スイス"]
+answer = "イタリア"
+source = { prose = [4], dialog = [6] }
+en = "Where is the tie from?"
+ru = "Откуда галстук?"
+uk = "Звідки краватка?"
+es = "¿De dónde es la corbata?"
+
 [[new]]
 ja = "マリア"
 en = "Maria (a name)"

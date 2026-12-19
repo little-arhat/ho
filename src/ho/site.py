@@ -202,7 +202,7 @@ def spoken_texts(content: Content) -> list[str]:
     for card in content.kanji:
         out += [x for w in card.words for x in (w.ja, w.example.ja)]
     for r in content.readings:
-        out += [x.ja for x in (*r.prose, *r.dialog)]
+        out += [x.ja for x in (*r.prose, *r.dialog, *r.questions)]
     out += [x for g in word_groups(content) for e in g.entries for x in (e.ja, e.example.ja if e.example else "")]
     for p in content.phrasebook.phrases:
         out += [p.ja, *(a.ja for a in p.answers + p.examples)]
