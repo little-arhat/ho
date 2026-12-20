@@ -76,11 +76,21 @@ def versions(s: Snowball) -> tuple[str, ...]:
     return tuple(version(s, m) for m in range(1 << len(s.steps)))
 
 
-def _phrase(value: Any, link: Linker, where: str) -> Phrase:
+def load_phrase(value: Any, link: Linker, where: str) -> Phrase:
     if not isinstance(value, dict):
         raise ContentError(f"{where}: expected {{ ja = ..., {', '.join(LANGS)} }}")
     check_keys(value, {"ja", *LANGS}, set(), where)
     return Phrase(link.tokens(value["ja"], where), translations({k: value[k] for k in LANGS}, where))
+
+
+def check_start(p: Phrase, where: str) -> None:
+    if not p.ja.endswith("。"):
+        raise ContentError(f"{where}: a sentence ending in 。")
+
+
+def check_piece(p: Phrase, where: str) -> None:
+    if re.search("[。？！]$", p.ja):
+        raise ContentError(f"{where}: a piece goes in front of the sentence; it does not end one")
 
 
 def load_snowball(path: Path, lessons: tuple[Lesson, ...]) -> Snowball:
@@ -95,9 +105,8 @@ def load_snowball(path: Path, lessons: tuple[Lesson, ...]) -> Snowball:
     known = vocabulary(lessons, lesson)
     new = new_words(data.get("new", []), known, where)
     link = Linker({**known, **new}, f"lessons 1–{lesson}")
-    start = _phrase(data["start"], link, f"{where} start")
-    if not start.ja.endswith("。"):
-        raise ContentError(f"{where} start: a sentence ending in 。")
+    start = load_phrase(data["start"], link, f"{where} start")
+    check_start(start, f"{where} start")
     rows = data["step"]
     if not isinstance(rows, list) or not MIN_STEPS <= len(rows) <= MAX_STEPS:
         raise ContentError(f"{where}: a drill has {MIN_STEPS}–{MAX_STEPS} [[step]]s")
@@ -105,9 +114,8 @@ def load_snowball(path: Path, lessons: tuple[Lesson, ...]) -> Snowball:
     for i, row in enumerate(rows):
         w = f"{where} step #{i + 1}"
         check_keys(row, {"ask", "piece"}, set(), w)
-        step = Step(_phrase(row["ask"], link, f"{w} ask"), _phrase(row["piece"], link, f"{w} piece"))
-        if re.search("[。？！]$", step.piece.ja):
-            raise ContentError(f"{w} piece: a piece goes in front of the sentence; it does not end one")
+        step = Step(load_phrase(row["ask"], link, f"{w} ask"), load_phrase(row["piece"], link, f"{w} piece"))
+        check_piece(step.piece, f"{w} piece")
         steps.append(step)
     pieces = [s.piece.ja for s in steps]
     if len(set(pieces)) != len(pieces):
@@ -127,6 +135,7 @@ def view(s: Snowball, clip: Callable[[str], str]) -> dict[str, Any]:
     phrase = lambda p: {"ja": furigana.segments_json(p.ja), **by_lang(p.tr)}
     return {
         "id": s.id,
+        "lesson": s.lesson,
         "start": phrase(s.start),
         "full": by_lang(s.full),
         "steps": [{"ask": phrase(x.ask), "piece": phrase(x.piece)} for x in s.steps],

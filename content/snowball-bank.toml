@@ -1,0 +1,439 @@
+# Parts for snowball drills put together on the page; the format is in src/ho/snowball_bank.py.
+# Every piece of a pool must fit every frame that asks the pool, with any pieces of its other pools.
+
+[[new]]
+ja = "時[じ]"
+en = "o'clock"
+ru = "час (о времени)"
+uk = "година (про час)"
+es = "hora (en punto)"
+
+[[new]]
+ja = "何[なん]語[ご]"
+en = "what language"
+ru = "какой язык"
+uk = "яка мова"
+es = "qué idioma"
+
+# ── When ────────────────────────────────────────────────────────────────
+# Days only, no time of day, and nothing past: these go with any frame in ～ます.
+
+[[pool]]
+id = "when"
+lesson = 4
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = [
+  { lesson = 4, ja = "毎[まい]日[にち]", en = "every day", ru = "каждый день", uk = "щодня", es = "todos los días" },
+  { lesson = 4, ja = "明日[あした]", en = "tomorrow", ru = "завтра", uk = "завтра", es = "mañana" },
+  { lesson = 4, ja = "明後日[あさって]", en = "the day after tomorrow", ru = "послезавтра", uk = "післязавтра", es = "pasado mañana" },
+  { lesson = 4, ja = "土[ど]曜[よう]日[び]|に", en = "on Saturday", ru = "в субботу", uk = "у суботу", es = "el sábado" },
+  { lesson = 4, ja = "日[にち]曜[よう]日[び]|に", en = "on Sunday", ru = "в воскресенье", uk = "у неділю", es = "el domingo" },
+  { lesson = 5, ja = "来[らい]週[しゅう]", en = "next week", ru = "на следующей неделе", uk = "наступного тижня", es = "la semana que viene" },
+  { lesson = 5, ja = "来[らい]月[げつ]", en = "next month", ru = "в следующем месяце", uk = "наступного місяця", es = "el mes que viene" },
+  { lesson = 5, ja = "誕[たん]生[じょう]日[び]|に", en = "on my birthday", ru = "в день рождения", uk = "на день народження", es = "en mi cumpleaños" },
+]
+
+[[pool]]
+id = "past-when"
+lesson = 4
+ask = { ja = "いつ|？", en = "When?", ru = "Когда?", uk = "Коли?", es = "¿Cuándo?" }
+piece = [
+  { lesson = 4, ja = "昨日[きのう]", en = "yesterday", ru = "вчера", uk = "учора", es = "ayer" },
+  { lesson = 4, ja = "一昨日[おととい]", en = "the day before yesterday", ru = "позавчера", uk = "позавчора", es = "anteayer" },
+  { lesson = 4, ja = "日[にち]曜[よう]日[び]|に", en = "on Sunday", ru = "в воскресенье", uk = "у неділю", es = "el domingo" },
+  { lesson = 5, ja = "先[せん]週[しゅう]", en = "last week", ru = "на прошлой неделе", uk = "минулого тижня", es = "la semana pasada" },
+  { lesson = 5, ja = "先[せん]月[げつ]", en = "last month", ru = "в прошлом месяце", uk = "минулого місяця", es = "el mes pasado" },
+  { lesson = 5, ja = "誕[たん]生[じょう]日[び]|に", en = "on my birthday", ru = "в день рождения", uk = "на день народження", es = "en mi cumpleaños" },
+  { lesson = 7, ja = "クリスマス|に", en = "at Christmas", ru = "на Рождество", uk = "на Різдво", es = "en Navidad" },
+  { lesson = 7, ja = "お正[しょう]月[がつ]|に", en = "at New Year", ru = "на Новый год", uk = "на Новий рік", es = "en Año Nuevo" },
+]
+
+[[pool]]
+id = "weekdays"
+lesson = 4
+ask = { ja = "何[なん]曜[よう]日[び]|から|何[なん]曜[よう]日[び]|まで|？", en = "From what day to what day?", ru = "С какого дня по какой?", uk = "З якого дня до якого?", es = "¿De qué día a qué día?" }
+piece = [
+  { lesson = 4, ja = "月[げつ]曜[よう]日[び]|から|金[きん]曜[よう]日[び]|まで|、", en = "from Monday to Friday", ru = "с понедельника по пятницу", uk = "з понеділка до п'ятниці", es = "de lunes a viernes" },
+  { lesson = 4, ja = "月[げつ]曜[よう]日[び]|から|土[ど]曜[よう]日[び]|まで|、", en = "from Monday to Saturday", ru = "с понедельника по субботу", uk = "з понеділка до суботи", es = "de lunes a sábado" },
+  { lesson = 4, ja = "火[か]曜[よう]日[び]|から|木[もく]曜[よう]日[び]|まで|、", en = "from Tuesday to Thursday", ru = "со вторника по четверг", uk = "з вівторка до четверга", es = "de martes a jueves" },
+]
+
+[[pool]]
+id = "hours"
+lesson = 4
+ask = { ja = "何[なん]時[じ]|から|何[なん]時[じ]|まで|？", en = "From what time to what time?", ru = "С какого часа до какого?", uk = "З якої години до якої?", es = "¿De qué hora a qué hora?" }
+piece = [
+  { lesson = 4, ja = "九[く]時[じ]|から|五[ご]時[じ]まで", en = "from nine to five", ru = "с девяти до пяти", uk = "з дев'ятої до п'ятої", es = "de nueve a cinco" },
+  { lesson = 4, ja = "一[いち]時[じ]|から|四[よ]時[じ]|まで", en = "from one to four", ru = "с часу до четырёх", uk = "з першої до четвертої", es = "de una a cuatro" },
+  { lesson = 4, ja = "七[しち]時[じ]|から|九[く]時[じ]|まで", en = "from seven to nine", ru = "с семи до девяти", uk = "з сьомої до дев'ятої", es = "de siete a nueve" },
+]
+
+[[pool]]
+id = "wake-hour"
+lesson = 4
+ask = { ja = "何[なん]時[じ]|に|？", en = "At what time?", ru = "Во сколько?", uk = "О котрій?", es = "¿A qué hora?" }
+piece = [
+  { lesson = 4, ja = "六[ろく]時[じ]=時[じ]|に", en = "at six", ru = "в шесть", uk = "о шостій", es = "a las seis" },
+  { lesson = 4, ja = "七[しち]時[じ]|に", en = "at seven", ru = "в семь", uk = "о сьомій", es = "a las siete" },
+  { lesson = 4, ja = "七[しち]時[じ]|半[はん]|に", en = "at half past seven", ru = "в половине восьмого", uk = "о пів на восьму", es = "a las siete y media" },
+]
+
+[[pool]]
+id = "night-hour"
+lesson = 4
+ask = { ja = "何[なん]時[じ]|に|？", en = "At what time?", ru = "Во сколько?", uk = "О котрій?", es = "¿A qué hora?" }
+piece = [
+  { lesson = 4, ja = "九[く]時[じ]|に", en = "at nine", ru = "в девять", uk = "о дев'ятій", es = "a las nueve" },
+  { lesson = 4, ja = "十[じゅう]時[じ]=時[じ]|に", en = "at ten", ru = "в десять", uk = "о десятій", es = "a las diez" },
+  { lesson = 4, ja = "十[じゅう]一[いち]時[じ]=時[じ]|に", en = "at eleven", ru = "в одиннадцать", uk = "об одинадцятій", es = "a las once" },
+]
+
+# ── Who with, how, where to ─────────────────────────────────────────────
+
+[[pool]]
+id = "with"
+lesson = 5
+ask = { ja = "誰[だれ]|と|？", en = "Who with?", ru = "С кем?", uk = "З ким?", es = "¿Con quién?" }
+piece = [
+  { lesson = 5, ja = "友[とも]達[だち]|と", en = "with a friend", ru = "с другом", uk = "з другом", es = "con un amigo" },
+  { lesson = 5, ja = "家[か]族[ぞく]|と", en = "with my family", ru = "с семьёй", uk = "з родиною", es = "con mi familia" },
+  { lesson = 5, ja = "一[ひと]人[り]で", en = "alone", ru = "один", uk = "сам", es = "solo" },
+  { lesson = 5, ja = "彼[かの]女[じょ]|と", en = "with my girlfriend", ru = "с девушкой", uk = "з дівчиною", es = "con mi novia" },
+  { lesson = 5, ja = "先[せん]生[せい]|と", en = "with the teacher", ru = "с учителем", uk = "з учителем", es = "con el profesor" },
+  { lesson = 7, ja = "母[はは]|と", en = "with my mother", ru = "с мамой", uk = "з мамою", es = "con mi madre" },
+  { lesson = 7, ja = "父[ちち]|と", en = "with my father", ru = "с папой", uk = "з татом", es = "con mi padre" },
+  { lesson = 9, ja = "子[こ]ども|と", en = "with my child", ru = "с ребёнком", uk = "з дитиною", es = "con mi hijo" },
+  { lesson = 9, ja = "妻[つま]|と", en = "with my wife", ru = "с женой", uk = "з дружиною", es = "con mi esposa" },
+]
+
+[[pool]]
+id = "transport"
+lesson = 5
+ask = { ja = "何[なん]|で|？", en = "How? (by what)", ru = "На чём?", uk = "Чим? (на чому)", es = "¿En qué?" }
+piece = [
+  { lesson = 5, ja = "電[でん]車[しゃ]|で", en = "by train", ru = "на электричке", uk = "електричкою", es = "en tren" },
+  { lesson = 5, ja = "地[ち]下[か]鉄[てつ]|で", en = "by subway", ru = "на метро", uk = "метро", es = "en metro" },
+  { lesson = 5, ja = "バス|で", en = "by bus", ru = "на автобусе", uk = "автобусом", es = "en autobús" },
+  { lesson = 5, ja = "タクシー|で", en = "by taxi", ru = "на такси", uk = "таксі", es = "en taxi" },
+  { lesson = 5, ja = "自[じ]転[てん]車[しゃ]|で", en = "by bicycle", ru = "на велосипеде", uk = "велосипедом", es = "en bicicleta" },
+  { lesson = 5, ja = "車[くるま]|で", en = "by car", ru = "на машине", uk = "машиною", es = "en coche" },
+  { lesson = 5, ja = "歩[ある]いて", en = "on foot", ru = "пешком", uk = "пішки", es = "a pie" },
+]
+
+# Places in town: every one is fine on foot or by bus, alone or with anyone.
+[[pool]]
+id = "destination"
+lesson = 5
+ask = { ja = "どこ|へ|？", en = "Where to?", ru = "Куда?", uk = "Куди?", es = "¿Adónde?" }
+piece = [
+  { lesson = 5, ja = "デパート|へ", en = "to the department store", ru = "в универмаг", uk = "до універмагу", es = "a los grandes almacenes" },
+  { lesson = 5, ja = "スーパー|へ", en = "to the supermarket", ru = "в супермаркет", uk = "до супермаркету", es = "al supermercado" },
+  { lesson = 5, ja = "銀[ぎん]行[こう]|へ", en = "to the bank", ru = "в банк", uk = "до банку", es = "al banco" },
+  { lesson = 5, ja = "郵[ゆう]便[びん]局[きょく]|へ", en = "to the post office", ru = "на почту", uk = "на пошту", es = "a correos" },
+  { lesson = 5, ja = "図[と]書[しょ]館[かん]|へ", en = "to the library", ru = "в библиотеку", uk = "до бібліотеки", es = "a la biblioteca" },
+  { lesson = 5, ja = "美[び]術[じゅつ]館[かん]|へ", en = "to the art museum", ru = "в художественный музей", uk = "до художнього музею", es = "al museo de arte" },
+  { lesson = 5, ja = "学[がっ]校[こう]|へ", en = "to school", ru = "в школу", uk = "до школи", es = "a la escuela" },
+  { lesson = 5, ja = "会[かい]社[しゃ]|へ", en = "to the office", ru = "на работу", uk = "на роботу", es = "a la oficina" },
+  { lesson = 5, ja = "病[びょう]院[いん]|へ", en = "to the hospital", ru = "в больницу", uk = "до лікарні", es = "al hospital" },
+]
+
+# ── Where (で: where it happens) ───────────────────────────────────────
+
+[[pool]]
+id = "meal-place"
+lesson = 6
+ask = { ja = "どこ|で|？", en = "Where?", ru = "Где?", uk = "Де?", es = "¿Dónde?" }
+piece = [
+  { lesson = 6, ja = "レストラン|で", en = "at a restaurant", ru = "в ресторане", uk = "у ресторані", es = "en un restaurante" },
+  { lesson = 6, ja = "食[しょく]堂[どう]|で", en = "in the canteen", ru = "в столовой", uk = "у їдальні", es = "en el comedor" },
+  { lesson = 6, ja = "家[うち]|で", en = "at home", ru = "дома", uk = "вдома", es = "en casa" },
+  { lesson = 6, ja = "部[へ]屋[や]|で", en = "in my room", ru = "в комнате", uk = "у кімнаті", es = "en mi habitación" },
+  { lesson = 6, ja = "庭[にわ]|で", en = "in the garden", ru = "в саду", uk = "у саду", es = "en el jardín" },
+  { lesson = 8, ja = "寮[りょう]|で", en = "in the dorm", ru = "в общежитии", uk = "у гуртожитку", es = "en la residencia" },
+]
+
+[[pool]]
+id = "study-place"
+lesson = 6
+ask = { ja = "どこ|で|？", en = "Where?", ru = "Где?", uk = "Де?", es = "¿Dónde?" }
+piece = [
+  { lesson = 6, ja = "図[と]書[しょ]館[かん]|で", en = "at the library", ru = "в библиотеке", uk = "у бібліотеці", es = "en la biblioteca" },
+  { lesson = 6, ja = "家[うち]|で", en = "at home", ru = "дома", uk = "вдома", es = "en casa" },
+  { lesson = 6, ja = "部[へ]屋[や]|で", en = "in my room", ru = "в комнате", uk = "у кімнаті", es = "en mi habitación" },
+  { lesson = 6, ja = "教[きょう]室[しつ]|で", en = "in the classroom", ru = "в классе", uk = "у класі", es = "en el aula" },
+  { lesson = 6, ja = "大[だい]学[がく]|で", en = "at university", ru = "в университете", uk = "в університеті", es = "en la universidad" },
+  { lesson = 8, ja = "寮[りょう]|で", en = "in the dorm", ru = "в общежитии", uk = "у гуртожитку", es = "en la residencia" },
+]
+
+[[pool]]
+id = "photo-place"
+lesson = 6
+ask = { ja = "どこ|で|？", en = "Where?", ru = "Где?", uk = "Де?", es = "¿Dónde?" }
+piece = [
+  { lesson = 6, ja = "庭[にわ]|で", en = "in the garden", ru = "в саду", uk = "у саду", es = "en el jardín" },
+  { lesson = 6, ja = "駅[えき]|で", en = "at the station", ru = "на вокзале", uk = "на вокзалі", es = "en la estación" },
+  { lesson = 6, ja = "屋[おく]上[じょう]|で", en = "on the roof", ru = "на крыше", uk = "на даху", es = "en la azotea" },
+  { lesson = 6, ja = "遊[ゆう]園[えん]地[ち]|で", en = "at the amusement park", ru = "в парке аттракционов", uk = "у парку розваг", es = "en el parque de atracciones" },
+  { lesson = 8, ja = "山[やま]|で", en = "in the mountains", ru = "в горах", uk = "у горах", es = "en la montaña" },
+  { lesson = 8, ja = "町[まち]|で", en = "in town", ru = "в городе", uk = "у місті", es = "en la ciudad" },
+]
+
+[[pool]]
+id = "food-shop"
+lesson = 6
+ask = { ja = "どこ|で|？", en = "Where?", ru = "Где?", uk = "Де?", es = "¿Dónde?" }
+piece = [
+  { lesson = 6, ja = "スーパー|で", en = "at the supermarket", ru = "в супермаркете", uk = "у супермаркеті", es = "en el supermercado" },
+  { lesson = 6, ja = "デパート|で", en = "at the department store", ru = "в универмаге", uk = "в універмазі", es = "en los grandes almacenes" },
+  { lesson = 6, ja = "駅[えき]|の|店[みせ]|で", en = "at the shop at the station", ru = "в магазине на вокзале", uk = "у магазині на вокзалі", es = "en la tienda de la estación" },
+]
+
+[[pool]]
+id = "clothes-shop"
+lesson = 6
+ask = { ja = "どこ|で|？", en = "Where?", ru = "Где?", uk = "Де?", es = "¿Dónde?" }
+piece = [
+  { lesson = 6, ja = "デパート|で", en = "at the department store", ru = "в универмаге", uk = "в універмазі", es = "en los grandes almacenes" },
+  { lesson = 6, ja = "あの|店[みせ]|で", en = "at that shop", ru = "в том магазине", uk = "у тому магазині", es = "en esa tienda" },
+  { lesson = 8, ja = "古[ふる]着[ぎ]屋[や]|で", en = "at a second-hand clothes shop", ru = "в секонд-хенде", uk = "у секонд-хенді", es = "en una tienda de ropa usada" },
+]
+
+# ── With what, in what language, to and from whom ───────────────────────
+
+[[pool]]
+id = "eat-tool"
+lesson = 7
+ask = { ja = "何[なに]|で|？", en = "With what?", ru = "Чем?", uk = "Чим?", es = "¿Con qué?" }
+piece = [
+  { lesson = 7, ja = "箸[はし]|で", en = "with chopsticks", ru = "палочками", uk = "паличками", es = "con palillos" },
+  { lesson = 7, ja = "フォーク|で", en = "with a fork", ru = "вилкой", uk = "виделкою", es = "con tenedor" },
+  { lesson = 7, ja = "手[て]|で", en = "with my hands", ru = "руками", uk = "руками", es = "con las manos" },
+]
+
+[[pool]]
+id = "writing-tool"
+lesson = 7
+ask = { ja = "何[なに]|で|？", en = "With what?", ru = "Чем?", uk = "Чим?", es = "¿Con qué?" }
+piece = [
+  { lesson = 7, ja = "ボールペン|で", en = "with a ballpoint pen", ru = "шариковой ручкой", uk = "кульковою ручкою", es = "con bolígrafo" },
+  { lesson = 7, ja = "鉛[えん]筆[ぴつ]|で", en = "with a pencil", ru = "карандашом", uk = "олівцем", es = "a lápiz" },
+  { lesson = 7, ja = "パソコン|で", en = "on the computer", ru = "на компьютере", uk = "на комп'ютері", es = "en el ordenador" },
+]
+
+[[pool]]
+id = "language"
+lesson = 7
+ask = { ja = "何[なん]語[ご]|で|？", en = "In what language?", ru = "На каком языке?", uk = "Якою мовою?", es = "¿En qué idioma?" }
+piece = [
+  { lesson = 7, ja = "日[に]本[ほん]語[ご]|で", en = "in Japanese", ru = "по-японски", uk = "японською", es = "en japonés" },
+  { lesson = 7, ja = "英[えい]語[ご]|で", en = "in English", ru = "по-английски", uk = "англійською", es = "en inglés" },
+  { lesson = 7, ja = "ロシア語[ご]|で", en = "in Russian", ru = "по-русски", uk = "російською", es = "en ruso" },
+  { lesson = 7, ja = "スペイン語[ご]|で", en = "in Spanish", ru = "по-испански", uk = "іспанською", es = "en español" },
+]
+
+[[pool]]
+id = "to-whom"
+lesson = 7
+ask = { ja = "誰[だれ]|に|？", en = "To whom?", ru = "Кому?", uk = "Кому?", es = "¿A quién?" }
+piece = [
+  { lesson = 7, ja = "母[はは]|に", en = "to my mother", ru = "маме", uk = "мамі", es = "a mi madre" },
+  { lesson = 7, ja = "父[ちち]|に", en = "to my father", ru = "папе", uk = "татові", es = "a mi padre" },
+  { lesson = 7, ja = "友[とも]達[だち]|に", en = "to a friend", ru = "другу", uk = "другові", es = "a un amigo" },
+  { lesson = 7, ja = "先[せん]生[せい]|に", en = "to the teacher", ru = "учителю", uk = "учителеві", es = "al profesor" },
+  { lesson = 7, ja = "家[か]族[ぞく]|に", en = "to my family", ru = "семье", uk = "родині", es = "a mi familia" },
+]
+
+[[pool]]
+id = "from-whom"
+lesson = 7
+ask = { ja = "誰[だれ]|に|？", en = "From whom?", ru = "От кого?", uk = "Від кого?", es = "¿De quién?" }
+piece = [
+  { lesson = 7, ja = "友[とも]達[だち]|に", en = "from a friend", ru = "от друга", uk = "від друга", es = "de un amigo" },
+  { lesson = 7, ja = "母[はは]|に", en = "from my mother", ru = "от мамы", uk = "від мами", es = "de mi madre" },
+  { lesson = 7, ja = "父[ちち]|に", en = "from my father", ru = "от папы", uk = "від тата", es = "de mi padre" },
+  { lesson = 7, ja = "彼[かれ]|に", en = "from my boyfriend", ru = "от парня", uk = "від хлопця", es = "de mi novio" },
+]
+
+[[pool]]
+id = "teacher"
+lesson = 7
+ask = { ja = "誰[だれ]|に|？", en = "From whom?", ru = "У кого?", uk = "У кого?", es = "¿Con quién?" }
+piece = [
+  { lesson = 7, ja = "先[せん]生[せい]|に", en = "from a teacher", ru = "у преподавателя", uk = "у викладача", es = "con un profesor" },
+  { lesson = 7, ja = "友[とも]達[だち]|に", en = "from a friend", ru = "у друга", uk = "у друга", es = "con un amigo" },
+  { lesson = 7, ja = "母[はは]|に", en = "from my mother", ru = "у мамы", uk = "у мами", es = "con mi madre" },
+]
+
+# ── What kind (an adjective right before the noun the start begins with) ─
+
+[[pool]]
+id = "fish-kind"
+lesson = 8
+ask = { ja = "どんな|魚[さかな]|？", en = "What kind of fish?", ru = "Какую рыбу?", uk = "Яку рибу?", es = "¿Qué pescado?" }
+piece = [
+  { lesson = 8, ja = "おいしい", en = "tasty", ru = "вкусную", uk = "смачну", es = "rico" },
+  { lesson = 8, ja = "安[やす]い", en = "cheap", ru = "дешёвую", uk = "дешеву", es = "barato" },
+  { lesson = 8, ja = "大[おお]きい", en = "big", ru = "большую", uk = "велику", es = "grande" },
+]
+
+[[pool]]
+id = "tea-kind"
+lesson = 8
+ask = { ja = "どんな|お茶[ちゃ]|？", en = "What kind of tea?", ru = "Какой чай?", uk = "Який чай?", es = "¿Qué té?" }
+piece = [
+  { lesson = 8, ja = "温[あたた]かい", en = "hot", ru = "горячий", uk = "гарячий", es = "caliente" },
+  { lesson = 8, ja = "冷[つめ]たい", en = "cold", ru = "холодный", uk = "холодний", es = "frío" },
+  { lesson = 8, ja = "おいしい", en = "good", ru = "вкусный", uk = "смачний", es = "rico" },
+]
+
+[[pool]]
+id = "shirt-kind"
+lesson = 8
+ask = { ja = "どんな|シャツ|？", en = "What kind of shirt?", ru = "Какую рубашку?", uk = "Яку сорочку?", es = "¿Qué camisa?" }
+piece = [
+  { lesson = 8, ja = "白[しろ]い", en = "white", ru = "белую", uk = "білу", es = "blanca" },
+  { lesson = 8, ja = "黒[くろ]い", en = "black", ru = "чёрную", uk = "чорну", es = "negra" },
+  { lesson = 8, ja = "青[あお]い", en = "blue", ru = "синюю", uk = "синю", es = "azul" },
+  { lesson = 8, ja = "安[やす]い", en = "cheap", ru = "дешёвую", uk = "дешеву", es = "barata" },
+  { lesson = 8, ja = "きれい|な", en = "pretty", ru = "красивую", uk = "гарну", es = "bonita" },
+]
+
+[[pool]]
+id = "shoe-kind"
+lesson = 8
+ask = { ja = "どんな|靴[くつ]|？", en = "What kind of shoes?", ru = "Какую обувь?", uk = "Яке взуття?", es = "¿Qué zapatos?" }
+piece = [
+  { lesson = 8, ja = "新[あたら]しい", en = "new", ru = "новую", uk = "нове", es = "nuevos" },
+  { lesson = 8, ja = "黒[くろ]い", en = "black", ru = "чёрную", uk = "чорне", es = "negros" },
+  { lesson = 8, ja = "白[しろ]い", en = "white", ru = "белую", uk = "біле", es = "blancos" },
+  { lesson = 8, ja = "高[たか]い", en = "expensive", ru = "дорогую", uk = "дороге", es = "caros" },
+]
+
+# ── Why (a reason with から, first in the sentence) ─────────────────────
+
+[[pool]]
+id = "why-study"
+lesson = 9
+ask = { ja = "どうして|？", en = "Why?", ru = "Почему?", uk = "Чому?", es = "¿Por qué?" }
+piece = [
+  { lesson = 9, ja = "日[に]本[ほん]語[ご]|が|好[す]き|です|から|、", en = "because I like Japanese", ru = "потому что мне нравится японский", uk = "бо мені подобається японська", es = "porque me gusta el japonés" },
+  { lesson = 9, ja = "漢[かん]字[じ]|が|分[わ]かりません=分[わ]かります|から|、", en = "because I don't understand kanji", ru = "потому что я не понимаю кандзи", uk = "бо я не розумію кандзі", es = "porque no entiendo los kanji" },
+  { lesson = 9, ja = "宿[しゅく]題[だい]|が|あります|から|、", en = "because I have homework", ru = "потому что у меня домашнее задание", uk = "бо в мене домашнє завдання", es = "porque tengo deberes" },
+]
+
+[[pool]]
+id = "why-home"
+lesson = 9
+ask = { ja = "どうして|？", en = "Why?", ru = "Почему?", uk = "Чому?", es = "¿Por qué?" }
+piece = [
+  { lesson = 9, ja = "用[よう]事[じ]|が|あります|から|、", en = "because I have something to do", ru = "потому что у меня дела", uk = "бо в мене справи", es = "porque tengo cosas que hacer" },
+  { lesson = 9, ja = "約[やく]束[そく]|が|あります|から|、", en = "because I have plans", ru = "потому что у меня встреча", uk = "бо в мене зустріч", es = "porque he quedado" },
+  { lesson = 9, ja = "寒[さむ]い|です|から|、", en = "because it is cold", ru = "потому что холодно", uk = "бо холодно", es = "porque hace frío" },
+]
+
+[[pool]]
+id = "why-concert"
+lesson = 9
+ask = { ja = "どうして|？", en = "Why?", ru = "Почему?", uk = "Чому?", es = "¿Por qué?" }
+piece = [
+  { lesson = 9, ja = "チケット|が|あります|から|、", en = "because I have a ticket", ru = "потому что у меня есть билет", uk = "бо в мене є квиток", es = "porque tengo entrada" },
+  { lesson = 9, ja = "音[おん]楽[がく]|が|好[す]き|です|から|、", en = "because I like music", ru = "потому что я люблю музыку", uk = "бо я люблю музику", es = "porque me gusta la música" },
+  { lesson = 9, ja = "ジャズ|が|好[す]き|です|から|、", en = "because I like jazz", ru = "потому что я люблю джаз", uk = "бо я люблю джаз", es = "porque me gusta el jazz" },
+]
+
+# ── Frames: a start sentence and its pools, in sentence order ────────────
+
+[[frame]]
+lesson = 4
+start = { ja = "起[お]きます|。", en = "I get up.", ru = "Я встаю.", uk = "Я встаю.", es = "Me levanto." }
+asks = ["when", "wake-hour"]
+
+[[frame]]
+lesson = 4
+start = { ja = "寝[ね]ます|。", en = "I go to bed.", ru = "Я ложусь спать.", uk = "Я лягаю спати.", es = "Me acuesto." }
+asks = ["when", "night-hour"]
+
+[[frame]]
+lesson = 4
+start = { ja = "働[はたら]きます|。", en = "I work.", ru = "Я работаю.", uk = "Я працюю.", es = "Trabajo." }
+asks = ["weekdays", "hours"]
+
+[[frame]]
+lesson = 4
+start = { ja = "勉[べん]強[きょう]します|。", en = "I study.", ru = "Я занимаюсь.", uk = "Я навчаюся.", es = "Estudio." }
+asks = ["why-study", "when", "hours", "study-place"]
+
+[[frame]]
+lesson = 5
+start = { ja = "行[い]きます|。", en = "I go.", ru = "Я иду.", uk = "Я йду.", es = "Voy." }
+asks = ["when", "with", "transport", "destination"]
+
+[[frame]]
+lesson = 5
+start = { ja = "家[うち]|へ|帰[かえ]ります|。", en = "I go home.", ru = "Я иду домой.", uk = "Я йду додому.", es = "Vuelvo a casa." }
+asks = ["why-home", "when", "night-hour", "with", "transport"]
+
+[[frame]]
+lesson = 6
+start = { ja = "魚[さかな]|を|食[た]べます|。", en = "I eat fish.", ru = "Я ем рыбу.", uk = "Я їм рибу.", es = "Como pescado." }
+asks = ["when", "with", "meal-place", "eat-tool", "fish-kind"]
+
+[[frame]]
+lesson = 6
+start = { ja = "お茶[ちゃ]|を|飲[の]みます|。", en = "I drink tea.", ru = "Я пью чай.", uk = "Я п'ю чай.", es = "Tomo té." }
+asks = ["when", "with", "meal-place", "tea-kind"]
+
+[[frame]]
+lesson = 6
+start = { ja = "写[しゃ]真[しん]|を|撮[と]ります|。", en = "I take photos.", ru = "Я фотографирую.", uk = "Я фотографую.", es = "Hago fotos." }
+asks = ["when", "with", "photo-place"]
+
+[[frame]]
+lesson = 6
+start = { ja = "本[ほん]|を|読[よ]みます|。", en = "I read a book.", ru = "Я читаю книгу.", uk = "Я читаю книжку.", es = "Leo un libro." }
+asks = ["when", "study-place"]
+
+[[frame]]
+lesson = 6
+start = { ja = "果物[くだもの]|を|買[か]います|。", en = "I buy fruit.", ru = "Я покупаю фрукты.", uk = "Я купую фрукти.", es = "Compro fruta." }
+asks = ["when", "with", "food-shop"]
+
+[[frame]]
+lesson = 6
+start = { ja = "映[えい]画[が]|を|見[み]ます|。", en = "I watch a film.", ru = "Я смотрю фильм.", uk = "Я дивлюся фільм.", es = "Veo una película." }
+asks = ["when", "with"]
+
+[[frame]]
+lesson = 7
+start = { ja = "手[て]紙[がみ]|を|書[か]きます|。", en = "I write a letter.", ru = "Я пишу письмо.", uk = "Я пишу листа.", es = "Escribo una carta." }
+asks = ["when", "language", "writing-tool", "to-whom"]
+
+[[frame]]
+lesson = 7
+start = { ja = "プレゼント|を|送[おく]ります|。", en = "I send a present.", ru = "Я отправляю подарок.", uk = "Я надсилаю подарунок.", es = "Envío un regalo." }
+asks = ["when", "to-whom"]
+
+[[frame]]
+lesson = 7
+start = { ja = "花[はな]|を|もらいました=もらいます|。", en = "I got flowers.", ru = "Мне подарили цветы.", uk = "Мені подарували квіти.", es = "Me regalaron flores." }
+asks = ["past-when", "from-whom"]
+
+[[frame]]
+lesson = 7
+start = { ja = "日[に]本[ほん]語[ご]|を|習[なら]います|。", en = "I learn Japanese.", ru = "Я учу японский.", uk = "Я вчу японську.", es = "Aprendo japonés." }
+asks = ["when", "study-place", "teacher"]
+
+[[frame]]
+lesson = 8
+start = { ja = "シャツ|を|買[か]いました=買[か]います|。", en = "I bought a shirt.", ru = "Я купила рубашку.", uk = "Я купила сорочку.", es = "Compré una camisa." }
+asks = ["past-when", "clothes-shop", "shirt-kind"]
+
+[[frame]]
+lesson = 8
+start = { ja = "靴[くつ]|を|買[か]います|。", en = "I buy shoes.", ru = "Я покупаю обувь.", uk = "Я купую взуття.", es = "Compro zapatos." }
+asks = ["when", "with", "clothes-shop", "shoe-kind"]
+
+[[frame]]
+lesson = 9
+start = { ja = "コンサート|へ|行[い]きます|。", en = "I go to a concert.", ru = "Я иду на концерт.", uk = "Я йду на концерт.", es = "Voy a un concierto." }
+asks = ["why-concert", "when", "with", "transport"]

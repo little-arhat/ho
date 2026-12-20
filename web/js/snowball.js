@@ -1,12 +1,14 @@
-// Snowball drills: grow a sentence one detail at a time. The questions come in
+// The snowball page: one drill at a time, written (ho.snowball) or put together
+// from the bank (snowball-gen.js), for the chosen lesson. The questions come in
 // random order; the learner writes the whole longer sentence for each and can
 // reveal ours: the start with the pieces of the questions answered so far.
-// `versions[m]` is ours after the steps in bitmask m (built by ho.snowball).
-// Nothing is saved.
+// `versions[m]` is ours after the steps in bitmask m. Only the lesson is saved.
+import { stored, store } from "./prefs.js";
 import { esc, ruby, translationSpans } from "./ruby.js";
 import { sayButton } from "./speech.js";
+import { pick, sources } from "./snowball-gen.js";
 
-const DRILLS = JSON.parse(document.getElementById("data").textContent);
+const { drills, bank, lessons } = JSON.parse(document.getElementById("data").textContent);
 
 // Spaces and punctuation do not make two sentences different.
 const norm = (s) => s.replace(/[\s　。、，,．.？?！!]/g, "");
@@ -52,8 +54,11 @@ function drill(d, el) {
         + `<div class="sb-hint" hidden>${ours(d, mask | (1 << i), s)}</div></div>`;
     } else {
       const last = done[done.length - 1].text;
+      // A drill put together here has no translation of the whole; its pieces have theirs.
+      const meaning = d.full ? tr(d.full)
+        : `<ul class="sb-parts">${d.steps.map((s) => `<li><span lang="ja">${ruby(s.piece.ja)}</span>${tr(s.piece)}</li>`).join("")}</ul>`;
       html += `<div class="sb-end"><div class="sb-label">Yours</div><div class="sb-ja" lang="ja">${esc(last)}</div>`
-        + `<div class="sb-label">Ours</div><div class="sb-ja">${sentence(d.versions[mask])}</div>${tr(d.full)}`
+        + `<div class="sb-label">Ours</div><div class="sb-ja">${sentence(d.versions[mask])}</div>${meaning}`
         + `<div class="row"><button type="button" class="btn sb-again">Again, in another order</button></div></div>`;
     }
     el.innerHTML = html;
@@ -83,4 +88,35 @@ function drill(d, el) {
   restart();
 }
 
-DRILLS.forEach((d) => drill(d, document.getElementById(`sb-${d.id}`)));
+const KEY = "ho.sb.lesson";
+const bar = document.getElementById("sbfilter");
+const card = document.getElementById("sb-drill");
+const none = document.getElementById("sbnone");
+// "all", or a lesson that has drills; lesson chips are made for those only.
+const offered = lessons.filter((n) => sources(bank, drills, n).length);
+let current = stored(KEY, "all");
+if (current !== "all" && !offered.includes(current)) current = "all";
+
+bar.innerHTML = [["all", "ALL"], ...offered.map((n) => [n, `L${n}`])]
+  .map(([v, label]) => `<button type="button" data-f="${v}">${label}</button>`).join("");
+
+function next() {
+  bar.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.f === String(current))));
+  const d = pick(bank, drills, current === "all" ? null : current, Math.random);
+  none.hidden = Boolean(d);
+  card.hidden = !d;
+  if (d) {
+    card.dataset.n = `L${d.lesson}`;
+    drill(d, card);
+  }
+}
+
+bar.addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-f]");
+  if (!b) return;
+  current = b.dataset.f === "all" ? "all" : Number(b.dataset.f);
+  store(KEY, current);
+  next();
+});
+document.getElementById("sb-new").addEventListener("click", next);
+next();

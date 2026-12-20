@@ -1,16 +1,13 @@
 {% extends "base.html" %}
-{% from "macros.html" import tr %}
 {% block main %}
 <h1 class="page-title">Snowball <small lang="ja">雪だるま</small></h1>
-<p class="sb-intro">Grow the sentence: answer each question by writing the whole longer sentence, new detail in front. Stuck? Show ours. Each drill uses only the words of its lesson and the ones before.</p>
-{% for number, title, drills in groups %}
-<section class="sb-group">
-  <h2 class="sec"><a href="../lessons/{{ "%02d" | format(number) }}/"><span lang="ja">第{{ number }}課</span></a> {{ tr(title) }}</h2>
-  <div class="exercises">
-    {% for s in drills %}<div class="exercise sb" id="sb-{{ s.id }}" data-n="{{ loop.index }}"></div>{% endfor %}
-  </div>
-</section>
-{% endfor %}
+<p class="sb-intro">Grow the sentence: answer each question by writing the whole longer sentence, new detail in front. Stuck? Show ours. A drill uses only the words of its lesson and the ones before. Most drills are put together on the spot from a bank of sentences and answers: those are read in your device's voice and have no translation of the whole sentence.</p>
+<div class="seg ix-filter" id="sbfilter" role="group" aria-label="Lesson"></div>
+<div class="exercises">
+  <div class="exercise sb" id="sb-drill"></div>
+</div>
+<p class="empty" id="sbnone" hidden>No drills for this lesson yet.</p>
+<div class="row"><button type="button" class="btn" id="sb-new">New drill</button></div>
 {% endblock %}
 {% block scripts %}
 <script type="application/json" id="data">{{ data }}</script>
