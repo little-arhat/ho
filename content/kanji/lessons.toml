@@ -1335,3 +1335,18 @@ meaning = { en = "bundle; bind", ru = "пучок; связывать", uk = "п
 char = "然"
 readings = ["ゼン", "ネン"]
 meaning = { en = "so, in that way", ru = "так, таким образом", uk = "так, таким чином", es = "así, de ese modo" }
+
+[[kanji]]
+char = "得"
+readings = ["え-ます", "トク"]
+meaning = { en = "gain, get", ru = "получать, приобретать", uk = "отримувати, здобувати", es = "obtener, ganar" }
+
+[[kanji]]
+char = "意"
+readings = ["イ"]
+meaning = { en = "mind, meaning", ru = "мысль, значение", uk = "думка, значення", es = "mente, significado" }
+
+[[kanji]]
+char = "告"
+readings = ["つ-げます", "コク"]
+meaning = { en = "tell, announce", ru = "сообщать, объявлять", uk = "повідомляти, оголошувати", es = "anunciar, comunicar" }

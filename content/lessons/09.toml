@@ -1,6 +1,6 @@
 number = 9
 title = { en = "Likes, skills and reasons", ru = "Что нравится, что умеешь, почему", uk = "Що подобається, що вмієш, чому", es = "Gustos, habilidades y motivos" }
-grammar = "Ｎが好[す]き／嫌[きら]い／上[じょう]手[ず]／下[へ]手[た]です・Ｎが分[わ]かります／あります・よく／だいたい／たくさん／少[すこ]し／あまり／全[ぜん]然[ぜん]・～から・どうして・～はちょっと……・夫[おっと]／ご主[しゅ]人[じん]"
+grammar = "Ｎが（大[だい]）好[す]き／嫌[きら]い／上[じょう]手[ず]／下[へ]手[た]です・得[とく]意[い]／苦[にが]手[て]・Ｎが分[わ]かります／あります／います・Ｎが終[お]わります・よく／だいたい／たくさん／少[すこ]し／あまり／全[ぜん]然[ぜん]・～から・どうして・～はちょっと……・夫[おっと]／ご主[しゅ]人[じん]"
 
 [[rule]]
 title = { en = "N が 好き / 嫌い / 上手 / 下手 です: likes and skills", ru = "N が 好き / 嫌い / 上手 / 下手 です: что нравится и что получается", uk = "N が 好き / 嫌い / 上手 / 下手 です: що подобається і що вдається", es = "N が 好き / 嫌い / 上手 / 下手 です: gustos y habilidades" }
@@ -31,6 +31,51 @@ example = [
 ]
 
 [[rule]]
+title = { en = "大好き, 好き, 嫌い: how much you like it", ru = "大好き, 好き, 嫌い: насколько нравится", uk = "大好き, 好き, 嫌い: наскільки подобається", es = "大好き, 好き, 嫌い: cuánto te gusta" }
+explain.en = "好き has a stronger form, 大好き (love, adore): 猫が 大好きです. 嫌い is strong, close to 'hate', so people soften it: 好きじゃ ありません (I don't like it), あまり 好きじゃ ありません (not really), or ～は ちょっと…… with the sentence left unfinished. 嫌いじゃ ありません means 'I don't mind it'. が is the usual particle, but in a negative or a contrast は takes its place: 肉は 好きじゃ ありません. 魚は 好きです. Words around liking: 感動します (be moved), 告白します (tell someone you love them), and two set phrases met before their grammar (the ～て います form comes later): 愛して います (I love you) and ～が 気に なって います (I've got my eye on ~, ~ is on my mind), with が, not に."
+explain.ru = "У 好き есть более сильная форма — 大好き (обожать): 猫が 大好きです. 嫌い звучит резко, почти «ненавижу», поэтому его смягчают: 好きじゃ ありません (не нравится), あまり 好きじゃ ありません (не очень), или ～は ちょっと…… с недоговорённой фразой. 嫌いじゃ ありません значит «ничего против не имею». Обычная частица — が, но в отрицании и при противопоставлении её место занимает は: 肉は 好きじゃ ありません. 魚は 好きです. Слова вокруг «нравиться»: 感動します (растрогаться), 告白します (признаться в любви) и два готовых выражения, которые встречаются раньше своей грамматики (форма ～て います будет позже): 愛して います (я тебя люблю) и ～が 気に なって います (мне запал в душу ~, не выходит из головы ~), с が, а не に."
+explain.uk = "У 好き є сильніша форма — 大好き (обожнювати): 猫が 大好きです. 嫌い звучить різко, майже «ненавиджу», тому його пом'якшують: 好きじゃ ありません (не подобається), あまり 好きじゃ ありません (не дуже), або ～は ちょっと…… з недоговореною фразою. 嫌いじゃ ありません означає «нічого проти не маю». Звичайна частка — が, але в запереченні й при протиставленні її місце займає は: 肉は 好きじゃ ありません. 魚は 好きです. Слова навколо «подобатися»: 感動します (розчулитися), 告白します (освідчитися) і два готові вирази, що трапляються раніше за свою граматику (форма ～て います буде пізніше): 愛して います (я тебе кохаю) і ～が 気に なって います (мені запав у душу ~, не йде з голови ~), з が, а не に."
+explain.es = "好き tiene una forma más fuerte, 大好き (encantar): 猫が 大好きです. 嫌い suena fuerte, casi «odiar», así que se suaviza: 好きじゃ ありません (no me gusta), あまり 好きじゃ ありません (no mucho), o ～は ちょっと…… dejando la frase sin acabar. 嫌いじゃ ありません quiere decir «no me disgusta». La partícula normal es が, pero en una negación o un contraste la sustituye は: 肉は 好きじゃ ありません. 魚は 好きです. Palabras en torno a gustar: 感動します (emocionarse), 告白します (declararse), y dos frases hechas que aparecen antes que su gramática (la forma ～て います llega más adelante): 愛して います (te quiero) y ～が 気に なって います (~ me tiene intrigado, no me quito ~ de la cabeza), con が, no に."
+table = { head = ["", "猫[ねこ]が"], rows = [
+  ["＋＋", "大[だい]好[す]きです"],
+  ["＋", "好[す]きです"],
+  ["±", "嫌[きら]いじゃありません"],
+  ["−", "好[す]きじゃありません"],
+  ["−−", "嫌[きら]いです"],
+] }
+example = [
+  { ja = "私[わたし]は猫[ねこ]が大[だい]好[す]きです。", en = "I love cats.", ru = "Я обожаю кошек.", uk = "Я обожнюю котів.", es = "Me encantan los gatos." },
+  { ja = "肉[にく]は好[す]きじゃありません。", en = "I don't like meat.", ru = "Мясо я не люблю.", uk = "М'ясо я не люблю.", es = "La carne no me gusta." },
+  { ja = "野[や]菜[さい]は嫌[きら]いじゃありません。", en = "I don't mind vegetables.", ru = "Против овощей я ничего не имею.", uk = "Проти овочів я нічого не маю.", es = "Las verduras no me disgustan." },
+  { ja = "納[なっ]豆[とう]はちょっと……。", en = "Natto, well… not really.", ru = "Натто… ну, не очень.", uk = "Натто… ну, не дуже.", es = "El natto… no mucho." },
+]
+
+[[rule]]
+title = { en = "上手 / 下手 or 得意 / 苦手: good and bad at, about others and about you", ru = "上手 / 下手 или 得意 / 苦手: хорошо и плохо уметь — о других и о себе", uk = "上手 / 下手 чи 得意 / 苦手: добре й погано вміти — про інших і про себе", es = "上手 / 下手 o 得意 / 苦手: hacer bien o mal, de otros y de ti" }
+pattern = [
+  { slot = "person", en = "person", ru = "человек", uk = "людина", es = "persona" },
+  { ja = "は" },
+  { slot = "skill", en = "skill, subject", ru = "умение, предмет", uk = "уміння, предмет", es = "habilidad, materia" },
+  { ja = "が" },
+  { slot = "adjective", en = "上手 / 得意 / 下手 / 苦手", ru = "上手 / 得意 / 下手 / 苦手", uk = "上手 / 得意 / 下手 / 苦手", es = "上手 / 得意 / 下手 / 苦手" },
+  { ja = "です" },
+]
+explain.en = "上手 and 下手 judge a skill from outside, so 上手 is praise for others; said about yourself it sounds like boasting. For your own strong point use 得意 (fine about others too): 料理が 得意です. Its opposite is 苦手: a weak point, and also something you'd rather avoid (a food, early mornings, a kind of person). 苦手 is softer than 下手 or 嫌い; 不得意 is a stiffer 'not my strong point'. Casually, うまい (an い-adjective) means 上手, and also 'tasty'. Not good at it: 上手じゃ ありません. All of them take が, like 好き."
+explain.ru = "上手 и 下手 — оценка умения со стороны, поэтому 上手 — похвала другим; о себе это звучит хвастливо. О своей сильной стороне говорят 得意 (можно и о других): 料理が 得意です. Противоположное — 苦手: слабая сторона, а также то, чего хочется избежать (еда, ранние подъёмы, тип людей). 苦手 мягче, чем 下手 или 嫌い; 不得意 — более сухое «не моя сильная сторона». В разговоре うまい (い-прилагательное) значит 上手, а ещё «вкусный». Получается не очень: 上手じゃ ありません. Все они, как и 好き, требуют が."
+explain.uk = "上手 і 下手 — оцінка вміння збоку, тому 上手 — похвала іншим; про себе це звучить хвалькувато. Про свою сильну сторону кажуть 得意 (можна й про інших): 料理が 得意です. Протилежне — 苦手: слабке місце, а також те, чого хочеться уникнути (їжа, ранні підйоми, тип людей). 苦手 м'якше за 下手 чи 嫌い; 不得意 — сухіше «не моя сильна сторона». У розмові うまい (い-прикметник) означає 上手, а ще «смачний». Виходить не дуже: 上手じゃ ありません. Усі вони, як і 好き, потребують が."
+explain.es = "上手 y 下手 juzgan una habilidad desde fuera, así que 上手 es un elogio para otros; dicho de uno mismo suena a presumir. Para tu punto fuerte usa 得意 (también vale para otros): 料理が 得意です. Su contrario es 苦手: un punto débil, y también algo que prefieres evitar (una comida, madrugar, un tipo de persona). 苦手 es más suave que 下手 o 嫌い; 不得意 es un «no es mi fuerte» más seco. En confianza, うまい (adjetivo en い) significa 上手, y también «rico». No se te da muy bien: 上手じゃ ありません. Todos llevan が, como 好き."
+table = { head = ["", "＋", "−"], rows = [
+  ["～さんは", "上[じょう]手[ず]です", "下[へ]手[た]です"],
+  ["私[わたし]は", "得[とく]意[い]です", "苦[にが]手[て]です"],
+] }
+example = [
+  { ja = "山[やま]田[だ]先[せん]生[せい]はテニスが上[じょう]手[ず]です。", en = "Professor Yamada plays tennis well.", ru = "Ямада-сэнсэй хорошо играет в теннис.", uk = "Ямада-сенсей добре грає в теніс.", es = "El profesor Yamada juega bien al tenis." },
+  { ja = "私[わたし]は数[すう]学[がく]が得[とく]意[い]です。", en = "Maths is my strong point.", ru = "Математика — моя сильная сторона.", uk = "Математика — моя сильна сторона.", es = "Las matemáticas se me dan bien." },
+  { ja = "私[わたし]は朝[あさ]が苦[にが]手[て]です。", en = "I'm not a morning person.", ru = "Утро — не моё время.", uk = "Ранок — не мій час.", es = "Las mañanas no son lo mío." },
+  { ja = "カリナさんは絵[え]がうまいですね。", en = "Karina draws really well, doesn't she?", ru = "Карина здорово рисует, правда?", uk = "Каріна класно малює, правда?", es = "Karina dibuja genial, ¿verdad?" },
+]
+
+[[rule]]
 title = { en = "N が 分かります / あります: understand, have", ru = "N が 分かります / あります: понимать, иметь", uk = "N が 分かります / あります: розуміти, мати", es = "N が 分かります / あります: entender, tener" }
 pattern = [
   { slot = "thing", en = "language, money, time…", ru = "язык, деньги, время…", uk = "мова, гроші, час…", es = "idioma, dinero, tiempo…" },
@@ -46,6 +91,43 @@ example = [
   { ja = "細[こま]かいお金[かね]がありますか。", en = "Do you have small change?", ru = "У вас есть мелочь?", uk = "У вас є дрібні?", es = "¿Tienes suelto?" },
   { ja = "いいえ、ありません。", en = "No, I don't.", ru = "Нет.", uk = "Ні, немає.", es = "No, no tengo." },
   { ja = "今[こん]晩[ばん]は約[やく]束[そく]があります。", en = "I'm meeting someone tonight.", ru = "Сегодня вечером у меня встреча.", uk = "Сьогодні ввечері в мене зустріч.", es = "Esta noche he quedado." },
+]
+
+[[rule]]
+title = { en = "あります / います: having things, having people and pets", ru = "あります / います: есть вещи, есть люди и животные", uk = "あります / います: є речі, є люди й тварини", es = "あります / います: tener cosas, tener personas y mascotas" }
+pattern = [
+  { slot = "person", en = "person", ru = "человек", uk = "людина", es = "persona" },
+  { ja = "は" },
+  { slot = "what", en = "thing / person, animal", ru = "вещь / человек, животное", uk = "річ / людина, тварина", es = "cosa / persona, animal" },
+  { ja = "が" },
+  { slot = "verb", en = "あります / います", ru = "あります / います", uk = "あります / います", es = "あります / います" },
+]
+explain.en = "あります is for having things: 車が あります. For people and animals the verb is います: 兄弟が います (I have brothers and sisters), 猫が います (I have a cat). It is the same split as 'there is': あります for things, います for living beings. Both take が for what you have; the negatives are ありません and いません. For owning something you'll also hear 持って います: 車を 持って います (I own a car), with を; the ～て います form comes later."
+explain.ru = "あります — когда есть вещи: 車が あります. Для людей и животных глагол — います: 兄弟が います (у меня есть братья и сёстры), 猫が います (у меня есть кошка). Это то же деление, что в «там есть»: あります — для вещей, います — для живых. Оба отмечают то, что есть, через が; отрицания — ありません и いません. О владении можно услышать и 持って います: 車を 持って います (у меня есть машина), с を; форма ～て います будет позже."
+explain.uk = "あります — коли є речі: 車が あります. Для людей і тварин дієслово — います: 兄弟が います (у мене є брати й сестри), 猫が います (у мене є кіт). Це той самий поділ, що й у «там є»: あります — для речей, います — для живих. Обидва позначають те, що є, через が; заперечення — ありません і いません. Про володіння можна почути й 持って います: 車を 持って います (у мене є машина), з を; форма ～て います буде пізніше."
+explain.es = "あります es para tener cosas: 車が あります. Para personas y animales el verbo es います: 兄弟が います (tengo hermanos), 猫が います (tengo un gato). Es la misma división que en «hay»: あります para cosas, います para seres vivos. Ambos marcan lo que se tiene con が; las negativas son ありません e いません. Para poseer algo también oirás 持って います: 車を 持って います (tengo coche), con を; la forma ～て います llega más adelante."
+table = { head = ["", "＋", "−"], rows = [
+  ["もの", "あります", "ありません"],
+  ["人[ひと]・動[どう]物[ぶつ]", "います", "いません"],
+] }
+example = [
+  { ja = "車[くるま]がありますか。", en = "Do you have a car?", ru = "У вас есть машина?", uk = "У вас є машина?", es = "¿Tienes coche?" },
+  { ja = "私[わたし]は猫[ねこ]がいます。", en = "I have a cat.", ru = "У меня есть кошка.", uk = "У мене є кіт.", es = "Tengo un gato." },
+  { ja = "兄[きょう]弟[だい]がいますか。", en = "Do you have any brothers or sisters?", ru = "У вас есть братья или сёстры?", uk = "У вас є брати чи сестри?", es = "¿Tienes hermanos?" },
+  { ja = "いいえ、いません。", en = "No, I don't.", ru = "Нет.", uk = "Ні, немає.", es = "No, no tengo." },
+]
+
+[[rule]]
+title = { en = "N が 終わります: what ends, and は or が", ru = "N が 終わります: что заканчивается, и は или が", uk = "N が 終わります: що закінчується, і は чи が", es = "N が 終わります: lo que termina, y は o が" }
+explain.en = "終わります (end, finish) is something that ends by itself, so the thing takes が, or は when it is the topic, never を: 授業が 終わります. The two particles answer different questions. 授業は 12時に 終わります talks about the class and says when it ends: the time is the news. 12時に 授業が 終わります reports what happens: at twelve, the class ends; the event is the news, and the time can lead or be left out."
+explain.ru = "終わります (заканчиваться) — то, что кончается само, поэтому у него が, или は, если это тема, но никогда не を: 授業が 終わります. Две частицы отвечают на разные вопросы. 授業は 12時に 終わります — речь о занятии, и сообщается, когда оно кончается: новость — время. 12時に 授業が 終わります — сообщение о событии: в двенадцать заканчивается занятие; новость — само событие, а время может стоять впереди или выпасть."
+explain.uk = "終わります (закінчуватися) — те, що закінчується саме, тому в нього が, або は, якщо це тема, але ніколи не を: 授業が 終わります. Дві частки відповідають на різні питання. 授業は 12時に 終わります — мова про заняття, і сказано, коли воно закінчується: новина — час. 12時に 授業が 終わります — повідомлення про подію: о дванадцятій закінчується заняття; новина — сама подія, а час може стояти попереду або зникнути."
+explain.es = "終わります (terminar) es algo que termina por sí solo, así que lleva が, o は cuando es el tema, nunca を: 授業が 終わります. Las dos partículas responden a preguntas distintas. 授業は 12時に 終わります habla de la clase y dice cuándo termina: la novedad es la hora. 12時に 授業が 終わります cuenta lo que pasa: a las doce termina la clase; la novedad es el hecho, y la hora puede ir delante o desaparecer."
+example = [
+  { ja = "授[じゅ]業[ぎょう]は１２時[じ]に終[お]わります。", en = "The class ends at twelve.", ru = "Занятие заканчивается в двенадцать.", uk = "Заняття закінчується о дванадцятій.", es = "La clase termina a las doce." },
+  { ja = "１２時[じ]に授[じゅ]業[ぎょう]が終[お]わります。", en = "At twelve, the class ends.", ru = "В двенадцать заканчивается занятие.", uk = "О дванадцятій закінчується заняття.", es = "A las doce termina la clase." },
+  { ja = "仕[し]事[ごと]は何[なん]時[じ]に終[お]わりますか。", en = "What time does your work finish?", ru = "Во сколько заканчивается ваша работа?", uk = "О котрій закінчується ваша робота?", es = "¿A qué hora terminas de trabajar?" },
+  { ja = "コンサートが終[お]わりました。", en = "The concert is over.", ru = "Концерт закончился.", uk = "Концерт закінчився.", es = "El concierto ha terminado." },
 ]
 
 [[rule]]
@@ -199,6 +281,84 @@ ru = "Как поживает ваш муж?"
 uk = "Як ваш чоловік?"
 es = "¿Qué tal su marido?"
 
+[[exercise]]
+kind = "choice"
+ja = "「納[なっ]豆[とう]は好[す]きですか。」「納[なっ]豆[とう]は＿……。」"
+options = ["ちょっと", "とても", "大[だい]好[す]き"]
+answer = "ちょっと"
+en = "\"Do you like natto?\" \"Natto, well… not really.\""
+ru = "«Ты любишь натто?» — «Натто… ну, не очень.»"
+uk = "«Ти любиш натто?» — «Натто… ну, не дуже.»"
+es = "«¿Te gusta el natto?» «El natto… no mucho.»"
+
+[[exercise]]
+kind = "choice"
+ja = "私[わたし]は猫[ねこ]が＿です。毎[まい]日[にち]猫[ねこ]の写[しゃ]真[しん]を撮[と]ります。"
+options = ["大[だい]好[す]き", "嫌[きら]い", "苦[にが]手[て]"]
+answer = "大[だい]好[す]き"
+en = "I love cats. I take photos of cats every day."
+ru = "Я обожаю кошек. Каждый день их фотографирую."
+uk = "Я обожнюю котів. Щодня їх фотографую."
+es = "Me encantan los gatos. Les hago fotos todos los días."
+
+[[exercise]]
+kind = "choice"
+ja = "私[わたし]は料[りょう]理[り]が＿です。"
+options = ["得[とく]意[い]", "苦[にが]手[て]", "下[へ]手[た]"]
+answer = "得[とく]意[い]"
+en = "Cooking is my strong point."
+ru = "Готовка — моя сильная сторона."
+uk = "Куховарство — моя сильна сторона."
+es = "Cocinar se me da bien."
+
+[[exercise]]
+kind = "choice"
+ja = "私[わたし]は朝[あさ]が＿です。いつも十[じゅう]時[じ]に起[お]きます。"
+options = ["苦[にが]手[て]", "得[とく]意[い]", "上[じょう]手[ず]"]
+answer = "苦[にが]手[て]"
+en = "I'm not a morning person. I always get up at ten."
+ru = "Утро — не моё время. Я всегда встаю в десять."
+uk = "Ранок — не мій час. Я завжди встаю о десятій."
+es = "Las mañanas no son lo mío. Siempre me levanto a las diez."
+
+[[exercise]]
+kind = "choice"
+ja = "私[わたし]は猫[ねこ]が＿。"
+options = ["います", "あります", "です"]
+answer = "います"
+en = "I have a cat."
+ru = "У меня есть кошка."
+uk = "У мене є кіт."
+es = "Tengo un gato."
+
+[[exercise]]
+kind = "choice"
+ja = "車[くるま]が＿か。"
+options = ["あります", "います"]
+answer = "あります"
+en = "Do you have a car?"
+ru = "У вас есть машина?"
+uk = "У вас є машина?"
+es = "¿Tienes coche?"
+
+[[exercise]]
+kind = "choice"
+ja = "授[じゅ]業[ぎょう]＿１２時[じ]に終[お]わります。"
+options = ["は", "を", "で"]
+answer = "は"
+en = "The class ends at twelve."
+ru = "Занятие заканчивается в двенадцать."
+uk = "Заняття закінчується о дванадцятій."
+es = "La clase termina a las doce."
+
+[[exercise]]
+kind = "reorder"
+parts = ["１２時[じ]に", "授[じゅ]業[ぎょう]が", "終[お]わります。"]
+en = "At twelve, the class ends."
+ru = "В двенадцать заканчивается занятие."
+uk = "О дванадцятій закінчується заняття."
+es = "A las doce termina la clase."
+
 [[note]]
 date = 2026-12-14
 text = """
@@ -209,4 +369,43 @@ text = """
 また　今度　お願いします。
 　　できたら　できる
 　　行けたら　行く
+"""
+
+[[note]]
+date = 2026-12-21
+text = """
+I like ＿＿.　　　　　かんどうする　　こくはく　　すき
+　　　　　　　　　　　　　　　　　　　　　　　だいすき
+（人）は　＿＿が　（だい）すきです。♡　　　あいしている
+　　　もの・人
+～が／～は　ふつうです。　　　　　　　　／きらいじゃありません。
+わたしは　ねこが　すきです。　　　　　　～が　気に　なっている（×に）
+
+（人）は　＿＿が　きらいです。　　　　　～が　にがてです。
+　　　もの・人
+　　　　／すきじゃ　ありません。　ちょっと～
+"""
+
+[[note]]
+date = 2026-12-21
+text = """
+to be good at ＿＿
+　　　　　　　　　　　　　　　　　　　　　only about me.
+✓（人）は　＿＿が　じょうずです。／とくいです。
+　　　　　　　　　　ふとくい　　　／うまいです。
+✗（人）は　＿＿が　へたです。／にがてです。
+✗（人）は　＿＿が　じょうずじゃ　ありません。
+"""
+
+[[note]]
+date = 2026-12-21
+text = """
+（人）は　＿＿が　わかります。　　understand
+（人）は　＿＿が　あります。　have got　　もちます
+　　　　　もの　　　　くるまを　もっています。
+（人）は　＿＿が　います。　have got　（ねこ）
+
+＿＿が　おわります。（×を）
+じゅぎょうは　12時に　おわります。
+（12時に）じゅぎょうが　おわります。
 """
