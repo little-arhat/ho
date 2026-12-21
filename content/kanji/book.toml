@@ -1241,3 +1241,64 @@ example = { ja = "来[らい]年[ねん]５月[がつ]に帰[き]国[こく]し�
 ja = "お帰[かえ]りなさい"
 tr = { en = "welcome home (the answer to ただいま)", ru = "с возвращением (ответ на ただいま)", uk = "з поверненням (відповідь на ただいま)", es = "bienvenido a casa (respuesta a ただいま)" }
 example = { ja = "「ただいま。」「お帰[かえ]りなさい。」", en = "\"I'm home.\" \"Welcome back.\"", ru = "«Я дома!» — «С возвращением!»", uk = "«Я вдома!» — «З поверненням!»", es = "«¡Ya estoy en casa!» «¡Bienvenido!»" }
+
+[[kanji]]
+char = "歩"
+number = 67
+level = 4
+readings = ["ある-きます", "ホ"]
+meaning = { en = "walk", ru = "ходить пешком", uk = "ходити пішки", es = "caminar" }
+
+[[kanji.word]]
+ja = "歩[ある]きます"
+tr = { en = "walk", ru = "идти пешком", uk = "ходити пішки", es = "caminar" }
+example = { ja = "歩[ある]いて学[がっ]校[こう]へ来[き]ます。", en = "I walk to school.", ru = "Я хожу в школу пешком.", uk = "Я ходжу до школи пішки.", es = "Vengo a la escuela a pie." }
+
+[[kanji.word]]
+ja = "散[さん]歩[ぽ]します"
+tr = { en = "take a walk", ru = "гулять", uk = "гуляти", es = "dar un paseo" }
+example = { ja = "毎[まい]朝[あさ]散[さん]歩[ぽ]します。", en = "I take a walk every morning.", ru = "Я гуляю каждое утро.", uk = "Я гуляю щоранку.", es = "Doy un paseo todas las mañanas." }
+
+[[kanji.word]]
+ja = "歩[ほ]道[どう]"
+tr = { en = "pavement, sidewalk", ru = "тротуар", uk = "тротуар", es = "acera" }
+example = { ja = "歩[ほ]道[どう]を歩[ある]いてください。", en = "Please walk on the pavement.", ru = "Идите, пожалуйста, по тротуару.", uk = "Ідіть, будь ласка, тротуаром.", es = "Camine por la acera, por favor." }
+
+[[kanji]]
+char = "友"
+number = 68
+level = 5
+readings = ["とも", "ユウ"]
+meaning = { en = "friend", ru = "друг", uk = "друг", es = "amigo" }
+
+[[kanji.word]]
+ja = "友[とも]達[だち]"
+tr = { en = "friend", ru = "друг, подруга", uk = "друг, подруга", es = "amigo, amiga" }
+example = { ja = "銀[ぎん]座[ざ]で友[とも]達[だち]に会[あ]いました。", en = "I met a friend in Ginza.", ru = "Я встретил друга в Гиндзе.", uk = "Я зустрів друга в Ґіндзі.", es = "Me encontré con un amigo en Ginza." }
+
+[[kanji.word]]
+ja = "友[ゆう]人[じん]"
+tr = { en = "friend (formal)", ru = "друг (официально)", uk = "друг (офіційно)", es = "amigo (formal)" }
+example = { ja = "リンダさんはわたしの友[ゆう]人[じん]です。", en = "Linda is a friend of mine.", ru = "Линда — мой друг.", uk = "Лінда — мій друг.", es = "Linda es amiga mía." }
+
+[[kanji]]
+char = "達"
+number = 69
+level = 3
+readings = ["タツ"]
+meaning = { en = "reach; plural (-tachi)", ru = "достигать; множественное (-тати)", uk = "досягати; множина (-таті)", es = "alcanzar; plural (-tachi)" }
+
+[[kanji.word]]
+ja = "友[とも]達[だち]"
+tr = { en = "friend", ru = "друг, подруга", uk = "друг, подруга", es = "amigo, amiga" }
+example = { ja = "先[せん]週[しゅう]友[とも]達[だち]と京[きょう]都[と]へ行[い]きました。", en = "Last week I went to Kyoto with a friend.", ru = "На прошлой неделе я ездил в Киото с другом.", uk = "Минулого тижня я їздив до Кіото з другом.", es = "La semana pasada fui a Kioto con un amigo." }
+
+[[kanji.word]]
+ja = "速[そく]達[たつ]"
+tr = { en = "express mail", ru = "срочная почта", uk = "термінова пошта", es = "correo urgente" }
+example = { ja = "速[そく]達[たつ]でお願[ねが]いします。", en = "By express mail, please.", ru = "Срочной почтой, пожалуйста.", uk = "Терміновою поштою, будь ласка.", es = "Por correo urgente, por favor." }
+
+[[kanji.word]]
+ja = "配[はい]達[たつ]"
+tr = { en = "delivery", ru = "доставка", uk = "доставка", es = "reparto, entrega" }
+example = { ja = "配[はい]達[たつ]は何[なん]時[じ]ですか。", en = "What time is the delivery?", ru = "Во сколько доставка?", uk = "О котрій доставка?", es = "¿A qué hora es la entrega?" }

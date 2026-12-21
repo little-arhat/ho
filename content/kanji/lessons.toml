@@ -644,11 +644,6 @@ meaning = { en = "to fit, to match", ru = "подходить, совпадат�
 # Lesson 5
 
 [[kanji]]
-char = "歩"
-readings = ["ある-きます", "ホ"]
-meaning = { en = "to walk", ru = "ходить пешком", uk = "ходити пішки", es = "caminar" }
-
-[[kanji]]
 char = "駅"
 readings = ["エキ"]
 meaning = { en = "station", ru = "станция", uk = "станція", es = "estación" }
@@ -707,16 +702,6 @@ meaning = { en = "to ride, to get on", ru = "ехать, садиться (в т
 char = "転"
 readings = ["テン"]
 meaning = { en = "to turn, to roll", ru = "вращаться, катиться", uk = "обертатися, котитися", es = "girar, rodar" }
-
-[[kanji]]
-char = "友"
-readings = ["とも", "ユウ"]
-meaning = { en = "friend", ru = "друг", uk = "друг", es = "amigo" }
-
-[[kanji]]
-char = "達"
-readings = ["たち", "タツ"]
-meaning = { en = "plural (-tachi); to reach", ru = "множественное (-тати); достигать", uk = "множина (-таті); досягати", es = "plural (-tachi); alcanzar" }
 
 [[kanji]]
 char = "彼"
