@@ -319,6 +319,7 @@ piece = [
   { lesson = 9, ja = "日[に]本[ほん]語[ご]|が|好[す]き|です|から|、", en = "because I like Japanese", ru = "потому что мне нравится японский", uk = "бо мені подобається японська", es = "porque me gusta el japonés" },
   { lesson = 9, ja = "漢[かん]字[じ]|が|分[わ]かりません=分[わ]かります|から|、", en = "because I don't understand kanji", ru = "потому что я не понимаю кандзи", uk = "бо я не розумію кандзі", es = "porque no entiendo los kanji" },
   { lesson = 9, ja = "宿[しゅく]題[だい]|が|あります|から|、", en = "because I have homework", ru = "потому что у меня домашнее задание", uk = "бо в мене домашнє завдання", es = "porque tengo deberes" },
+  { lesson = 9, ja = "漢[かん]字[じ]|が|苦[にが]手[て]|です|から|、", en = "because kanji are my weak point", ru = "потому что кандзи — моё слабое место", uk = "бо кандзі — моє слабке місце", es = "porque los kanji no son lo mío" },
 ]
 
 [[pool]]
@@ -339,6 +340,7 @@ piece = [
   { lesson = 9, ja = "チケット|が|あります|から|、", en = "because I have a ticket", ru = "потому что у меня есть билет", uk = "бо в мене є квиток", es = "porque tengo entrada" },
   { lesson = 9, ja = "音[おん]楽[がく]|が|好[す]き|です|から|、", en = "because I like music", ru = "потому что я люблю музыку", uk = "бо я люблю музику", es = "porque me gusta la música" },
   { lesson = 9, ja = "ジャズ|が|好[す]き|です|から|、", en = "because I like jazz", ru = "потому что я люблю джаз", uk = "бо я люблю джаз", es = "porque me gusta el jazz" },
+  { lesson = 9, ja = "歌[うた]|が|大[だい]好[す]き|です|から|、", en = "because I love songs", ru = "потому что я обожаю песни", uk = "бо я обожнюю пісні", es = "porque me encantan las canciones" },
 ]
 
 # ── Frames: a start sentence and its pools, in sentence order ────────────
