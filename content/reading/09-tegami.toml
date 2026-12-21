@@ -1,0 +1,350 @@
+lesson = 9
+title = { en = "Town life, mountain life", ru = "Жизнь в городе, жизнь в горах", uk = "Життя в місті, життя в горах", es = "Vida en la ciudad, vida en la montaña" }
+scene = "A quiet mountain village in winter: snow on the roofs of old wooden houses, a clear river running past, pine-covered mountains behind; at a low table by the window a Japanese man in his thirties writes a letter by hand, a cup of tea beside him."
+
+[[prose]]
+ja = "十[じゅう]二[に]月[がつ]|三日[みっか]|、|木[き]村[むら]|さん|は|山[やま]|の|町[まち]|の|友[とも]達[だち]|に|手[て]紙[がみ]|を|書[か]きました=書[か]きます|。"
+en = "On the third of December, Kimura wrote a letter to a friend in a town in the mountains."
+ru = "Третьего декабря Кимура написал письмо другу, который живёт в городке в горах."
+uk = "Третього грудня Кімура написав листа другові, який живе в містечку в горах."
+es = "El tres de diciembre, Kimura le escribió una carta a un amigo que vive en un pueblo de montaña."
+
+[[prose]]
+ja = "山[やま]川[かわ]|さん|、|お元[げん]気[き]ですか。|もう|十[じゅう]二[に]月[がつ]|です|。|寒[さむ]い|です|ね|。|東[とう]京[きょう]|は|今[いま]|とても|にぎやか|です|。|仕[し]事[ごと]|は|忙[いそが]しい|です|が|、|おもしろい|です|。"
+en = "\"Dear Yamakawa, how are you? It's already December. It's cold, isn't it? Tokyo is very lively now. Work is busy, but interesting."
+ru = "«Ямакава, как поживаешь? Уже декабрь. Холодно, правда? В Токио сейчас очень оживлённо. Работы много, но она интересная."
+uk = "«Ямакаво, як ся маєш? Уже грудень. Холодно, правда? У Токіо зараз дуже жваво. Роботи багато, але вона цікава."
+es = "«Querido Yamakawa: ¿qué tal estás? Ya estamos en diciembre. Hace frío, ¿verdad? Tokio está ahora muy animado. Tengo mucho trabajo, pero es interesante."
+
+[[prose]]
+ja = "お正[しょう]月[がつ]|に|私[わたし]|の|家[うち]|へ|来[き]ません=来[き]ます|か|。|カリナ|さん|も|来[き]ます|。|カリナ|さん|は|料[りょう]理[り]|が|上[じょう]手[ず]|です|。|一[いっ]緒[しょ]に|お正[しょう]月[がつ]|の|パーティー|を|しましょう=します|。"
+en = "Won't you come to my place for New Year? Karina is coming too. She's a good cook. Let's have a New Year party together.\""
+ru = "Не приедешь ко мне на Новый год? Карина тоже придёт. Она хорошо готовит. Давай вместе устроим новогоднюю вечеринку!»"
+uk = "Не приїдеш до мене на Новий рік? Каріна теж прийде. Вона добре готує. Давай разом влаштуємо новорічну вечірку!»"
+es = "¿Por qué no vienes a mi casa en Año Nuevo? Karina también viene. Cocina bien. Hagamos juntos una fiesta de Año Nuevo.»"
+
+[[prose]]
+ja = "一[いち]月[がつ]|七日[なのか]|、|山[やま]川[かわ]|さん|から|手[て]紙[がみ]|が|来[き]ました=来[き]ます|。"
+en = "On the seventh of January, a letter came from Yamakawa."
+ru = "Седьмого января пришло письмо от Ямакавы."
+uk = "Сьомого січня прийшов лист від Ямакави."
+es = "El siete de enero llegó una carta de Yamakawa."
+
+[[prose]]
+ja = "木[き]村[むら]|さん|、|先[せん]週[しゅう]|は|どうも|ありがとうございました。|パーティー|は|とても|楽[たの]しかった=楽[たの]しい|です|。"
+en = "\"Dear Kimura, thank you so much for last week. The party was great fun."
+ru = "«Кимура, большое спасибо за прошлую неделю. Вечеринка была очень весёлой."
+uk = "«Кімуро, щиро дякую за минулий тиждень. Вечірка була дуже веселою."
+es = "«Querido Kimura: muchas gracias por lo de la semana pasada. La fiesta fue muy divertida."
+
+[[prose]]
+ja = "東[とう]京[きょう]|の|生[せい]活[かつ]|は|おもしろい|です|ね|。|そして|、|便[べん]利[り]|です|。|でも|、|みんな|忙[いそが]しい|です|。|食[た]べ物[もの]|も|高[たか]い|です|。|にぎやか|な|町[まち]|は|あまり|好[す]き|じゃ ありません|。"
+en = "Life in Tokyo is interesting, isn't it? And convenient. But everyone is busy. Food is expensive, too. Lively towns aren't really my thing."
+ru = "Жизнь в Токио интересная. И удобная. Но все заняты. И еда дорогая. Шумные города я не очень люблю."
+uk = "Життя в Токіо цікаве. І зручне. Але всі зайняті. І їжа дорога. Галасливі міста я не дуже люблю."
+es = "La vida en Tokio es interesante, ¿verdad? Y cómoda. Pero todo el mundo está ocupado. Y la comida es cara. Las ciudades con tanto ajetreo no me gustan mucho."
+
+[[prose]]
+ja = "山[やま]|の|生[せい]活[かつ]|は|あまり|便[べん]利[り]|じゃ ありません|。|でも|、|静[しず]か|です|から|、|大[だい]好[す]き|です|。|今[いま]|、|雪[ゆき]|が|たくさん|あります|。|とても|きれい|です|よ|。"
+en = "Mountain life isn't very convenient. But it's quiet, so I love it. Right now there's a lot of snow. It's beautiful."
+ru = "Жизнь в горах не очень удобная. Но здесь тихо, поэтому я её очень люблю. Сейчас много снега. Очень красиво."
+uk = "Життя в горах не дуже зручне. Але тут тихо, тому я його дуже люблю. Зараз багато снігу. Дуже гарно."
+es = "La vida en la montaña no es muy cómoda. Pero es tranquila, así que me encanta. Ahora hay mucha nieve. Está precioso."
+
+[[prose]]
+ja = "二[に]月[がつ]|、|カリナ|さん|と|一[いっ]緒[しょ]に|来[き]ます|ね|。|川[かわ]|の|魚[さかな]|は|おいしい|です|よ|。|私[わたし]|は|魚[さかな]|の|料[りょう]理[り]|が|得[とく]意[い]|です|。|スキー|は|私[わたし]|が|教[おし]えます|。"
+en = "In February you're coming with Karina, right? The river fish is delicious. Fish dishes are my speciality. And I'll teach you to ski.\""
+ru = "В феврале вы с Кариной приедете ко мне, да? Речная рыба тут вкусная. Рыбные блюда — мой конёк. А кататься на лыжах я тебя научу.»"
+uk = "У лютому ви з Каріною приїдете до мене, так? Річкова риба тут смачна. Рибні страви — мій коник. А кататися на лижах я тебе навчу.»"
+es = "En febrero vienes a mi casa con Karina, ¿no? El pescado de río está buenísimo. El pescado es mi especialidad. Y a esquiar te enseño yo.»"
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "山[やま]川[かわ]|さん|、|いらっしゃい|。|こちら|は|カリナ|さん|です|。"
+en = "Yamakawa, welcome. This is Karina."
+ru = "Ямакава, проходи. Это Карина."
+uk = "Ямакаво, заходь. Це Каріна."
+es = "Yamakawa, bienvenido. Esta es Karina."
+
+[[dialog]]
+speaker = "カリナ"
+ja = "初[はじ]めまして。|カリナ|です|。|どうぞ よろしく。"
+en = "Nice to meet you. I'm Karina."
+ru = "Очень приятно. Я Карина."
+uk = "Дуже приємно. Я Каріна."
+es = "Encantada. Soy Karina."
+
+[[dialog]]
+speaker = "山[やま]川[かわ]"
+ja = "山[やま]川[かわ]|です|。|どうぞ よろしく お願[ねが]いします。"
+en = "I'm Yamakawa. Pleased to meet you."
+ru = "Я Ямакава. Рад знакомству."
+uk = "Я Ямакава. Радий знайомству."
+es = "Soy Yamakawa. Mucho gusto."
+
+[[dialog]]
+speaker = "山[やま]川[かわ]"
+ja = "この|料[りょう]理[り]|は|とても|おいしい|です|ね|。|誰[だれ]|の|料[りょう]理[り]|です|か|。"
+en = "This food is really delicious. Who made it?"
+ru = "Очень вкусно. Кто это готовил?"
+uk = "Дуже смачно. Хто це готував?"
+es = "Esta comida está buenísima. ¿Quién la ha hecho?"
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "カリナ|さん|の|料[りょう]理[り]|です|。|カリナ|さん|は|料[りょう]理[り]|が|とても|上[じょう]手[ず]|です|よ|。"
+en = "Karina did. She's a very good cook."
+ru = "Карина. Она очень хорошо готовит."
+uk = "Каріна. Вона дуже добре готує."
+es = "Karina. Cocina muy bien."
+
+[[dialog]]
+speaker = "カリナ"
+ja = "いいえ|、|そんなに|……|。|山[やま]川[かわ]|さん|、|東[とう]京[きょう]|の|生[せい]活[かつ]|は|どう|です|か|。"
+en = "Oh, not really… Yamakawa, how do you find life in Tokyo?"
+ru = "Да ну, что вы… Ямакава, а как вам жизнь в Токио?"
+uk = "Та ну, що ви… Ямакаво, а як вам життя в Токіо?"
+es = "Bueno, no tanto… Yamakawa, ¿qué te parece la vida en Tokio?"
+
+[[dialog]]
+speaker = "山[やま]川[かわ]"
+ja = "おもしろい|です|ね|。|そして|、|便[べん]利[り]|です|。|でも|、|みんな|とても|忙[いそが]しい|です|。|食[た]べ物[もの]|も|高[たか]い|です|。"
+en = "It's interesting. And convenient. But everyone is very busy. And food is expensive."
+ru = "Интересная. И удобная. Но все очень заняты. И еда дорогая."
+uk = "Цікаве. І зручне. Але всі дуже зайняті. І їжа дорога."
+es = "Es interesante. Y cómoda. Pero todo el mundo está muy ocupado. Y la comida es cara."
+
+[[dialog]]
+speaker = "カリナ"
+ja = "山[やま]|の|生[せい]活[かつ]|は|どう|です|か|。"
+en = "And what's life in the mountains like?"
+ru = "А жизнь в горах какая?"
+uk = "А життя в горах яке?"
+es = "¿Y cómo es la vida en la montaña?"
+
+[[dialog]]
+speaker = "山[やま]川[かわ]"
+ja = "あまり|便[べん]利[り]|じゃ ありません|。|でも|、|静[しず]か|です|。|私[わたし]|は|山[やま]|の|生[せい]活[かつ]|が|大[だい]好[す]き|です|。"
+en = "Not very convenient. But it's quiet. I love living in the mountains."
+ru = "Не очень удобная. Зато тихая. Я очень люблю жизнь в горах."
+uk = "Не дуже зручне. Зате тихе. Я дуже люблю життя в горах."
+es = "No muy cómoda. Pero tranquila. Me encanta vivir en la montaña."
+
+[[dialog]]
+speaker = "カリナ"
+ja = "どうして|です|か|。"
+en = "Why is that?"
+ru = "Почему?"
+uk = "Чому?"
+es = "¿Por qué?"
+
+[[dialog]]
+speaker = "山[やま]川[かわ]"
+ja = "山[やま]|は|静[しず]か|です|から|。|にぎやか|な|町[まち]|は|あまり|好[す]き|じゃ ありません|。"
+en = "Because the mountains are quiet. Lively towns aren't really my thing."
+ru = "Потому что в горах тихо. Шумные города я не очень люблю."
+uk = "Бо в горах тихо. Галасливі міста я не дуже люблю."
+es = "Porque en la montaña hay tranquilidad. Las ciudades con tanto ajetreo no me gustan mucho."
+
+[[dialog]]
+speaker = "山[やま]川[かわ]"
+ja = "二[に]月[がつ]|に|私[わたし]|の|家[うち]|へ|来[き]ません=来[き]ます|か|。|川[かわ]|の|魚[さかな]|は|おいしい|です|よ|。|私[わたし]|は|魚[さかな]|の|料[りょう]理[り]|が|得[とく]意[い]|です|。"
+en = "Why don't you come to my place in February? The river fish is delicious. Fish dishes are my speciality."
+ru = "Приезжайте ко мне в феврале! Речная рыба у нас вкусная. Рыбные блюда — мой конёк."
+uk = "Приїжджайте до мене в лютому! Річкова риба в нас смачна. Рибні страви — мій коник."
+es = "¿Por qué no venís a mi casa en febrero? El pescado de río está buenísimo. El pescado es mi especialidad."
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "いい|です|ね|。|カリナ|さん|、|一[いっ]緒[しょ]に|行[い]きません=行[い]きます|か|。"
+en = "Sounds good. Karina, shall we go together?"
+ru = "Отлично. Карина, поедем вместе?"
+uk = "Чудово. Каріно, поїдемо разом?"
+es = "Me parece bien. Karina, ¿vamos juntos?"
+
+[[dialog]]
+speaker = "カリナ"
+ja = "ええ|、|行[い]きましょう=行[い]きます|。"
+en = "Yes, let's go."
+ru = "Да, поехали."
+uk = "Так, поїхали."
+es = "Sí, vamos."
+
+[[dialog]]
+speaker = "山[やま]川[かわ]"
+ja = "じゃ|、|一[いっ]緒[しょ]に|スキー|も|しましょう=します|。"
+en = "Then let's go skiing together too."
+ru = "Тогда и на лыжах вместе покатаемся."
+uk = "Тоді й на лижах разом покатаємося."
+es = "Entonces vamos a esquiar juntos también."
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "スキー|です|か|。|私[わたし]|は|スキー|が|下[へ]手[た]|です|。"
+en = "Skiing? I'm bad at skiing."
+ru = "На лыжах? Я плохо катаюсь."
+uk = "На лижах? Я погано катаюся."
+es = "¿Esquiar? Esquío fatal."
+
+[[dialog]]
+speaker = "山[やま]川[かわ]"
+ja = "大[だい]丈[じょう]夫[ぶ]|です|よ|。|私[わたし]|が|教[おし]えます|。"
+en = "Don't worry. I'll teach you."
+ru = "Ничего страшного. Я научу."
+uk = "Нічого страшного. Я навчу."
+es = "No pasa nada. Yo te enseño."
+
+[[dialog]]
+speaker = "木[き]村[むら]"
+ja = "じゃ|、|お願[ねが]いします。"
+en = "Then please do."
+ru = "Тогда договорились."
+uk = "Тоді домовилися."
+es = "Entonces, cuento contigo."
+
+[[question]]
+ja = "山[やま]川[かわ]|さん|の|家[うち]|は|どこ|です|か|。"
+choices = ["東[とう]京[きょう]", "山[やま]|の|町[まち]"]
+answer = "山[やま]|の|町[まち]"
+source = { prose = [1, 2] }
+en = "Where is Yamakawa's home?"
+ru = "Где живёт Ямакава?"
+uk = "Де живе Ямакава?"
+es = "¿Dónde vive Yamakawa?"
+
+[[question]]
+ja = "木[き]村[むら]|さん|は|いつ|手[て]紙[がみ]|を|書[か]きました=書[か]きます|か|。"
+choices = ["十[じゅう]二[に]月[がつ]|三日[みっか]", "一[いち]月[がつ]|七日[なのか]", "お正[しょう]月[がつ]"]
+answer = "十[じゅう]二[に]月[がつ]|三日[みっか]"
+source = { prose = [1] }
+en = "When did Kimura write his letter?"
+ru = "Когда Кимура написал письмо?"
+uk = "Коли Кімура написав листа?"
+es = "¿Cuándo escribió Kimura su carta?"
+
+[[question]]
+ja = "誰[だれ]|が|料[りょう]理[り]|が|上[じょう]手[ず]|です|か|。"
+choices = ["木[き]村[むら]|さん", "山[やま]川[かわ]|さん", "カリナ|さん"]
+answer = "カリナ|さん"
+source = { prose = [3], dialog = [5] }
+en = "Who is a good cook?"
+ru = "Кто хорошо готовит?"
+uk = "Хто добре готує?"
+es = "¿Quién cocina bien?"
+
+[[question]]
+ja = "東[とう]京[きょう]|の|食[た]べ物[もの]|は|安[やす]い|です|か|、|高[たか]い|です|か|。"
+choices = ["安[やす]い|です", "高[たか]い|です"]
+answer = "高[たか]い|です"
+source = { prose = [6], dialog = [7] }
+en = "Is food in Tokyo cheap or expensive?"
+ru = "Еда в Токио дешёвая или дорогая?"
+uk = "Їжа в Токіо дешева чи дорога?"
+es = "¿La comida en Tokio es barata o cara?"
+
+[[question]]
+ja = "どうして|山[やま]川[かわ]|さん|は|山[やま]|の|生[せい]活[かつ]|が|好[す]き|です|か|。"
+choices = ["静[しず]か|です|から", "便[べん]利[り]|です|から", "にぎやか|です|から"]
+answer = "静[しず]か|です|から"
+source = { prose = [7], dialog = [11] }
+en = "Why does Yamakawa like mountain life?"
+ru = "Почему Ямакава любит жизнь в горах?"
+uk = "Чому Ямакава любить життя в горах?"
+es = "¿Por qué le gusta a Yamakawa la vida en la montaña?"
+
+[[question]]
+ja = "山[やま]川[かわ]|さん|は|何[なん]|の|料[りょう]理[り]|が|得[とく]意[い]|です|か|。"
+choices = ["肉[にく]", "野[や]菜[さい]", "魚[さかな]"]
+answer = "魚[さかな]"
+source = { prose = [8], dialog = [12] }
+en = "What kind of dishes is Yamakawa good at making?"
+ru = "Какие блюда лучше всего удаются Ямакаве?"
+uk = "Які страви найкраще вдаються Ямакаві?"
+es = "¿Qué platos se le dan bien a Yamakawa?"
+
+[[question]]
+ja = "木[き]村[むら]|さん|は|スキー|が|上[じょう]手[ず]|です|か|。"
+choices = ["はい", "いいえ"]
+answer = "いいえ"
+source = { dialog = [16] }
+en = "Is Kimura good at skiing?"
+ru = "Кимура хорошо катается на лыжах?"
+uk = "Кімура добре катається на лижах?"
+es = "¿Kimura esquía bien?"
+
+[[new]]
+ja = "木[き]村[むら]"
+en = "Kimura (a surname)"
+ru = "Кимура (фамилия)"
+uk = "Кімура (прізвище)"
+es = "Kimura (apellido)"
+
+[[new]]
+ja = "山[やま]川[かわ]"
+en = "Yamakawa (a surname)"
+ru = "Ямакава (фамилия)"
+uk = "Ямакава (прізвище)"
+es = "Yamakawa (apellido)"
+
+[[new]]
+ja = "カリナ"
+en = "Karina (a name)"
+ru = "Карина (имя)"
+uk = "Каріна (ім'я)"
+es = "Karina (nombre)"
+
+[[new]]
+ja = "川[かわ]"
+en = "river"
+ru = "река"
+uk = "річка"
+es = "río"
+
+[[new]]
+ja = "雪[ゆき]"
+en = "snow"
+ru = "снег"
+uk = "сніг"
+es = "nieve"
+
+[[new]]
+ja = "十[じゅう]二[に]月[がつ]"
+en = "December"
+ru = "декабрь"
+uk = "грудень"
+es = "diciembre"
+
+[[new]]
+ja = "一[いち]月[がつ]"
+en = "January"
+ru = "январь"
+uk = "січень"
+es = "enero"
+
+[[new]]
+ja = "二[に]月[がつ]"
+en = "February"
+ru = "февраль"
+uk = "лютий"
+es = "febrero"
+
+[[new]]
+ja = "東[とう]京[きょう]"
+en = "Tokyo"
+ru = "Токио"
+uk = "Токіо"
+es = "Tokio"
+
+[[new]]
+ja = "パーティー"
+en = "party"
+ru = "вечеринка"
+uk = "вечірка"
+es = "fiesta"
+
+[[new]]
+ja = "スキー"
+en = "skiing"
+ru = "лыжи, катание на лыжах"
+uk = "лижі, катання на лижах"
+es = "esquí"
