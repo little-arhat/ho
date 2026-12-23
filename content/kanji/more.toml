@@ -1803,3 +1803,18 @@ meaning = { en = "chronicle; (in names: 由紀)", ru = "летопись; (в и
 char = "菓"
 readings = ["カ"]
 meaning = { en = "sweets, cakes (お菓子)", ru = "сладости (お菓子)", uk = "солодощі (お菓子)", es = "dulces (お菓子)" }
+
+[[kanji]]
+char = "加"
+readings = ["くわ-える", "くわ-わる", "カ"]
+meaning = { en = "add, join (加えて in addition)", ru = "добавлять, присоединяться (加えて кроме того)", uk = "додавати, приєднуватися (加えて крім того)", es = "añadir, unirse (加えて además)" }
+
+[[kanji]]
+char = "慣"
+readings = ["な-れる", "な-らす", "カン"]
+meaning = { en = "get used to; habit (習慣)", ru = "привыкать; привычка (習慣)", uk = "звикати; звичка (習慣)", es = "acostumbrarse; costumbre (習慣)" }
+
+[[kanji]]
+char = "誘"
+readings = ["さそ-う", "ユウ"]
+meaning = { en = "invite, ask out", ru = "приглашать, звать", uk = "запрошувати, кликати", es = "invitar, proponer" }
