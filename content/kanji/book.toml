@@ -1302,3 +1302,59 @@ example = { ja = "速[そく]達[たつ]でお願[ねが]いします。", en = 
 ja = "配[はい]達[たつ]"
 tr = { en = "delivery", ru = "доставка", uk = "доставка", es = "reparto, entrega" }
 example = { ja = "配[はい]達[たつ]は何[なん]時[じ]ですか。", en = "What time is the delivery?", ru = "Во сколько доставка?", uk = "О котрій доставка?", es = "¿A qué hora es la entrega?" }
+
+[[kanji]]
+char = "週"
+number = 70
+level = 5
+readings = ["シュウ"]
+meaning = { en = "week", ru = "неделя", uk = "тиждень", es = "semana" }
+
+[[kanji.word]]
+ja = "先[せん]週[しゅう]"
+tr = { en = "last week", ru = "на прошлой неделе", uk = "минулого тижня", es = "la semana pasada" }
+example = { ja = "トムさんは先[せん]週[しゅう]アメリカへ帰[かえ]りました。", en = "Tom went back to America last week.", ru = "Том на прошлой неделе вернулся в Америку.", uk = "Том минулого тижня повернувся до Америки.", es = "Tom volvió a Estados Unidos la semana pasada." }
+
+[[kanji.word]]
+ja = "今[こん]週[しゅう]"
+tr = { en = "this week", ru = "на этой неделе", uk = "цього тижня", es = "esta semana" }
+example = { ja = "今[こん]週[しゅう]　パクさんが日[に]本[ほん]へ来[き]ます。", en = "Park is coming to Japan this week.", ru = "На этой неделе Пак приезжает в Японию.", uk = "Цього тижня Пак приїжджає до Японії.", es = "Park viene a Japón esta semana." }
+
+[[kanji.word]]
+ja = "一[いっ]週[しゅう]間[かん]"
+tr = { en = "one week", ru = "одна неделя", uk = "один тиждень", es = "una semana" }
+example = { ja = "一[いっ]週[しゅう]間[かん]に２回[かい]　病[びょう]院[いん]へ行[い]きます。", en = "I go to the hospital twice a week.", ru = "Я хожу в больницу два раза в неделю.", uk = "Я ходжу до лікарні двічі на тиждень.", es = "Voy al hospital dos veces por semana." }
+
+[[kanji]]
+char = "年"
+number = 71
+level = 5
+readings = ["とし", "ネン"]
+meaning = { en = "year", ru = "год", uk = "рік", es = "año" }
+
+[[kanji.word]]
+ja = "今年[ことし]"
+tr = { en = "this year", ru = "в этом году", uk = "цього року", es = "este año" }
+example = { ja = "今年[ことし]　４月[がつ]にカナダへ行[い]きました。", en = "This year I went to Canada in April.", ru = "В этом году в апреле я ездил в Канаду.", uk = "Цього року у квітні я їздив до Канади.", es = "Este año fui a Canadá en abril." }
+
+[[kanji.word]]
+ja = "来[らい]年[ねん]"
+tr = { en = "next year", ru = "в следующем году", uk = "наступного року", es = "el año que viene" }
+example = { ja = "来[らい]年[ねん]　９月[がつ]にヨーロッパへ行[い]きます。", en = "Next year I'm going to Europe in September.", ru = "В следующем году в сентябре я поеду в Европу.", uk = "Наступного року у вересні я поїду до Європи.", es = "El año que viene voy a Europa en septiembre." }
+
+[[kanji.word]]
+ja = "１９９８年[ねん]"
+tr = { en = "the year 1998", ru = "1998 год", uk = "1998 рік", es = "el año 1998" }
+example = { ja = "１９９８年[ねん]に生[う]まれました。", en = "I was born in 1998.", ru = "Я родился в 1998 году.", uk = "Я народився в 1998 році.", es = "Nací en 1998." }
+
+[[kanji]]
+char = "去"
+number = 72
+level = 3
+readings = ["(さ-ります)", "キョ", "(コ)"]
+meaning = { en = "leave; past", ru = "уходить; прошлый", uk = "іти геть; минулий", es = "marcharse; pasado" }
+
+[[kanji.word]]
+ja = "去[きょ]年[ねん]"
+tr = { en = "last year", ru = "в прошлом году", uk = "минулого року", es = "el año pasado" }
+example = { ja = "去[きょ]年[ねん]　日[に]本[ほん]へ来[き]ました。", en = "I came to Japan last year.", ru = "Я приехал в Японию в прошлом году.", uk = "Я приїхав до Японії минулого року.", es = "Vine a Japón el año pasado." }

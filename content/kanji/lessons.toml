@@ -724,11 +724,6 @@ readings = ["ゾク"]
 meaning = { en = "family, tribe", ru = "семья, род", uk = "родина, рід", es = "familia, tribu" }
 
 [[kanji]]
-char = "週"
-readings = ["シュウ"]
-meaning = { en = "week", ru = "неделя", uk = "тиждень", es = "semana" }
-
-[[kanji]]
 char = "間"
 readings = ["あいだ", "ま", "カン"]
 meaning = { en = "interval; between", ru = "промежуток; между", uk = "проміжок; між", es = "intervalo; entre" }
@@ -737,16 +732,6 @@ meaning = { en = "interval; between", ru = "промежуток; между", u
 char = "再"
 readings = ["ふたた-び", "サイ", "サ"]
 meaning = { en = "again", ru = "снова", uk = "знову", es = "otra vez" }
-
-[[kanji]]
-char = "去"
-readings = ["さ-ります", "キョ"]
-meaning = { en = "to leave; past", ru = "уходить; прошлый", uk = "іти геть; минулий", es = "marcharse; pasado" }
-
-[[kanji]]
-char = "年"
-readings = ["とし", "ネン"]
-meaning = { en = "year", ru = "год", uk = "рік", es = "año" }
 
 [[kanji]]
 char = "誕"
