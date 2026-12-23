@@ -1,0 +1,294 @@
+# Writing (作文): manuscript paper, connectors, a model essay, topics.
+# Format in src/ho/writing.py.
+
+# ── Manuscript paper (原稿用紙), from the teacher's sheet ─────────────────
+
+[[format]]
+en = "The title goes on the first line, after three blank squares. In class the task itself can be the title: copy it from the fourth square and let it run onto the next line."
+ru = "Заголовок пишут в первой строке, оставив три пустые клетки. На занятии заголовком может быть само задание: перепишите его с четвёртой клетки, а продолжение — на следующей строке."
+uk = "Заголовок пишуть у першому рядку, залишивши три порожні клітинки. На занятті заголовком може бути саме завдання: перепишіть його з четвертої клітинки, а продовження — на наступному рядку."
+es = "El título va en la primera línea, tras tres casillas en blanco. En clase el propio enunciado puede ser el título: cópialo desde la cuarta casilla y sigue en la línea siguiente."
+
+[[format]]
+en = "Your name goes on the next line, at the right end: family name, one blank square, given name, and two blank squares to finish the line."
+ru = "Имя — на следующей строке, у правого края: фамилия, одна пустая клетка, имя и две пустые клетки до конца строки."
+uk = "Ім'я — на наступному рядку, біля правого краю: прізвище, одна порожня клітинка, ім'я і дві порожні клітинки до кінця рядка."
+es = "Tu nombre va en la línea siguiente, al final a la derecha: apellido, una casilla en blanco, nombre y dos casillas en blanco para cerrar la línea."
+
+[[format]]
+en = "Start every paragraph on a new line with one blank square. Don't leave empty lines between paragraphs."
+ru = "Каждый абзац начинайте с новой строки и одной пустой клетки. Пустых строк между абзацами не оставляйте."
+uk = "Кожен абзац починайте з нового рядка й однієї порожньої клітинки. Порожніх рядків між абзацами не залишайте."
+es = "Empieza cada párrafo en una línea nueva con una casilla en blanco. No dejes líneas vacías entre párrafos."
+
+[[format]]
+en = "One character per square: kanji, kana, the small っ ゃ ゅ ょ, the long-vowel ー, and punctuation 。 、 「 」 each take a square of their own."
+ru = "Один знак — одна клетка: кандзи, кана, маленькие っ ゃ ゅ ょ, знак долготы ー и знаки препинания 。 、 「 」 — каждый в своей клетке."
+uk = "Один знак — одна клітинка: кандзі, кана, маленькі っ ゃ ゅ ょ, знак довготи ー і розділові знаки 。 、 「 」 — кожен у своїй клітинці."
+es = "Un carácter por casilla: kanji, kana, las pequeñas っ ゃ ゅ ょ, el alargamiento ー y la puntuación 。 、 「 」 ocupan cada uno su propia casilla."
+
+[[format]]
+en = "。 and 、 never start a line. When one would fall in the first square, write it in the last square together with the character before it (or just outside the grid). The same goes for 」; and 「 never ends a line."
+ru = "。 и 、 никогда не начинают строку. Если знак попадает в первую клетку, впишите его в последнюю клетку вместе с предыдущим знаком (или сразу за сеткой). То же с 」; а 「 никогда не стоит в конце строки."
+uk = "。 і 、 ніколи не починають рядок. Якщо знак потрапляє в першу клітинку, впишіть його в останню разом із попереднім знаком (або одразу за сіткою). Те саме з 」; а 「 ніколи не стоїть у кінці рядка."
+es = "。 y 、 nunca empiezan una línea. Si caerían en la primera casilla, escríbelos en la última junto con el carácter anterior (o justo fuera de la cuadrícula). Lo mismo con 」; y 「 nunca cierra una línea."
+
+[[format]]
+en = "Keep one style: です／ます all the way through. Join and order your sentences with the words below: they make a list of facts into an essay."
+ru = "Держитесь одного стиля: です／ます от начала до конца. Связывайте и упорядочивайте предложения словами ниже: они превращают список фактов в сочинение."
+uk = "Тримайтеся одного стилю: です／ます від початку до кінця. Поєднуйте й упорядковуйте речення словами нижче: вони перетворюють перелік фактів на твір."
+es = "Mantén un solo estilo: です／ます de principio a fin. Enlaza y ordena las frases con las palabras de abajo: convierten una lista de datos en una redacción."
+
+# ── Connectors (the teacher's list, in its order, and でも) ───────────────
+
+[[connector]]
+ja = "また"
+en = "also, and another thing: adds a second point of the same kind; a written word, a little formal."
+ru = "также, а ещё: добавляет второй довод того же рода; письменное слово, слегка официальное."
+uk = "також, а ще: додає другий аргумент того ж роду; письмове слово, трохи офіційне."
+es = "además, también: añade un segundo punto del mismo tipo; palabra escrita, algo formal."
+example = { ja = "東[とう]京[きょう]は便[べん]利[り]です。また、おもしろい店[みせ]がたくさんあります。", en = "Tokyo is convenient. Also, it has lots of interesting shops.", ru = "Токио — удобный город. А ещё там много интересных магазинов.", uk = "Токіо — зручне місто. А ще там багато цікавих крамниць.", es = "Tokio es práctico. Además, tiene muchas tiendas interesantes." }
+
+[[connector]]
+ja = "～ですが、"
+en = "…, but …: joins two sentences that pull different ways, inside one sentence; でも starts a new one."
+ru = "…, но …: соединяет два противоположных утверждения в одном предложении; でも начинает новое."
+uk = "…, але …: поєднує два протилежні твердження в одному реченні; でも починає нове."
+es = "…, pero …: une dos ideas opuestas dentro de una misma frase; でも empieza una nueva."
+example = { ja = "日[に]本[ほん]の生[せい]活[かつ]は大[たい]変[へん]ですが、楽[たの]しいです。", en = "Life in Japan is hard, but it's fun.", ru = "Жизнь в Японии трудная, но весёлая.", uk = "Життя в Японії важке, але веселе.", es = "La vida en Japón es dura, pero divertida." }
+
+[[connector]]
+ja = "でも"
+en = "but, however: starts a sentence that goes against the one before."
+ru = "но, однако: начинает предложение, которое противоречит предыдущему."
+uk = "але, проте: починає речення, що суперечить попередньому."
+es = "pero, sin embargo: empieza una frase que contradice la anterior."
+example = { ja = "日[に]本[ほん]料[りょう]理[り]が大[だい]好[す]きです。でも、納[なっ]豆[とう]はちょっと……。", en = "I love Japanese food. But natto… not really.", ru = "Я обожаю японскую кухню. Но натто… не очень.", uk = "Я обожнюю японську кухню. Але натто… не дуже.", es = "Me encanta la comida japonesa. Pero el natto… no mucho." }
+
+[[connector]]
+ja = "それから"
+en = "and then, after that: the next thing in time; good for describing a day."
+ru = "а потом, после этого: следующее по времени; удобно, чтобы описать день."
+uk = "а потім, після цього: наступне в часі; зручно, щоб описати день."
+es = "y luego, después: lo siguiente en el tiempo; útil para contar un día."
+example = { ja = "七[しち]時[じ]に朝[あさ]ご飯[はん]を食[た]べます。それから、学[がっ]校[こう]へ行[い]きます。", en = "I have breakfast at seven. After that, I go to school.", ru = "В семь я завтракаю. Потом иду в школу.", uk = "О сьомій я снідаю. Потім іду до школи.", es = "Desayuno a las siete. Después, voy a la escuela." }
+
+[[connector]]
+ja = "これから"
+en = "from now on: what you will do; a good way to begin the last lines."
+ru = "отныне, теперь: что вы будете делать; хорошее начало последних строк."
+uk = "відтепер: що ви робитимете; добрий початок останніх рядків."
+es = "a partir de ahora: lo que vas a hacer; buen comienzo para las últimas líneas."
+example = { ja = "これから、毎[まい]日[にち]漢[かん]字[じ]を勉[べん]強[きょう]します。", en = "From now on I'll study kanji every day.", ru = "Отныне я буду каждый день учить кандзи.", uk = "Відтепер я щодня вчитиму кандзі.", es = "A partir de ahora estudiaré kanji todos los días." }
+
+[[connector]]
+ja = "そして"
+en = "and: adds the next fact or the next step; the plainest link between two sentences."
+ru = "и: добавляет следующий факт или шаг; самая простая связка двух предложений."
+uk = "і: додає наступний факт чи крок; найпростіша зв'язка двох речень."
+es = "y: añade el siguiente dato o paso; el enlace más sencillo entre dos frases."
+example = { ja = "私[わたし]の町[まち]は静[しず]かです。そして、きれいです。", en = "My town is quiet. And it's pretty.", ru = "Мой город тихий. И красивый.", uk = "Моє місто тихе. І гарне.", es = "Mi pueblo es tranquilo. Y es bonito." }
+
+[[connector]]
+ja = "それで"
+en = "so, that's why: what follows from the sentence before."
+ru = "поэтому, вот почему: то, что следует из предыдущего предложения."
+uk = "тому, ось чому: те, що випливає з попереднього речення."
+es = "así que, por eso: lo que se sigue de la frase anterior."
+example = { ja = "漢[かん]字[じ]が苦[にが]手[て]です。それで、毎[まい]晩[ばん]一[いち]時[じ]間[かん]勉[べん]強[きょう]します。", en = "Kanji are my weak point. So I study for an hour every evening.", ru = "Кандзи — моё слабое место. Поэтому я каждый вечер занимаюсь час.", uk = "Кандзі — моє слабке місце. Тому я щовечора займаюся годину.", es = "Los kanji no son lo mío. Por eso estudio una hora cada noche." }
+
+[[connector]]
+ja = "それに"
+en = "besides, what's more: piles on another point in the same direction, often another reason."
+ru = "к тому же, вдобавок: добавляет ещё один довод в ту же сторону, часто ещё одну причину."
+uk = "до того ж, крім того: додає ще один аргумент у той самий бік, часто ще одну причину."
+es = "además, encima: suma otro punto en la misma dirección, a menudo otro motivo."
+example = { ja = "この店[みせ]は安[やす]いです。それに、おいしいです。", en = "This place is cheap. What's more, it's good.", ru = "Здесь дёшево. К тому же вкусно.", uk = "Тут дешево. До того ж смачно.", es = "Este sitio es barato. Además, está rico." }
+
+[[connector]]
+ja = "まとめると"
+en = "to sum up: opens the last paragraph, which says the whole essay in one or two sentences. (On the sheet: まとめて, sum it up.)"
+ru = "подводя итог: открывает последний абзац, который пересказывает всё сочинение в одном-двух предложениях. (На листе: まとめて — подведите итог.)"
+uk = "підсумовуючи: відкриває останній абзац, який переказує весь твір в одному-двох реченнях. (На аркуші: まとめて — підсумуйте.)"
+es = "en resumen: abre el último párrafo, que dice toda la redacción en una o dos frases. (En la hoja: まとめて, resume.)"
+example = { ja = "まとめると、東[とう]京[きょう]の生[せい]活[かつ]は忙[いそが]しいですが、楽[たの]しいです。", en = "To sum up, life in Tokyo is busy, but fun.", ru = "Подводя итог: жизнь в Токио суетливая, но весёлая.", uk = "Підсумовуючи: життя в Токіо метушливе, але веселе.", es = "En resumen, la vida en Tokio es ajetreada, pero divertida." }
+
+[[connector]]
+ja = "加[くわ]えて"
+en = "in addition: like それに, but stiffer; for essays and reports, not for talk."
+ru = "кроме того: как それに, но суше; для сочинений и докладов, не для разговора."
+uk = "крім того: як それに, але сухіше; для творів і доповідей, не для розмови."
+es = "además, asimismo: como それに, pero más formal; para redacciones e informes, no para hablar."
+example = { ja = "授[じゅ]業[ぎょう]は毎[まい]日[にち]あります。加[くわ]えて、宿[しゅく]題[だい]もたくさんあります。", en = "There are classes every day. In addition, there's a lot of homework.", ru = "Занятия каждый день. Кроме того, много домашних заданий.", uk = "Заняття щодня. Крім того, багато домашніх завдань.", es = "Hay clases todos los días. Además, hay muchos deberes." }
+
+# ── A model essay, for the teacher's task ───────────────────────────────
+
+[model]
+title = { ja = "私[わたし]の生[せい]活[かつ]", en = "My life", ru = "Моя жизнь", uk = "Моє життя", es = "Mi vida" }
+name = "アンナ　ペトロワ"
+paragraph = [
+  { ja = "私[わたし]は去[きょ]年[ねん]の九[く]月[がつ]に日[に]本[ほん]へ来[き]ました。今[いま]、東[とう]京[きょう]の日[に]本[ほん]語[ご]学[がっ]校[こう]の学[がく]生[せい]です。毎[まい]日[にち]九[く]時[じ]から十[じゅう]二[に]時[じ]まで授[じゅ]業[ぎょう]があります。", en = "I came to Japan last September. Now I'm a student at a Japanese language school in Tokyo. I have classes every day from nine to twelve.", ru = "Я приехала в Японию в сентябре прошлого года. Сейчас я учусь в школе японского языка в Токио. Занятия у меня каждый день с девяти до двенадцати.", uk = "Я приїхала до Японії у вересні минулого року. Зараз я навчаюся в школі японської мови в Токіо. Заняття в мене щодня з дев'ятої до дванадцятої.", es = "Llegué a Japón el pasado septiembre. Ahora estudio en una escuela de japonés de Tokio. Tengo clase todos los días de nueve a doce." },
+  { ja = "東[とう]京[きょう]はにぎやかな町[まち]です。そして、とても便[べん]利[り]です。駅[えき]の近[ちか]くに店[みせ]がたくさんあります。でも、物[もの]が高[たか]いですから、あまり買[か]い物[もの]をしません。", en = "Tokyo is a lively city. And it's very convenient. There are lots of shops near the station. But things are expensive, so I don't shop much.", ru = "Токио — оживлённый город. И очень удобный. У станции много магазинов. Но всё дорогое, поэтому я мало хожу за покупками.", uk = "Токіо — жваве місто. І дуже зручне. Біля станції багато крамниць. Але все дороге, тому я мало ходжу по крамницях.", es = "Tokio es una ciudad animada. Y muy práctica. Cerca de la estación hay muchas tiendas. Pero las cosas son caras, así que no compro mucho." },
+  { ja = "私[わたし]は日[に]本[ほん]料[りょう]理[り]が大[だい]好[す]きです。週[しゅう]末[まつ]はよく友[とも]達[だち]とすし屋[や]へ行[い]きます。でも、漢[かん]字[じ]はまだ苦[にが]手[て]です。それで、毎[まい]晩[ばん]一[いち]時[じ]間[かん]漢[かん]字[じ]を勉[べん]強[きょう]します。", en = "I love Japanese food. At weekends I often go to a sushi bar with friends. But kanji are still my weak point. So I study kanji for an hour every evening.", ru = "Я обожаю японскую кухню. По выходным часто хожу с друзьями в суши-бар. Но кандзи пока моё слабое место. Поэтому каждый вечер я час учу кандзи.", uk = "Я обожнюю японську кухню. На вихідних часто ходжу з друзями в суші-бар. Але кандзі поки моє слабке місце. Тому щовечора я годину вчу кандзі.", es = "Me encanta la comida japonesa. Los fines de semana voy a menudo a un bar de sushi con amigos. Pero los kanji aún no son lo mío. Por eso estudio kanji una hora cada noche." },
+  { ja = "まとめると、日[に]本[ほん]の生[せい]活[かつ]は大[たい]変[へん]ですが、とても楽[たの]しいです。これから、日[に]本[ほん]人[じん]の友[とも]達[だち]とたくさん話[はな]します。", en = "To sum up, life in Japan is hard, but a lot of fun. From now on I'll talk a lot with Japanese friends.", ru = "Подводя итог: жизнь в Японии трудная, но очень весёлая. Отныне я буду много разговаривать с японскими друзьями.", uk = "Підсумовуючи: життя в Японії важке, але дуже веселе. Відтепер я багато розмовлятиму з японськими друзями.", es = "En resumen, la vida en Japón es dura, pero muy divertida. A partir de ahora hablaré mucho con amigos japoneses." },
+]
+
+# ── Topics: one from each lesson text ───────────────────────────────────
+
+[[topic]]
+text = "01-class"
+title = { ja = "私[わたし]のクラス", en = "My class", ru = "Мой класс", uk = "Мій клас", es = "Mi clase" }
+task = { ja = "クラスの人[ひと]を紹[しょう]介[かい]してください。名[な]前[まえ]、国[くに]、仕[し]事[ごと]を書[か]いてください。", en = "Introduce the people in your class: their names, countries and jobs.", ru = "Представьте людей из вашей группы: имена, страны, работа.", uk = "Представте людей із вашої групи: імена, країни, робота.", es = "Presenta a la gente de tu clase: nombres, países y trabajos." }
+
+[[topic]]
+text = "01-maria"
+title = { ja = "自[じ]己[こ]紹[しょう]介[かい]", en = "About me", ru = "О себе", uk = "Про себе", es = "Sobre mí" }
+task = { ja = "自[じ]己[こ]紹[しょう]介[かい]を書[か]いてください。名[な]前[まえ]、国[くに]、仕[し]事[ごと]、年[とし]は？", en = "Write about yourself: your name, country, job and age.", ru = "Напишите о себе: имя, страна, работа, возраст.", uk = "Напишіть про себе: ім'я, країна, робота, вік.", es = "Escribe sobre ti: nombre, país, trabajo y edad." }
+
+[[topic]]
+text = "01-party"
+title = { ja = "パーティーで", en = "At a party", ru = "На вечеринке", uk = "На вечірці", es = "En una fiesta" }
+task = { ja = "パーティーでだれに会[あ]いましたか。その人[ひと]について書[か]いてください。", en = "Who did you meet at a party? Write about that person.", ru = "С кем вы познакомились на вечеринке? Напишите об этом человеке.", uk = "З ким ви познайомилися на вечірці? Напишіть про цю людину.", es = "¿A quién conociste en una fiesta? Escribe sobre esa persona." }
+
+[[topic]]
+text = "02-cafe"
+title = { ja = "好[す]きな飲[の]み物[もの]", en = "My favourite drink", ru = "Мой любимый напиток", uk = "Мій улюблений напій", es = "Mi bebida favorita" }
+task = { ja = "カフェで何[なに]を飲[の]みますか。好[す]きな飲[の]み物[もの]について書[か]いてください。", en = "What do you drink at a café? Write about your favourite drink.", ru = "Что вы пьёте в кафе? Напишите о любимом напитке.", uk = "Що ви п'єте в кав'ярні? Напишіть про улюблений напій.", es = "¿Qué tomas en una cafetería? Escribe sobre tu bebida favorita." }
+
+[[topic]]
+text = "02-desk"
+title = { ja = "私[わたし]の机[つくえ]", en = "My desk", ru = "Мой стол", uk = "Мій стіл", es = "Mi escritorio" }
+task = { ja = "あなたの机[つくえ]の上[うえ]に何[なに]がありますか。だれの物[もの]ですか。書[か]いてください。", en = "What is on your desk? Whose things are they?", ru = "Что лежит у вас на столе? Чьи это вещи?", uk = "Що лежить у вас на столі? Чиї це речі?", es = "¿Qué hay en tu escritorio? ¿De quién son las cosas?" }
+
+[[topic]]
+text = "02-present"
+title = { ja = "大[たい]切[せつ]な物[もの]", en = "Something precious", ru = "Дорогая мне вещь", uk = "Дорога мені річ", es = "Algo valioso para mí" }
+task = { ja = "あなたの大[たい]切[せつ]な物[もの]は何[なん]ですか。どこの物[もの]ですか。だれにもらいましたか。", en = "What is precious to you? Where is it from? Who gave it to you?", ru = "Какая вещь вам дорога? Откуда она? Кто вам её подарил?", uk = "Яка річ вам дорога? Звідки вона? Хто вам її подарував?", es = "¿Qué cosa es valiosa para ti? ¿De dónde es? ¿Quién te la dio?" }
+
+[[topic]]
+text = "03-depato"
+title = { ja = "私[わたし]の町[まち]の店[みせ]", en = "The shops in my town", ru = "Магазины моего города", uk = "Крамниці мого міста", es = "Las tiendas de mi ciudad" }
+task = { ja = "あなたの町[まち]にどんな店[みせ]がありますか。どこにありますか。書[か]いてください。", en = "What shops are there in your town, and where are they?", ru = "Какие магазины есть в вашем городе и где они?", uk = "Які крамниці є у вашому місті й де вони?", es = "¿Qué tiendas hay en tu ciudad y dónde están?" }
+
+[[topic]]
+text = "03-kaisha"
+title = { ja = "私[わたし]の会[かい]社[しゃ]・学[がっ]校[こう]", en = "My office or school", ru = "Моя работа или школа", uk = "Моя робота чи школа", es = "Mi empresa o mi escuela" }
+task = { ja = "あなたの会[かい]社[しゃ]か学[がっ]校[こう]はどこですか。どんな所[ところ]ですか。書[か]いてください。", en = "Where is your office or school? What kind of place is it?", ru = "Где ваша работа или школа? Что это за место?", uk = "Де ваша робота чи школа? Що це за місце?", es = "¿Dónde está tu empresa o tu escuela? ¿Cómo es?" }
+
+[[topic]]
+text = "03-wine"
+title = { ja = "私[わたし]の国[くに]の物[もの]", en = "Things from my country", ru = "Вещи из моей страны", uk = "Речі з моєї країни", es = "Cosas de mi país" }
+task = { ja = "あなたの国[くに]の有[ゆう]名[めい]な物[もの]は何[なん]ですか。書[か]いてください。", en = "What is your country famous for? Write about it.", ru = "Чем знаменита ваша страна? Напишите об этом.", uk = "Чим відома ваша країна? Напишіть про це.", es = "¿Por qué es famoso tu país? Escribe sobre ello." }
+
+[[topic]]
+text = "04-ichinichi"
+title = { ja = "私[わたし]の一[いち]日[にち]", en = "My day", ru = "Мой день", uk = "Мій день", es = "Mi día" }
+task = { ja = "あなたの一[いち]日[にち]を書[か]いてください。何[なん]時[じ]に起[お]きますか。何[なん]時[じ]に寝[ね]ますか。", en = "Write about your day. What time do you get up? What time do you go to bed?", ru = "Опишите свой день. Во сколько вы встаёте? Во сколько ложитесь спать?", uk = "Опишіть свій день. О котрій ви встаєте? О котрій лягаєте спати?", es = "Describe tu día. ¿A qué hora te levantas? ¿A qué hora te acuestas?" }
+
+[[topic]]
+text = "04-sekai"
+title = { ja = "外[がい]国[こく]の友[とも]達[だち]", en = "A friend abroad", ru = "Друг за границей", uk = "Друг за кордоном", es = "Un amigo en el extranjero" }
+task = { ja = "外[がい]国[こく]に友[とも]達[だち]がいますか。その国[くに]は今[いま]何[なん]時[じ]ですか。友[とも]達[だち]は今[いま]何[なに]をしますか。", en = "Do you have a friend abroad? What time is it there now? What is your friend doing?", ru = "Есть ли у вас друг за границей? Который там сейчас час? Что делает ваш друг?", uk = "Чи є у вас друг за кордоном? Котра там зараз година? Що робить ваш друг?", es = "¿Tienes un amigo en el extranjero? ¿Qué hora es allí ahora? ¿Qué hace tu amigo?" }
+
+[[topic]]
+text = "04-toshokan"
+title = { ja = "よく行[い]く所[ところ]", en = "A place I often go", ru = "Место, куда я часто хожу", uk = "Місце, куди я часто ходжу", es = "Un sitio al que voy a menudo" }
+task = { ja = "よく行[い]く店[みせ]や図[と]書[しょ]館[かん]は何[なん]時[じ]から何[なん]時[じ]までですか。休[やす]みは何[なん]曜[よう]日[び]ですか。", en = "A shop or library you often go to: what are its hours? What day is it closed?", ru = "Магазин или библиотека, куда вы часто ходите: часы работы? Какой выходной?", uk = "Крамниця чи бібліотека, куди ви часто ходите: години роботи? Який вихідний?", es = "Una tienda o biblioteca a la que vas a menudo: ¿qué horario tiene? ¿Qué día cierra?" }
+
+[[topic]]
+text = "05-eki"
+title = { ja = "毎[まい]日[にち]の通[つう]学[がく]", en = "My daily commute", ru = "Мой путь каждый день", uk = "Мій щоденний шлях", es = "Mi trayecto diario" }
+task = { ja = "毎[まい]日[にち]何[なに]で会[かい]社[しゃ]か学[がっ]校[こう]へ行[い]きますか。だれと行[い]きますか。何[なん]分[ぷん]かかりますか。", en = "How do you get to work or school every day? Who with? How long does it take?", ru = "На чём вы каждый день добираетесь до работы или школы? С кем? Сколько минут?", uk = "Чим ви щодня добираєтеся до роботи чи школи? З ким? Скільки хвилин?", es = "¿Cómo vas cada día al trabajo o a la escuela? ¿Con quién? ¿Cuánto tardas?" }
+
+[[topic]]
+text = "05-kyoto"
+title = { ja = "去[きょ]年[ねん]の旅[りょ]行[こう]", en = "Last year's trip", ru = "Поездка в прошлом году", uk = "Подорож минулого року", es = "El viaje del año pasado" }
+task = { ja = "去[きょ]年[ねん]どこへ行[い]きましたか。いつ、だれと、何[なに]で行[い]きましたか。", en = "Where did you go last year? When, who with, and how?", ru = "Куда вы ездили в прошлом году? Когда, с кем и на чём?", uk = "Куди ви їздили минулого року? Коли, з ким і чим?", es = "¿Adónde fuiste el año pasado? ¿Cuándo, con quién y cómo?" }
+
+[[topic]]
+text = "05-tanjoubi"
+title = { ja = "私[わたし]の誕[たん]生[じょう]日[び]", en = "My birthday", ru = "Мой день рождения", uk = "Мій день народження", es = "Mi cumpleaños" }
+task = { ja = "あなたの誕[たん]生[じょう]日[び]はいつですか。去[きょ]年[ねん]の誕[たん]生[じょう]日[び]に何[なに]をしましたか。", en = "When is your birthday? What did you do on your last birthday?", ru = "Когда у вас день рождения? Что вы делали в прошлый день рождения?", uk = "Коли у вас день народження? Що ви робили минулого дня народження?", es = "¿Cuándo es tu cumpleaños? ¿Qué hiciste en tu último cumpleaños?" }
+
+[[topic]]
+text = "06-jugyou"
+title = { ja = "授[じゅ]業[ぎょう]のあとで", en = "After class", ru = "После занятий", uk = "Після занять", es = "Después de clase" }
+task = { ja = "授[じゅ]業[ぎょう]のあとで何[なに]をしますか。どこで、だれとしますか。", en = "What do you do after class? Where, and who with?", ru = "Что вы делаете после занятий? Где и с кем?", uk = "Що ви робите після занять? Де і з ким?", es = "¿Qué haces después de clase? ¿Dónde y con quién?" }
+
+[[topic]]
+text = "06-nichiyoubi"
+title = { ja = "先[せん]週[しゅう]の日[にち]曜[よう]日[び]", en = "Last Sunday", ru = "Прошлое воскресенье", uk = "Минула неділя", es = "El domingo pasado" }
+task = { ja = "先[せん]週[しゅう]の日[にち]曜[よう]日[び]に何[なに]をしましたか。朝[あさ]から晩[ばん]まで書[か]いてください。", en = "What did you do last Sunday? Write from morning to evening.", ru = "Что вы делали в прошлое воскресенье? Опишите с утра до вечера.", uk = "Що ви робили минулої неділі? Опишіть з ранку до вечора.", es = "¿Qué hiciste el domingo pasado? Escríbelo de la mañana a la noche." }
+
+[[topic]]
+text = "06-shuukan"
+title = { ja = "私[わたし]の習[しゅう]慣[かん]", en = "My habits", ru = "Мои привычки", uk = "Мої звички", es = "Mis costumbres" }
+task = { ja = "毎[まい]朝[あさ]、毎[まい]晩[ばん]、何[なに]をしますか。一[いっ]週[しゅう]間[かん]に何[なん]回[かい]しますか。", en = "What do you do every morning and every evening? How many times a week?", ru = "Что вы делаете каждое утро и каждый вечер? Сколько раз в неделю?", uk = "Що ви робите щоранку й щовечора? Скільки разів на тиждень?", es = "¿Qué haces cada mañana y cada noche? ¿Cuántas veces por semana?" }
+
+[[topic]]
+text = "07-christmas"
+title = { ja = "プレゼント", en = "Presents", ru = "Подарки", uk = "Подарунки", es = "Regalos" }
+task = { ja = "去[きょ]年[ねん]だれに何[なに]をあげましたか。だれに何[なに]をもらいましたか。", en = "Last year, who did you give what to? Who gave you what?", ru = "Кому и что вы подарили в прошлом году? Кто и что подарил вам?", uk = "Кому й що ви подарували минулого року? Хто й що подарував вам?", es = "El año pasado, ¿qué regalaste y a quién? ¿Quién te regaló qué?" }
+
+[[topic]]
+text = "07-hasami"
+title = { ja = "貸[か]します・借[か]ります", en = "Lending and borrowing", ru = "Одалживать и брать взаймы", uk = "Позичати й брати в борг", es = "Prestar y pedir prestado" }
+task = { ja = "友[とも]達[だち]に何[なに]を借[か]りましたか。何[なに]を貸[か]しましたか。いつ返[かえ]しましたか。", en = "What have you borrowed from friends? What have you lent? When did it go back?", ru = "Что вы брали у друзей? Что давали им? Когда вернули?", uk = "Що ви брали в друзів? Що давали їм? Коли повернули?", es = "¿Qué les has pedido prestado a tus amigos? ¿Qué les has prestado? ¿Cuándo lo devolvisteis?" }
+
+[[topic]]
+text = "07-omiyage"
+title = { ja = "お土[みや]産[げ]", en = "Souvenirs", ru = "Сувениры", uk = "Сувеніри", es = "Recuerdos de viaje" }
+task = { ja = "旅[りょ]行[こう]でどんなお土[みや]産[げ]を買[か]いますか。だれにあげますか。", en = "What souvenirs do you buy on a trip? Who do you give them to?", ru = "Какие сувениры вы покупаете в поездке? Кому дарите?", uk = "Які сувеніри ви купуєте в подорожі? Кому даруєте?", es = "¿Qué recuerdos compras en un viaje? ¿A quién se los das?" }
+
+[[topic]]
+text = "08-konbini"
+title = { ja = "近[ちか]くの店[みせ]", en = "The shop nearby", ru = "Магазин рядом", uk = "Крамниця поруч", es = "La tienda de al lado" }
+task = { ja = "あなたの家[うち]の近[ちか]くにどんな店[みせ]がありますか。どんな店[みせ]ですか。", en = "What shops are near your home? What are they like?", ru = "Какие магазины есть рядом с вашим домом? Какие они?", uk = "Які крамниці є біля вашого дому? Які вони?", es = "¿Qué tiendas hay cerca de tu casa? ¿Cómo son?" }
+
+[[topic]]
+text = "08-ocha"
+title = { ja = "好[す]きな料[りょう]理[り]", en = "A dish I like", ru = "Любимое блюдо", uk = "Улюблена страва", es = "Un plato que me gusta" }
+task = { ja = "好[す]きな料[りょう]理[り]はどんな料[りょう]理[り]ですか。どんな味[あじ]ですか。どこで食[た]べますか。", en = "Describe a dish you like. How does it taste? Where do you eat it?", ru = "Какое у вас любимое блюдо? Какое оно на вкус? Где вы его едите?", uk = "Яка у вас улюблена страва? Яка вона на смак? Де ви її їсте?", es = "¿Cómo es un plato que te gusta? ¿A qué sabe? ¿Dónde lo comes?" }
+
+[[topic]]
+text = "08-seikatsu"
+title = { ja = "私[わたし]の町[まち]", en = "My town", ru = "Мой город", uk = "Моє місто", es = "Mi ciudad" }
+task = { ja = "あなたの町[まち]はどんな町[まち]ですか。生[せい]活[かつ]はどうですか。", en = "What is your town like? How is life there?", ru = "Какой у вас город? Как там живётся?", uk = "Яке у вас місто? Як там живеться?", es = "¿Cómo es tu ciudad? ¿Qué tal se vive allí?" }
+
+[[topic]]
+text = "09-concert"
+title = { ja = "友[とも]達[だち]を誘[さそ]います", en = "Inviting a friend", ru = "Приглашаю друга", uk = "Запрошую друга", es = "Invitar a un amigo" }
+task = { ja = "友[とも]達[だち]をコンサートか映[えい]画[が]に誘[さそ]う手[て]紙[がみ]を書[か]いてください。いつ、どこで、どうしてですか。", en = "Write a letter inviting a friend to a concert or a film: when, where, and why.", ru = "Напишите письмо с приглашением друга на концерт или в кино: когда, где и почему.", uk = "Напишіть листа із запрошенням друга на концерт чи в кіно: коли, де й чому.", es = "Escribe una carta invitando a un amigo a un concierto o al cine: cuándo, dónde y por qué." }
+
+[[topic]]
+text = "09-kanji"
+title = { ja = "日[に]本[ほん]語[ご]の勉[べん]強[きょう]", en = "Studying Japanese", ru = "Изучение японского", uk = "Вивчення японської", es = "Estudiar japonés" }
+task = { ja = "日[に]本[ほん]語[ご]の勉[べん]強[きょう]はどうですか。何[なに]が得[とく]意[い]ですか。何[なに]が苦[にが]手[て]ですか。どうしてですか。", en = "How are your Japanese studies going? What are you good at? What is hard for you, and why?", ru = "Как вам изучение японского? Что у вас хорошо получается? Что трудно и почему?", uk = "Як вам вивчення японської? Що у вас добре виходить? Що важко й чому?", es = "¿Qué tal tu japonés? ¿Qué se te da bien? ¿Qué te cuesta, y por qué?" }
+
+[[topic]]
+text = "09-shumi"
+title = { ja = "私[わたし]の好[す]きなもの", en = "Things I love", ru = "Что я люблю", uk = "Що я люблю", es = "Lo que me gusta" }
+task = { ja = "何[なに]が好[す]きですか。何[なに]が上[じょう]手[ず]ですか。どうして好[す]きですか。", en = "What do you like? What are you good at? Why do you like it?", ru = "Что вы любите? Что у вас хорошо получается? Почему вам это нравится?", uk = "Що ви любите? Що у вас добре виходить? Чому вам це подобається?", es = "¿Qué te gusta? ¿Qué se te da bien? ¿Por qué te gusta?" }
+
+[[topic]]
+text = "09-tegami"
+title = { ja = "私[わたし]の生[せい]活[かつ]", en = "My life", ru = "Моя жизнь", uk = "Моє життя", es = "Mi vida" }
+task = { ja = "あなたの生[せい]活[かつ]はどうですか。手[て]紙[がみ]を書[か]いてください。", en = "How is your life? Write a letter about it.", ru = "Как вы живёте? Напишите об этом письмо.", uk = "Як ви живете? Напишіть про це листа.", es = "¿Qué tal te va la vida? Escribe una carta contándolo." }
+
+# ── Teacher's notes ─────────────────────────────────────────────────────
+
+[[note]]
+date = 2026-12-23
+text = """
+○○○あなたの生活はどうですか。手紙を書
+いてください。　「　　　　」　、
+　　　　　　　　　　＿＿＿○＿＿＿＿○○
+○　　　　　　　　　　　　　　　　　です。
+　　　また、　　　　　　　　　　　ですが、
+　　　それから・これから
+　　　そして、
+　　　それで
+　　　それに
+　　　まとめて、
+　　　くわえて、
+"""

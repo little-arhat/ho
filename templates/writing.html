@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% from "macros.html" import tr, line %}
+{% block main %}
+<header class="lesson-head">
+  <h1 class="page-title">Writing <small lang="ja">作文</small></h1>
+  <p class="sb-intro">Write a short essay the way class asks for it: on manuscript paper, in です／ます, its sentences joined with the words below. Take a topic: each one comes from a reading text, so read it first for ideas and words. Your draft stays in this browser.</p>
+  <ul class="toc">
+    <li><a href="#practice">Topic</a></li>
+    <li><a href="#paper">Manuscript paper</a></li>
+    <li><a href="#connectors">Joining words</a></li>
+    <li><a href="#model">A model</a></li>
+    {% if writing.notes %}<li><a href="#notes">Teacher's notes</a></li>{% endif %}
+  </ul>
+</header>
+
+<section id="practice">
+  <h2 class="sec">Topic</h2>
+  <div class="seg ix-filter" id="wrfilter" role="group" aria-label="Lesson"></div>
+  <article class="rule wr-topic" id="wr-topic"></article>
+  <div class="row"><button type="button" class="btn" id="wr-new">Another topic</button></div>
+  <div class="wr-pad">
+    <div class="wr-fields">
+      <label>Title <input type="text" id="wr-title" lang="ja" autocomplete="off" spellcheck="false"></label>
+      <label>Name <input type="text" id="wr-name" lang="ja" autocomplete="off" spellcheck="false" placeholder="山田　花子"></label>
+    </div>
+    <label class="wr-body">Your essay <small>(one paragraph per line)</small>
+      <textarea id="wr-text" class="sb-input" lang="ja" rows="6" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+    </label>
+    <div class="wr-count" id="wr-count"></div>
+    <div class="gk" id="wr-paper" lang="ja" aria-label="Your essay on manuscript paper"></div>
+  </div>
+</section>
+
+<section id="paper">
+  <h2 class="sec">Manuscript paper <small lang="ja">原稿用紙</small></h2>
+  <ol class="wr-rules">{% for r in writing.format %}<li>{{ tr(r) }}</li>{% endfor %}</ol>
+  <div class="gk" id="gk-model" lang="ja" aria-label="The model essay on manuscript paper"></div>
+</section>
+
+<section id="connectors">
+  <h2 class="sec">Joining words</h2>
+  <div class="rules">
+  {% for c in writing.connectors %}
+  <article class="rule">
+    <h3 class="rule-title"><span lang="ja">{{ c.ja | ruby }}</span></h3>
+    <div class="explain">{{ tr(c.tr, "p") }}</div>
+    <div class="examples">{{ line(c.example) }}</div>
+  </article>
+  {% endfor %}
+  </div>
+</section>
+
+<section id="model">
+  <h2 class="sec">A model <small lang="ja">{{ writing.model.title.ja | ruby }}</small></h2>
+  <div class="rule"><div class="examples">{% for p in writing.model.paragraphs %}{{ line(p) }}{% endfor %}</div></div>
+</section>
+
+{% if writing.notes %}
+<section id="notes">
+  <h2 class="sec">Teacher's notes</h2>
+  {% for n in writing.notes %}
+  <div class="note-card">{% if n.date %}<div class="note-date">{{ n.date }}</div>{% endif %}<div class="note-text">{{ n.text | ruby }}</div></div>
+  {% endfor %}
+</section>
+{% endif %}
+{% endblock %}
+{% block scripts %}
+<script type="application/json" id="data">{{ data }}</script>
+<script type="module" src="{{ root }}static/js/writing.js"></script>
+{% endblock %}

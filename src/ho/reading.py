@@ -2,8 +2,9 @@
 
 A text is `content/reading/<id>.toml`, plus `<id>.jpg`, its illustration,
 once `illustrate` has drawn it (a text without one still ships).
-Each text tells one scene twice: as a story (`[[prose]]` paragraphs) and as
-a conversation (`[[dialog]]` lines, each with its `speaker`).
+Each text tells its story as prose (`[[prose]]` paragraphs) and as a
+conversation (`[[dialog]]` lines, each with its `speaker`): the same scene
+twice, or two halves of one story, the facts the same in both.
 Japanese is written pre-segmented and linked to the vocabulary of the
 text's lesson and the earlier ones (see `ho.linking`). A speaker is one
 token and must be a word.

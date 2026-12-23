@@ -7,7 +7,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from ho import anki, kanji, katakana, lessons, phrasebook, reading, refdata, snowball, snowball_bank, words
+from ho import anki, kanji, katakana, lessons, phrasebook, reading, refdata, snowball, snowball_bank, words, writing
 from ho.errors import ContentError
 from ho.site import Content, anki_packages, assets, render_site
 from ho.verbs import load_verbs
@@ -25,17 +25,19 @@ def load_content(content_dir: Path, ref_path: Path, audio_dir: Path) -> Content:
     kanji.check(cards, ref, book + kanji.lesson_kanji(lesson_list))
     pb = phrasebook.load(content_dir / "phrasebook.toml", verbs)
     phrases = phrasebook.by_ja(pb)
+    texts = (*reading.load_readings(content_dir / "reading", lesson_list, phrases),
+             *reading.load_scenes(content_dir / "scenes", lesson_list, phrases))
     return Content(
         lessons=lesson_list,
         phrasebook=pb,
         katakana=katakana.load(content_dir / "katakana.toml"),
         kanji=cards,
         strokes={c.char: ref[c.char].strokes for c in cards},
-        readings=(*reading.load_readings(content_dir / "reading", lesson_list, phrases),
-                  *reading.load_scenes(content_dir / "scenes", lesson_list, phrases)),
+        readings=texts,
         snowballs=snowball.load_snowballs(content_dir / "snowball", lesson_list),
         snowball_bank=snowball_bank.load_bank(content_dir / "snowball-bank.toml", lesson_list),
         topics=words.load_topics(content_dir / "words", [lesson.number for lesson in lesson_list]),
+        writing=writing.load(content_dir / "writing.toml", texts),
         clips=frozenset(p.stem for p in audio_dir.glob("*.m4a")),
         audio_dir=audio_dir,
     )

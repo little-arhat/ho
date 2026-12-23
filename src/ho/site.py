@@ -25,6 +25,7 @@ from ho import (
     snowball,
     snowball_bank,
     words,
+    writing,
 )
 from ho.fields import LANGS
 from ho.kanji import Card
@@ -35,6 +36,7 @@ from ho.reading import Reading
 from ho.snowball import Snowball
 from ho.snowball_bank import Bank
 from ho.words import Topic
+from ho.writing import Writing
 
 
 @dataclass(frozen=True)
@@ -48,6 +50,7 @@ class Content:
     snowballs: tuple[Snowball, ...]
     snowball_bank: Bank
     topics: tuple[Topic, ...]  # the book's reference word lists
+    writing: Writing
     clips: frozenset[str]  # recorded lines (audio.key) found in audio_dir
     audio_dir: Path
 
@@ -73,6 +76,8 @@ SECTIONS = (
     Section("katakana", "katakana/", "Katakana", "カタカナ", "Read loanwords and type them in romaji."),
     Section("snowball", "snowball/", "Snowball", "雪だるま",
             "Grow a sentence one question at a time: when, where, with whom."),
+    Section("writing", "writing/", "Writing", "作文",
+            "Write an essay on manuscript paper: the rules, joining words, a model, and a topic to start."),
 )
 
 
@@ -109,6 +114,7 @@ def pages(content: Content) -> tuple[Page, ...]:
         Page("katakana/index.html", "katakana.html", "Katakana drill", "katakana",
              data=katakana.view(content.katakana)),
         _snowball_page(content),
+        _writing_page(content),
     ]
     numbers = [lesson.number for lesson in content.lessons]
     deck_of = {p.group: p.file for p in anki_packages(content) if p.group}
@@ -215,6 +221,7 @@ def spoken_texts(content: Content) -> list[str]:
     for s in content.snowballs:
         out += snowball.versions(s)
     out += [f.start.ja for f in content.snowball_bank.frames]
+    out += writing.spoken(content.writing)
     out += [x for g in word_groups(content) for e in g.entries for x in (e.ja, e.example.ja if e.example else "")]
     for p in content.phrasebook.phrases:
         out += [p.ja, *(a.ja for a in p.answers + p.examples)]
@@ -239,6 +246,11 @@ def _snowball_page(content: Content) -> Page:
                 data={"drills": [snowball.view(s, clip) for s in content.snowballs],
                       "bank": snowball_bank.view(content.snowball_bank, clip),
                       "lessons": [lesson.number for lesson in content.lessons]})
+
+
+def _writing_page(content: Content) -> Page:
+    return Page("writing/index.html", "writing.html", "Writing", "writing", {"writing": content.writing},
+                data=writing.view(content.writing, words.slug))
 
 
 def _kanji_pages(content: Content) -> list[Page]:

@@ -34,6 +34,12 @@ What is on the site now:
   station, ryokan, clinic…). A line that says a phrase-book phrase links to
   its card.
 
+- **Writing** — essays the way class asks for them: the rules of
+  manuscript paper (原稿用紙), joining words with examples, a model essay laid
+  out square by square, and a topic for each reading text, with that text's
+  new words; type your draft and see it on the paper. The draft stays in the
+  browser.
+
 New class material goes through the `/ingest` skill: drop photos into `inbox/`.
 
 Stroke order comes from [KanjiVG](https://kanjivg.tagaini.net) and readings

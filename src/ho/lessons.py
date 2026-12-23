@@ -142,7 +142,7 @@ def _exercise(row: dict[str, Any], where: str) -> Choice | Reorder:
     raise ContentError(f"{where}: kind must be 'choice' or 'reorder'")
 
 
-def _note(row: dict[str, Any], where: str) -> Note:
+def teacher_note(row: dict[str, Any], where: str) -> Note:
     check_keys(row, {"text"}, {"date"}, where)
     date = row.get("date", "")
     if date and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(date)):
@@ -200,7 +200,7 @@ def load_lesson(path: Path) -> Lesson:
         grammar=japanese(data["grammar"], f"{where} grammar"),
         rules=tuple(_rule(r, f"{where} rule #{i + 1}") for i, r in enumerate(data.get("rule", ()))),
         exercises=tuple(_exercise(e, f"{where} exercise #{i + 1}") for i, e in enumerate(data.get("exercise", ()))),
-        notes=tuple(_note(n, f"{where} note #{i + 1}") for i, n in enumerate(data.get("note", ()))),
+        notes=tuple(teacher_note(n, f"{where} note #{i + 1}") for i, n in enumerate(data.get("note", ()))),
         vocab=load_vocab(vocab_path) if vocab_path.exists() else (),
     )
 
