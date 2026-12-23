@@ -1,6 +1,6 @@
 number = 9
 title = { en = "Likes, skills and reasons", ru = "Что нравится, что умеешь, почему", uk = "Що подобається, що вмієш, чому", es = "Gustos, habilidades y motivos" }
-grammar = "Ｎが（大[だい]）好[す]き／嫌[きら]い／上[じょう]手[ず]／下[へ]手[た]です・得[とく]意[い]／苦[にが]手[て]・Ｎが分[わ]かります／あります／います・Ｎが終[お]わります・よく／だいたい／たくさん／少[すこ]し／あまり／全[ぜん]然[ぜん]・～から・どうして・～はちょっと……・夫[おっと]／ご主[しゅ]人[じん]"
+grammar = "Ｎが（大[だい]）好[す]き／嫌[きら]い／上[じょう]手[ず]／下[へ]手[た]です・得[とく]意[い]／苦[にが]手[て]・好[す]きなＮ・Ｎも好[す]きです・Ｎが分[わ]かります／あります／います・Ｎが終[お]わります・よく／だいたい／たくさん／少[すこ]し／あまり／全[ぜん]然[ぜん]・～から・どうして・～はちょっと……・夫[おっと]／ご主[しゅ]人[じん]"
 
 [[rule]]
 title = { en = "N が 好き / 嫌い / 上手 / 下手 です: likes and skills", ru = "N が 好き / 嫌い / 上手 / 下手 です: что нравится и что получается", uk = "N が 好き / 嫌い / 上手 / 下手 です: що подобається і що вдається", es = "N が 好き / 嫌い / 上手 / 下手 です: gustos y habilidades" }
@@ -73,6 +73,65 @@ example = [
   { ja = "私[わたし]は数[すう]学[がく]が得[とく]意[い]です。", en = "Maths is my strong point.", ru = "Математика — моя сильная сторона.", uk = "Математика — моя сильна сторона.", es = "Las matemáticas se me dan bien." },
   { ja = "私[わたし]は朝[あさ]が苦[にが]手[て]です。", en = "I'm not a morning person.", ru = "Утро — не моё время.", uk = "Ранок — не мій час.", es = "Las mañanas no son lo mío." },
   { ja = "カリナさんは絵[え]がうまいですね。", en = "Karina draws really well, doesn't she?", ru = "Карина здорово рисует, правда?", uk = "Каріна класно малює, правда?", es = "Karina dibuja genial, ¿verdad?" },
+]
+
+[[rule]]
+title = { en = "が or を: 好き is not a verb", ru = "が или を: 好き — не глагол", uk = "が чи を: 好き — не дієслово", es = "が o を: 好き no es un verbo" }
+explain.en = "The commonest mistake with 好き: in English 'like' is a verb with an object, so learners write 音楽を 好きです. In Japanese 好き is a な-adjective, 'pleasing', and what pleases you is marked with が: 音楽が 好きです, literally 'as for me, music is pleasing'. The same holds for 嫌い, 上手, 下手, 得意, 苦手, and for 分かります and あります. A real action verb keeps を: 音楽を 聞きます (I listen to music), 写真を 撮ります. So the particle changes with the word at the end, not with the thing: 音楽を 聞きます, but 音楽が 好きです. Test: if the last word is an adjective or 分かります / あります / います, use が."
+explain.ru = "Самая частая ошибка с 好き: в русском «любить» — глагол с дополнением, поэтому хочется написать 音楽を 好きです. В японском 好き — な-прилагательное, «приятный», и то, что нравится, отмечают が: 音楽が 好きです, дословно «что до меня, музыка — приятна». Так же с 嫌い, 上手, 下手, 得意, 苦手, а ещё с 分かります и あります. Настоящий глагол действия сохраняет を: 音楽を 聞きます (слушаю музыку), 写真を 撮ります. Значит, частица зависит от последнего слова, а не от предмета: 音楽を 聞きます, но 音楽が 好きです. Проверка: если в конце прилагательное или 分かります / あります / います — ставьте が."
+explain.uk = "Найчастіша помилка з 好き: в українській «любити» — дієслово з додатком, тож хочеться написати 音楽を 好きです. У японській 好き — な-прикметник, «приємний», і те, що подобається, позначають が: 音楽が 好きです, дослівно «щодо мене, музика — приємна». Так само з 嫌い, 上手, 下手, 得意, 苦手, а ще з 分かります і あります. Справжнє дієслово дії зберігає を: 音楽を 聞きます (слухаю музику), 写真を 撮ります. Отже, частка залежить від останнього слова, а не від предмета: 音楽を 聞きます, але 音楽が 好きです. Перевірка: якщо в кінці прикметник або 分かります / あります / います — ставте が."
+explain.es = "El error más común con 好き: en español «gustar» ya funciona al revés (la música me gusta), y eso ayuda: en japonés 好き es un adjetivo en な, «agradable», y lo que te gusta se marca con が: 音楽が 好きです, literalmente «en cuanto a mí, la música es agradable». Igual con 嫌い, 上手, 下手, 得意, 苦手, y con 分かります y あります. Un verbo de acción de verdad mantiene を: 音楽を 聞きます (escucho música), 写真を 撮ります. Así que la partícula depende de la última palabra, no de la cosa: 音楽を 聞きます, pero 音楽が 好きです. Prueba: si al final hay un adjetivo o 分かります / あります / います, usa が."
+table = { head = ["を + verb", "が + 好き…"], rows = [
+  ["音[おん]楽[がく]を聞[き]きます", "音[おん]楽[がく]が好[す]きです"],
+  ["写[しゃ]真[しん]を撮[と]ります", "写[しゃ]真[しん]が上[じょう]手[ず]です"],
+  ["日[に]本[ほん]語[ご]を勉[べん]強[きょう]します", "日[に]本[ほん]語[ご]が分[わ]かります"],
+  ["ワインを飲[の]みます", "ワインが大[だい]好[す]きです"],
+] }
+example = [
+  { ja = "毎[まい]晩[ばん]音[おん]楽[がく]を聞[き]きます。音[おん]楽[がく]が大[だい]好[す]きですから。", en = "I listen to music every evening, because I love music.", ru = "Я каждый вечер слушаю музыку, потому что обожаю музыку.", uk = "Я щовечора слухаю музику, бо обожнюю музику.", es = "Escucho música cada noche, porque me encanta la música." },
+  { ja = "ワンさんは写[しゃ]真[しん]が上[じょう]手[ず]です。毎[まい]日[にち]写[しゃ]真[しん]を撮[と]ります。", en = "Wang is good at photography. He takes photos every day.", ru = "Ван хорошо фотографирует. Он снимает каждый день.", uk = "Ван добре фотографує. Він знімає щодня.", es = "Wang hace muy buenas fotos. Saca fotos todos los días." },
+  { ja = "テニスが好[す]きです。日[にち]曜[よう]日[び]にテニスをします。", en = "I like tennis. I play tennis on Sundays.", ru = "Я люблю теннис. По воскресеньям играю в теннис.", uk = "Я люблю теніс. По неділях граю в теніс.", es = "Me gusta el tenis. Los domingos juego al tenis." },
+]
+
+[[rule]]
+title = { en = "好きな N: my favourite…", ru = "好きな N: мой любимый…", uk = "好きな N: мій улюблений…", es = "好きな N: mi… favorito" }
+pattern = [
+  { ja = "私[わたし]の" },
+  { ja = "好[す]きな" },
+  { slot = "kind", en = "kind of thing", ru = "вид вещей", uk = "вид речей", es = "tipo de cosa" },
+  { ja = "は" },
+  { slot = "answer", en = "the one", ru = "что именно", uk = "що саме", es = "cuál" },
+  { ja = "です" },
+]
+explain.en = "Put 好き before a noun with な and it means 'favourite': 好きな 食べ物 (favourite food), 好きな 色 (favourite colour). This is how Japanese asks for a favourite, and it is a good opening for an essay: 好きな 食べ物は 何ですか — 私の 好きな 食べ物は 魚です. The others work the same way: 得意な 料理 (the dish I'm best at), 苦手な 食べ物 (food I can't stand), 上手な 人 (someone good at it). Ask with 何 (what) or だれ (who): 好きな 歌手は だれですか. Keep the two questions apart: 好きな スポーツは 何ですか asks for one favourite; どんな スポーツが 好きですか asks what kind you like and can take several answers."
+explain.ru = "Если поставить 好き перед существительным с な, получится «любимый»: 好きな 食べ物 (любимая еда), 好きな 色 (любимый цвет). Так по-японски спрашивают о любимом, и с этого удобно начинать сочинение: 好きな 食べ物は 何ですか — 私の 好きな 食べ物は 魚です. Остальные слова работают так же: 得意な 料理 (блюдо, которое у меня лучше всего получается), 苦手な 食べ物 (еда, которую я не переношу), 上手な 人 (человек, который хорошо умеет). Спрашивают 何 (что) или だれ (кто): 好きな 歌手は だれですか. Не путайте два вопроса: 好きな スポーツは 何ですか — про один любимый; どんな スポーツが 好きですか — какой спорт вообще нравится, ответов может быть несколько."
+explain.uk = "Якщо поставити 好き перед іменником з な, вийде «улюблений»: 好きな 食べ物 (улюблена їжа), 好きな 色 (улюблений колір). Так японською питають про улюблене, і з цього зручно починати твір: 好きな 食べ物は 何ですか — 私の 好きな 食べ物は 魚です. Інші слова працюють так само: 得意な 料理 (страва, яка в мене найкраще виходить), 苦手な 食べ物 (їжа, якої я не терплю), 上手な 人 (людина, яка добре вміє). Питають 何 (що) або だれ (хто): 好きな 歌手は だれですか. Не плутайте два питання: 好きな スポーツは 何ですか — про один улюблений; どんな スポーツが 好きですか — який спорт узагалі подобається, відповідей може бути кілька."
+explain.es = "Con 好き delante de un sustantivo y な, significa «favorito»: 好きな 食べ物 (comida favorita), 好きな 色 (color favorito). Así se pregunta por lo favorito en japonés, y es un buen comienzo para una redacción: 好きな 食べ物は 何ですか — 私の 好きな 食べ物は 魚です. Los demás funcionan igual: 得意な 料理 (el plato que mejor me sale), 苦手な 食べ物 (comida que no soporto), 上手な 人 (alguien que lo hace bien). Se pregunta con 何 (qué) o だれ (quién): 好きな 歌手は だれですか. No confundas las dos preguntas: 好きな スポーツは 何ですか pide un favorito; どんな スポーツが 好きですか pregunta qué tipo te gusta y admite varias respuestas."
+example = [
+  { ja = "好[す]きな食[た]べ物[もの]は何[なん]ですか。", en = "What's your favourite food?", ru = "Какая у вас любимая еда?", uk = "Яка ваша улюблена їжа?", es = "¿Cuál es tu comida favorita?" },
+  { ja = "私[わたし]の好[す]きな食[た]べ物[もの]は魚[さかな]です。", en = "My favourite food is fish.", ru = "Моя любимая еда — рыба.", uk = "Моя улюблена їжа — риба.", es = "Mi comida favorita es el pescado." },
+  { ja = "私[わたし]の得[とく]意[い]な料[りょう]理[り]はカレーです。", en = "The dish I make best is curry.", ru = "Лучше всего у меня получается карри.", uk = "Найкраще в мене виходить карі.", es = "El plato que mejor me sale es el curry." },
+  { ja = "苦[にが]手[て]な食[た]べ物[もの]は納[なっ]豆[とう]です。", en = "The food I can't stand is natto.", ru = "Еда, которую я не переношу, — натто.", uk = "Їжа, якої я не терплю, — натто.", es = "La comida que no soporto es el natto." },
+]
+
+[[rule]]
+title = { en = "Asking and answering: ～が好きですか, も, でも", ru = "Вопросы и ответы: ～が好きですか, も, でも", uk = "Питання й відповіді: ～が好きですか, も, でも", es = "Preguntar y responder: ～が好きですか, も, でも" }
+explain.en = "To a yes/no question answer with the adjective, never with a bare はい: 「猫が 好きですか。」「はい、好きです。」or 「はい、大好きです。」. A plain いいえ、好きじゃ ありません is blunt; the usual no is softer: 「いいえ、あまり……。」 or 「ちょっと……。」. Agreeing: 私も 好きです (me too), and for two things at once: テニスも サッカーも 好きです. も replaces が, just as は does. Contrast with でも and は: 肉は 好きです。でも、魚は あまり 好きじゃ ありません. Ask who with だれが: だれが 歌が 上手ですか, and why with どうして, answering with から: 「どうして 日本語が 好きですか。」「アニメが 好きですから。」. When you speak about someone else's likes, start with their name and は: マリアさんは 猫が 好きです."
+explain.ru = "На вопрос «да/нет» отвечают прилагательным, а не голым はい: 「猫が 好きですか。」「はい、好きです。」 или 「はい、大好きです。」. Прямое いいえ、好きじゃ ありません звучит резко; обычное «нет» мягче: 「いいえ、あまり……。」 или 「ちょっと……。」. Согласие: 私も 好きです (я тоже), а про две вещи сразу: テニスも サッカーも 好きです. も заменяет が, так же как は. Противопоставление — でも и は: 肉は 好きです。でも、魚は あまり 好きじゃ ありません. «Кто» — だれが: だれが 歌が 上手ですか, «почему» — どうして, ответ с から: 「どうして 日本語が 好きですか。」「アニメが 好きですから。」. Говоря о чужих вкусах, начинайте с имени и は: マリアさんは 猫が 好きです."
+explain.uk = "На питання «так/ні» відповідають прикметником, а не голим はい: 「猫が 好きですか。」「はい、好きです。」 або 「はい、大好きです。」. Пряме いいえ、好きじゃ ありません звучить різко; звичайне «ні» м'якше: 「いいえ、あまり……。」 або 「ちょっと……。」. Згода: 私も 好きです (я теж), а про дві речі одразу: テニスも サッカーも 好きです. も заміняє が, так само як は. Протиставлення — でも і は: 肉は 好きです。でも、魚は あまり 好きじゃ ありません. «Хто» — だれが: だれが 歌が 上手ですか, «чому» — どうして, відповідь з から: 「どうして 日本語が 好きですか。」「アニメが 好きですから。」. Кажучи про чужі смаки, починайте з імені та は: マリアさんは 猫が 好きです."
+explain.es = "A una pregunta de sí o no se responde con el adjetivo, nunca con un はい suelto: 「猫が 好きですか。」「はい、好きです。」 o 「はい、大好きです。」. Un いいえ、好きじゃ ありません a secas es brusco; el no habitual es más suave: 「いいえ、あまり……。」 o 「ちょっと……。」. Para coincidir: 私も 好きです (a mí también), y para dos cosas a la vez: テニスも サッカーも 好きです. も sustituye a が, igual que は. Para contrastar, でも y は: 肉は 好きです。でも、魚は あまり 好きじゃ ありません. Quién, con だれが: だれが 歌が 上手ですか; por qué, con どうして, y se responde con から: 「どうして 日本語が 好きですか。」「アニメが 好きですから。」. Al hablar de los gustos de otro, empieza con su nombre y は: マリアさんは 猫が 好きです."
+table = { head = ["猫[ねこ]が好[す]きですか。", ""], rows = [
+  ["＋＋", "はい、大[だい]好[す]きです。"],
+  ["＋", "はい、好[す]きです。"],
+  ["−", "いいえ、あまり……。"],
+  ["−", "ちょっと……。"],
+] }
+example = [
+  { ja = "「サッカーが好[す]きですか。」「はい、大[だい]好[す]きです。」", en = "\"Do you like football?\" \"Yes, I love it.\"", ru = "«Вы любите футбол?» — «Да, обожаю».", uk = "«Ви любите футбол?» — «Так, обожнюю».", es = "«¿Te gusta el fútbol?» «Sí, me encanta.»" },
+  { ja = "「私[わたし]はワインが好[す]きです。」「私[わたし]も好[す]きです。」", en = "\"I like wine.\" \"Me too.\"", ru = "«Я люблю вино». — «Я тоже».", uk = "«Я люблю вино». — «Я теж».", es = "«Me gusta el vino.» «A mí también.»" },
+  { ja = "テニスもサッカーも好[す]きです。", en = "I like both tennis and football.", ru = "Я люблю и теннис, и футбол.", uk = "Я люблю і теніс, і футбол.", es = "Me gustan tanto el tenis como el fútbol." },
+  { ja = "肉[にく]は好[す]きです。でも、魚[さかな]はあまり好[す]きじゃありません。", en = "I like meat. But I don't really like fish.", ru = "Мясо я люблю. А вот рыбу не очень.", uk = "М'ясо я люблю. А от рибу не дуже.", es = "La carne me gusta. Pero el pescado, no mucho." },
+  { ja = "クラスでだれが歌[うた]が上[じょう]手[ず]ですか。", en = "Who in the class is a good singer?", ru = "Кто в классе хорошо поёт?", uk = "Хто в класі добре співає?", es = "¿Quién canta bien en la clase?" },
 ]
 
 [[rule]]
@@ -358,6 +417,140 @@ en = "At twelve, the class ends."
 ru = "В двенадцать заканчивается занятие."
 uk = "О дванадцятій закінчується заняття."
 es = "A las doce termina la clase."
+
+[[exercise]]
+kind = "choice"
+ja = "毎[まい]晩[ばん]音[おん]楽[がく]＿聞[き]きます。"
+options = ["を", "が", "は", "に"]
+answer = "を"
+en = "I listen to music every evening."
+ru = "Я каждый вечер слушаю музыку."
+uk = "Я щовечора слухаю музику."
+es = "Escucho música cada noche."
+
+[[exercise]]
+kind = "choice"
+ja = "ワンさんは写[しゃ]真[しん]＿上[じょう]手[ず]です。"
+options = ["を", "が", "で", "に"]
+answer = "が"
+en = "Wang is good at photography."
+ru = "Ван хорошо фотографирует."
+uk = "Ван добре фотографує."
+es = "Wang hace muy buenas fotos."
+
+[[exercise]]
+kind = "choice"
+ja = "私[わたし]は朝[あさ]＿苦[にが]手[て]です。"
+options = ["が", "を", "で"]
+answer = "が"
+en = "I'm not a morning person."
+ru = "Утро — не моё время."
+uk = "Ранок — не мій час."
+es = "Las mañanas no son lo mío."
+
+[[exercise]]
+kind = "choice"
+ja = "好[す]き＿食[た]べ物[もの]は何[なん]ですか。"
+options = ["な", "の", "が", "い"]
+answer = "な"
+en = "What's your favourite food?"
+ru = "Какая у вас любимая еда?"
+uk = "Яка ваша улюблена їжа?"
+es = "¿Cuál es tu comida favorita?"
+
+[[exercise]]
+kind = "reorder"
+parts = ["私[わたし]の", "好[す]きな", "食[た]べ物[もの]は", "魚[さかな]です。"]
+en = "My favourite food is fish."
+ru = "Моя любимая еда — рыба."
+uk = "Моя улюблена їжа — риба."
+es = "Mi comida favorita es el pescado."
+
+[[exercise]]
+kind = "choice"
+ja = "「サッカーが好[す]きですか。」「はい、＿。」"
+options = ["大[だい]好[す]きです", "好[す]きじゃありません", "上[じょう]手[ず]です"]
+answer = "大[だい]好[す]きです"
+en = "\"Do you like football?\" \"Yes, I love it.\""
+ru = "«Вы любите футбол?» — «Да, обожаю»."
+uk = "«Ви любите футбол?» — «Так, обожнюю»."
+es = "«¿Te gusta el fútbol?» «Sí, me encanta.»"
+
+[[exercise]]
+kind = "choice"
+ja = "「ワインが好[す]きですか。」「いいえ、＿……。」"
+options = ["あまり", "よく", "たくさん"]
+answer = "あまり"
+en = "\"Do you like wine?\" \"No, not really…\""
+ru = "«Вы любите вино?» — «Нет, не очень…»"
+uk = "«Ви любите вино?» — «Ні, не дуже…»"
+es = "«¿Te gusta el vino?» «No, no mucho…»"
+
+[[exercise]]
+kind = "choice"
+ja = "「私[わたし]はワインが好[す]きです。」「私[わたし]＿好[す]きです。」"
+options = ["も", "が", "を"]
+answer = "も"
+en = "\"I like wine.\" \"Me too.\""
+ru = "«Я люблю вино». — «Я тоже»."
+uk = "«Я люблю вино». — «Я теж»."
+es = "«Me gusta el vino.» «A mí también.»"
+
+[[exercise]]
+kind = "choice"
+ja = "肉[にく]は好[す]きです。でも、魚[さかな]＿あまり好[す]きじゃありません。"
+options = ["は", "を", "も"]
+answer = "は"
+en = "I like meat. But I don't really like fish."
+ru = "Мясо я люблю. А вот рыбу не очень."
+uk = "М'ясо я люблю. А от рибу не дуже."
+es = "La carne me gusta. Pero el pescado, no mucho."
+
+[[exercise]]
+kind = "choice"
+ja = "クラスで＿が歌[うた]が上[じょう]手[ず]ですか。"
+options = ["だれ", "何[なん]", "どんな"]
+answer = "だれ"
+en = "Who in the class is a good singer?"
+ru = "Кто в классе хорошо поёт?"
+uk = "Хто в класі добре співає?"
+es = "¿Quién canta bien en la clase?"
+
+[[exercise]]
+kind = "reorder"
+parts = ["どうして", "日[に]本[ほん]語[ご]が", "好[す]き", "ですか。"]
+en = "Why do you like Japanese?"
+ru = "Почему вам нравится японский?"
+uk = "Чому вам подобається японська?"
+es = "¿Por qué te gusta el japonés?"
+
+[[exercise]]
+kind = "choice"
+ja = "マリアさんはダンス＿とても上[じょう]手[ず]です。"
+options = ["が", "を", "の"]
+answer = "が"
+en = "Maria is a very good dancer."
+ru = "Мария очень хорошо танцует."
+uk = "Марія дуже добре танцює."
+es = "María baila muy bien."
+
+[[exercise]]
+kind = "reorder"
+parts = ["私[わたし]は", "歌[うた]が", "あまり", "上[じょう]手[ず]じゃありません。"]
+en = "I'm not much of a singer."
+ru = "Я не очень хорошо пою."
+uk = "Я не дуже добре співаю."
+es = "No canto muy bien."
+
+[[exercise]]
+kind = "choice"
+ja = "テニス＿サッカーも好[す]きです。"
+options = ["も", "を", "で"]
+answer = "も"
+en = "I like both tennis and football."
+ru = "Я люблю и теннис, и футбол."
+uk = "Я люблю і теніс, і футбол."
+es = "Me gustan tanto el tenis como el fútbol."
 
 [[note]]
 date = 2026-12-14
