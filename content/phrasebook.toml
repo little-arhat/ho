@@ -3359,6 +3359,168 @@ kind = "tip"
 note = "No tipping. At a ryokan a 心付[こころづ]け (envelope for the attendant) is optional and old-fashioned."
 
 [[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "hear"
+ja = "日本語[にほんご]、話[はな]せますか"
+en = "Do you speak Japanese?"
+ru = "Вы говорите по-японски?"
+uk = "Ви розмовляєте японською?"
+es = "¿Habla japonés?"
+casual = "日本語[にほんご]、話[はな]せる？"
+answers = [
+    { ja = "少[すこ]しだけです", en = "Just a little", ru = "Совсем немного", uk = "Зовсім трохи", es = "Solo un poco" },
+    { ja = "はい、少[すこ]し", en = "Yes, a little", ru = "Да, немного", uk = "Так, трохи", es = "Sí, un poco" },
+    { ja = "すみません、あまり話[はな]せません", en = "Sorry, not really", ru = "Извините, почти нет", uk = "Вибачте, майже ні", es = "Perdone, casi nada" },
+]
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "hear"
+ja = "温泉[おんせん]は初[はじ]めてですか"
+en = "Is this your first time at an onsen?"
+ru = "Вы впервые в онсэне?"
+uk = "Ви вперше в онсені?"
+es = "¿Es la primera vez que va a un onsen?"
+casual = "温泉[おんせん]、初[はじ]めて？"
+answers = [
+    { ja = "はい、初[はじ]めてです", en = "Yes, it's my first time", ru = "Да, впервые", uk = "Так, уперше", es = "Sí, es la primera vez" },
+    { ja = "いいえ、二回目[にかいめ]です", en = "No, it's my second time", ru = "Нет, второй раз", uk = "Ні, вдруге", es = "No, es la segunda vez" },
+]
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "hear"
+ja = "入[はい]り方[かた]、分[わ]かりますか"
+en = "Do you know what to do (how to bathe)?"
+ru = "Знаете, как тут купаться?"
+uk = "Знаєте, як тут купатися?"
+es = "¿Sabe cómo se hace (cómo bañarse)?"
+casual = "入[はい]り方[かた]、分[わ]かる？"
+answers = [
+    { ja = "いいえ、教[おし]えてください", en = "No, please show me", ru = "Нет, подскажите, пожалуйста", uk = "Ні, підкажіть, будь ласка", es = "No, enséñeme, por favor" },
+    { ja = "はい、大丈夫[だいじょうぶ]です", en = "Yes, I'm fine", ru = "Да, всё в порядке", uk = "Так, усе гаразд", es = "Sí, no se preocupe" },
+]
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "say"
+ja = "入[はい]り方[かた]を教[おし]えていただけますか"
+en = "Could you show me what to do?"
+ru = "Не подскажете, как правильно?"
+uk = "Не підкажете, як правильно?"
+es = "¿Me podría explicar cómo se hace?"
+casual = "入[はい]り方[かた]教[おし]えて"
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "hear"
+ja = "まず体[からだ]を洗[あら]ってから入[はい]ってください"
+en = "Wash yourself first, then get in"
+ru = "Сначала помойтесь, потом заходите в воду"
+uk = "Спершу помийтеся, потім заходьте у воду"
+es = "Primero lávese y luego entre"
+casual = "まず体[からだ]洗[あら]ってからね"
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "hear"
+ja = "かけ湯[ゆ]をしてから入[はい]ります"
+en = "You pour hot water over yourself before you get in"
+ru = "Перед тем как зайти, обливаются горячей водой"
+uk = "Перед тим як зайти, обливаються гарячою водою"
+es = "Antes de entrar, uno se echa agua caliente por encima"
+note = "Scoop water from the edge of the bath with a bowl and pour it over your feet first, then your body, so you're used to the heat."
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "hear"
+ja = "タオルはお湯[ゆ]に入[い]れないでください"
+en = "Please don't put your towel in the water"
+ru = "Пожалуйста, не опускайте полотенце в воду"
+uk = "Будь ласка, не опускайте рушник у воду"
+es = "Por favor, no meta la toalla en el agua"
+casual = "タオルはお湯[ゆ]に入[い]れないでね"
+note = "Fold the small towel on your head, or leave it on the edge."
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "hear"
+ja = "髪[かみ]の長[なが]い方[かた]は結[むす]んでください"
+en = "If your hair is long, please tie it up"
+ru = "Длинные волосы, пожалуйста, соберите"
+uk = "Довге волосся, будь ласка, зберіть"
+es = "Si tiene el pelo largo, recójaselo, por favor"
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "say"
+ja = "気持[きも]ちいいですね"
+en = "This feels great, doesn't it?"
+ru = "Как же хорошо, правда?"
+uk = "Як же добре, правда?"
+es = "Qué gusto, ¿verdad?"
+casual = "気持[きも]ちいい～"
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "say"
+ja = "ちょっと熱[あつ]いですね"
+en = "It's a bit hot, isn't it?"
+ru = "Горячевато, да?"
+uk = "Гарячувато, так?"
+es = "Está un poco caliente, ¿no?"
+casual = "ちょっと熱[あつ]い！"
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "hear"
+ja = "のぼせないように気[き]をつけてくださいね"
+en = "Careful not to stay in too long and get light-headed"
+ru = "Смотрите не перегрейтесь"
+uk = "Дивіться не перегрійтеся"
+es = "Cuidado, no se maree por el calor"
+casual = "のぼせないようにね"
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "say"
+ja = "サウナはどこですか"
+en = "Where is the sauna?"
+ru = "Где сауна?"
+uk = "Де сауна?"
+es = "¿Dónde está la sauna?"
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "say"
+ja = "お先[さき]に失礼[しつれい]します"
+en = "Excuse me for leaving before you"
+ru = "Я пойду, всего доброго"
+uk = "Я піду, усього доброго"
+es = "Me voy ya, con permiso"
+casual = "お先[さき]に"
+note = "Said when you leave the bath, or the office, while others stay."
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen"
+kind = "tip"
+note = "Before you step back into the changing room (脱衣所[だついじょ]), wipe yourself down with the small towel so the floor stays dry. Sauna fans go sauna, cold bath (水風呂[みずぶろ]), rest, three rounds; the calm that follows is ととのう."
+
+[[phrase]]
 topic = "food"
 section = "Arriving"
 kind = "hear"
@@ -7213,6 +7375,162 @@ topic = "intro"
 section = "Keeping in touch"
 kind = "tip"
 note = "A light bow with your greeting is enough; no handshake needed unless offered. Exchanging business cards (名刺[めいし]): give and receive with both hands, read it, don't pocket it straight away."
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "say"
+ja = "オランダから来[き]ました"
+en = "I'm from the Netherlands"
+ru = "Я из Нидерландов"
+uk = "Я з Нідерландів"
+es = "Vengo de los Países Bajos"
+casual = "オランダから"
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "hear"
+ja = "オランダのどこですか"
+en = "Where in the Netherlands?"
+ru = "А откуда именно в Нидерландах?"
+uk = "А звідки саме в Нідерландах?"
+es = "¿De qué parte de los Países Bajos?"
+casual = "オランダのどこ？"
+answers = [
+    { ja = "アムステルダムです", en = "Amsterdam", ru = "Из Амстердама", uk = "З Амстердама", es = "De Ámsterdam" },
+    { ja = "ロッテルダムの近[ちか]くです", en = "Near Rotterdam", ru = "Рядом с Роттердамом", uk = "Біля Роттердама", es = "Cerca de Róterdam" },
+]
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "say"
+ja = "アムステルダムに住[す]んでいます"
+en = "I live in Amsterdam"
+ru = "Я живу в Амстердаме"
+uk = "Я живу в Амстердамі"
+es = "Vivo en Ámsterdam"
+casual = "アムステルダムに住[す]んでる"
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "hear"
+ja = "アムステルダムってどんな町[まち]ですか"
+en = "What's Amsterdam like?"
+ru = "А Амстердам — какой он?"
+uk = "А Амстердам — яке це місто?"
+es = "¿Cómo es Ámsterdam?"
+casual = "アムステルダムってどんなとこ？"
+answers = [
+    { ja = "運河[うんが]と自転車[じてんしゃ]の町[まち]です", en = "A city of canals and bikes", ru = "Город каналов и велосипедов", uk = "Місто каналів і велосипедів", es = "Una ciudad de canales y bicis" },
+    { ja = "小[ちい]さいですが、にぎやかです", en = "Small, but lively", ru = "Небольшой, но оживлённый", uk = "Невеликий, але жвавий", es = "Pequeña, pero animada" },
+]
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "say"
+ja = "天気[てんき]はあまりよくないです"
+en = "The weather isn't great"
+ru = "Погода там не очень"
+uk = "Погода там не дуже"
+es = "El tiempo no es muy bueno"
+casual = "天気[てんき]はいまいち"
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "say"
+ja = "〇〇に興味[きょうみ]があります"
+en = "I'm interested in 〇〇"
+ru = "Мне интересно 〇〇, я интересуюсь 〇〇"
+uk = "Мене цікавить 〇〇"
+es = "Me interesa 〇〇"
+casual = "〇〇に興味[きょうみ]ある"
+note = "The thing takes に. Ask back with 何[なに]に興味[きょうみ]がありますか (What are you interested in?)."
+
+[[phrase.examples]]
+ja = "スポーツに興味[きょうみ]があります"
+en = "I'm interested in sports"
+ru = "Я интересуюсь спортом"
+uk = "Я цікавлюся спортом"
+es = "Me interesan los deportes"
+
+[[phrase.examples]]
+ja = "日本[にほん]の文化[ぶんか]に興味[きょうみ]があって、来[き]ました"
+en = "I came because I'm interested in Japanese culture"
+ru = "Я приехал, потому что интересуюсь японской культурой"
+uk = "Я приїхав, бо цікавлюся японською культурою"
+es = "Vine porque me interesa la cultura japonesa"
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "hear"
+ja = "サッカーは好[す]きですか"
+en = "Do you like football?"
+ru = "Вы любите футбол?"
+uk = "Ви любите футбол?"
+es = "¿Te gusta el fútbol?"
+casual = "サッカー好[す]き？"
+answers = [
+    { ja = "はい、大好[だいす]きです", en = "Yes, I love it", ru = "Да, очень", uk = "Так, дуже", es = "Sí, me encanta" },
+    { ja = "あまり見[み]ません", en = "I don't watch it much", ru = "Почти не смотрю", uk = "Майже не дивлюся", es = "No lo veo mucho" },
+]
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "hear"
+ja = "どこのチームのファンですか"
+en = "Which team do you support?"
+ru = "За какую команду вы болеете?"
+uk = "За яку команду ви вболіваєте?"
+es = "¿De qué equipo eres?"
+casual = "どこのファン？"
+answers = [
+    { ja = "〇〇のファンです", en = "I'm a 〇〇 fan", ru = "Я болею за 〇〇", uk = "Я вболіваю за 〇〇", es = "Soy del 〇〇" },
+]
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "say"
+ja = "〇〇には日本人[にほんじん]の選手[せんしゅ]がいますよ"
+en = "〇〇 has a Japanese player, you know"
+ru = "А в 〇〇 играет японец"
+uk = "А в 〇〇 грає японець"
+es = "En el 〇〇 juega un japonés, ¿sabes?"
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "say"
+ja = "いい試合[しあい]でしたね"
+en = "That was a good match"
+ru = "Хороший был матч"
+uk = "Гарний був матч"
+es = "Fue un buen partido"
+casual = "いい試合[しあい]だったね"
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "say"
+ja = "次[つぎ]は私[わたし]がおごります"
+en = "The next one's on me"
+ru = "Следующий за мой счёт"
+uk = "Наступний за мій рахунок"
+es = "La próxima la pago yo"
+casual = "次[つぎ]はおごるよ"
+
+[[phrase]]
+topic = "intro"
+section = "At the bar: home and football"
+kind = "tip"
+note = "Bar small talk often starts with どちらから？ and どうして日本[にほん]に？ A few words about home (bikes, canals, rain) and a football name go a long way. If someone treats you, return it with 次[つぎ]は私[わたし]が."
 
 [[phrase]]
 topic = "anime"
