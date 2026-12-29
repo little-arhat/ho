@@ -55,6 +55,8 @@ OVERRIDES: dict[str, Tag] = {
     "歳[さい]": Tag.NUMBER,
     "分[ふん]": Tag.NUMBER,
     "時[じ]": Tag.NUMBER,  # MeCab has no class for the lone kanji
+    "ととのう": Tag.VERB,  # 整う, the calm after sauna and cold bath; MeCab misreads the kana
+    "時[とき]": Tag.NOUN,  # time, moment (その時); MeCab: a symbol for the lone kanji
     "様[さま]": Tag.NOUN,  # the honorific suffix (お客様); MeCab: a な-adjective
     "どんな": Tag.PRONOUN,  # the ど of こそあど (この・その・あの・どの, こんな…どんな); MeCab: a な-adjective
     "かに": Tag.NOUN,  # crab; MeCab: か + に

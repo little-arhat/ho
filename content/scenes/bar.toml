@@ -1,0 +1,350 @@
+title = { en = "At the bar: where are you from?", ru = "В баре: откуда вы?", uk = "У барі: звідки ви?", es = "En el bar: ¿de dónde eres?" }
+scene = "A small cosy bar in Tokyo at night: a short wooden counter with six stools, a bartender in a white shirt and black waistcoat polishing a glass, shelves of whisky bottles in warm light, a tall young European man with a highball and a Japanese man in a suit chatting at the counter."
+
+[[prose]]
+ja = "土[ど]曜[よう]日[び]|の|夜[よる]|、|ルーカス|さん|は|新[しん]宿[じゅく]|の|小[ちい]さい|バー|へ|行[い]きました=行[い]きます|。|一[ひと]人[り]で|行[い]きました=行[い]きます|。|カウンター|に|は|会[かい]社[しゃ]員[いん]|の|佐[さ]藤[とう]|さん|が|いました=います|。"
+en = "On Saturday night Lucas went to a small bar in Shinjuku. He went alone. At the counter sat Mr. Sato, an office worker."
+ru = "В субботу вечером Лукас пошёл в маленький бар в Синдзюку. Пошёл один. За стойкой сидел Сато-сан, офисный работник."
+uk = "У суботу ввечері Лукас пішов до маленького бару в Сіндзюку. Пішов сам. За стійкою сидів Сато-сан, офісний працівник."
+es = "El sábado por la noche Lucas fue a un bar pequeño de Shinjuku. Fue solo. En la barra estaba el señor Sato, un oficinista."
+
+[[prose]]
+ja = "佐[さ]藤[とう]|さん|は|ルーカス|さん|に|「|どちら|から|来[き]ました=来[き]ます|か|」|と|聞[き]きました=聞[き]きます|。|ルーカス|さん|は|アムステルダム|から|来[き]ました=来[き]ます|。|日[に]本[ほん]|の|文[ぶん]化[か]|に|興[きょう]味[み]|が|あります|。"
+en = "Mr. Sato asked Lucas, \"Where are you from?\" Lucas is from Amsterdam. He's interested in Japanese culture."
+ru = "Сато-сан спросил Лукаса: «Откуда вы?» Лукас из Амстердама. Он интересуется японской культурой."
+uk = "Сато-сан спитав Лукаса: «Звідки ви?» Лукас з Амстердама. Він цікавиться японською культурою."
+es = "El señor Sato le preguntó a Lucas: «¿De dónde eres?». Lucas es de Ámsterdam. Le interesa la cultura japonesa."
+uses = ["どちらから来[き]ましたか", "〇〇に興味[きょうみ]があります"]
+
+[[prose]]
+ja = "二[ふた]人[り]|は|アムステルダム|の|話[はなし]|を|しました=します|。|運[うん]河[が]|と|自[じ]転[てん]車[しゃ]|と|雨[あめ]|の|話[はなし]|です|。|佐[さ]藤[とう]|さん|は|「|いつか|行[い]きたいです=行[い]きます|」|と|言[い]いました=言[い]います|。"
+en = "The two of them talked about Amsterdam: canals, bikes and rain. Mr. Sato said, \"I'd like to go someday.\""
+ru = "Они поговорили об Амстердаме: о каналах, велосипедах и дожде. Сато-сан сказал: «Когда-нибудь хочу съездить»."
+uk = "Вони поговорили про Амстердам: про канали, велосипеди й дощ. Сато-сан сказав: «Колись хочу поїхати»."
+es = "Los dos hablaron de Ámsterdam: de canales, bicis y lluvia. El señor Sato dijo: «Algún día quiero ir»."
+
+[[prose]]
+ja = "最[さい]後[ご]|に|、|佐[さ]藤[とう]|さん|が|ビール|を|おごりました=おごります|。|ルーカス|さん|は|「|次[つぎ]|は|私[わたし]|が|おごります|」|と|言[い]いました=言[い]います|。"
+en = "At the end Mr. Sato bought him a beer. Lucas said, \"The next one's on me.\""
+ru = "Напоследок Сато-сан угостил его пивом. Лукас сказал: «Следующее — за мой счёт»."
+uk = "Наостанок Сато-сан пригостив його пивом. Лукас сказав: «Наступне — за мій рахунок»."
+es = "Al final el señor Sato lo invitó a una cerveza. Lucas dijo: «La próxima la pago yo»."
+uses = ["次[つぎ]は私[わたし]がおごります"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "こんばんは|。|一[ひと]人[り]|です|が|、|大[だい]丈[じょう]夫[ぶ]|です|か|。"
+en = "Good evening. I'm on my own. Is that OK?"
+ru = "Добрый вечер. Я один. Можно?"
+uk = "Добрий вечір. Я сам. Можна?"
+es = "Buenas noches. Vengo solo. ¿Puedo?"
+uses = ["一人[ひとり]ですが、大丈夫[だいじょうぶ]ですか"]
+
+[[dialog]]
+speaker = "マスター"
+ja = "どうぞ|、|こちら|へ|。|何[なに]|に|しますか=します|。"
+en = "Of course, this way. What will you have?"
+ru = "Пожалуйста, сюда. Что будете?"
+uk = "Будь ласка, сюди. Що будете?"
+es = "Claro, por aquí. ¿Qué va a tomar?"
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "ハイボール|を|お願[ねが]いします|。"
+en = "A highball, please."
+ru = "Хайбол, пожалуйста."
+uk = "Хайбол, будь ласка."
+es = "Un highball, por favor."
+uses = ["ハイボールをお願[ねが]いします"]
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "こんばんは|。|日[に]本[ほん]語[ご]|が|お上[じょう]手[ず]=上[じょう]手[ず]|です|ね|。"
+en = "Good evening. Your Japanese is very good."
+ru = "Добрый вечер. Вы хорошо говорите по-японски."
+uk = "Добрий вечір. Ви гарно говорите японською."
+es = "Buenas noches. Habla muy bien japonés."
+uses = ["日本語[にほんご]がお上手[じょうず]ですね"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "いえいえ|、|まだまだ|です|。"
+en = "Oh no, I've got a long way to go."
+ru = "Что вы, мне ещё учиться и учиться."
+uk = "Що ви, мені ще вчитися й вчитися."
+es = "Qué va, aún me queda mucho."
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "どちら|から|来[き]ました=来[き]ます|か|。"
+en = "Where are you from?"
+ru = "Откуда вы?"
+uk = "Звідки ви?"
+es = "¿De dónde es?"
+uses = ["どちらから来[き]ましたか"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "オランダ|から|来[き]ました=来[き]ます|。"
+en = "I'm from the Netherlands."
+ru = "Из Нидерландов."
+uk = "З Нідерландів."
+es = "De los Países Bajos."
+uses = ["オランダから来[き]ました"]
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "オランダ|の|どこ|です|か|。"
+en = "Where in the Netherlands?"
+ru = "А откуда именно?"
+uk = "А звідки саме?"
+es = "¿De qué parte?"
+uses = ["オランダのどこですか"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "アムステルダム|です|。"
+en = "Amsterdam."
+ru = "Из Амстердама."
+uk = "З Амстердама."
+es = "De Ámsterdam."
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "アムステルダム|って|どんな|町[まち]|です|か|。"
+en = "What's Amsterdam like?"
+ru = "А Амстердам — какой он?"
+uk = "А Амстердам — яке це місто?"
+es = "¿Cómo es Ámsterdam?"
+uses = ["アムステルダムってどんな町[まち]ですか"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "運[うん]河[が]|と|自[じ]転[てん]車[しゃ]|の|町[まち]|です|。|自[じ]転[てん]車[しゃ]|は|人[ひと]|より|多[おお]い|です|よ|。"
+en = "It's a city of canals and bikes. There are more bikes than people."
+ru = "Это город каналов и велосипедов. Велосипедов там больше, чем людей."
+uk = "Це місто каналів і велосипедів. Велосипедів там більше, ніж людей."
+es = "Es una ciudad de canales y bicis. Hay más bicis que personas."
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "へえ|！|天[てん]気[き]|は|どう|です|か|。"
+en = "Really! What's the weather like?"
+ru = "Ого! А погода какая?"
+uk = "Ого! А погода яка?"
+es = "¡Vaya! ¿Y qué tiempo hace?"
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "天[てん]気[き]|は|あまり|よくない=いい|です|。|よく|雨[あめ]|が|降[ふ]ります|。"
+en = "The weather isn't great. It rains a lot."
+ru = "Погода не очень. Часто идёт дождь."
+uk = "Погода не дуже. Часто йде дощ."
+es = "El tiempo no es muy bueno. Llueve mucho."
+uses = ["天気[てんき]はあまりよくないです"]
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "どうして|日[に]本[ほん]|に|来[き]た=来[き]ます|ん|です|か|。"
+en = "Why did you come to Japan?"
+ru = "А почему вы приехали в Японию?"
+uk = "А чому ви приїхали до Японії?"
+es = "¿Y por qué viniste a Japón?"
+uses = ["どうして日本[にほん]に来[き]たんですか"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "日[に]本[ほん]|の|文[ぶん]化[か]|に|興[きょう]味[み]|が|あります|から|。|それに|、|日[に]本[ほん]|の|料[りょう]理[り]|が|大[だい]好[す]き|です|。"
+en = "Because I'm interested in Japanese culture. And I love Japanese food."
+ru = "Потому что интересуюсь японской культурой. И ещё обожаю японскую кухню."
+uk = "Бо цікавлюся японською культурою. А ще обожнюю японську кухню."
+es = "Porque me interesa la cultura japonesa. Y me encanta la comida japonesa."
+uses = ["〇〇に興味[きょうみ]があります"]
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "そう|です|か|。|それにしても|、|ルーカス|さん|は|背[せ]|が|高[たか]い|です|ね|。"
+en = "I see. By the way, you're really tall, Lucas."
+ru = "Понятно. Кстати, Лукас, а вы высокий."
+uk = "Зрозуміло. До речі, Лукасе, а ви високий."
+es = "Ya veo. Por cierto, Lucas, eres muy alto."
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "オランダ|人[じん]|は|みんな|高[たか]い|です|よ|。|私[わたし]|は|ふつう|です|。"
+en = "All the Dutch are tall. I'm just average."
+ru = "Голландцы все высокие. Я — средний."
+uk = "Нідерландці всі високі. Я — середній."
+es = "Los neerlandeses somos todos altos. Yo soy normal."
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "はは|。|じゃあ|、|乾[かん]杯[ぱい]|！|この|ビール|は|私[わたし]|が|おごります|。"
+en = "Ha ha. Well then, cheers! This beer's on me."
+ru = "Ха-ха. Ну, за знакомство! Это пиво — за мой счёт."
+uk = "Ха-ха. Ну, за знайомство! Це пиво — за мій рахунок."
+es = "Ja, ja. Bueno, ¡salud! Esta cerveza la pago yo."
+uses = ["乾杯[かんぱい]！"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "ありがとう ございます|。|じゃあ|、|次[つぎ]|は|私[わたし]|が|おごります|。"
+en = "Thank you. Then the next one's on me."
+ru = "Спасибо. Тогда следующее — за мой счёт."
+uk = "Дякую. Тоді наступне — за мій рахунок."
+es = "Gracias. Entonces la próxima la pago yo."
+uses = ["次[つぎ]は私[わたし]がおごります"]
+
+[[new]]
+ja = "ルーカス"
+en = "Lucas (a name)"
+ru = "Лукас (имя)"
+uk = "Лукас (ім'я)"
+es = "Lucas (nombre)"
+
+[[new]]
+ja = "佐[さ]藤[とう]"
+en = "Sato (a surname)"
+ru = "Сато (фамилия)"
+uk = "Сато (прізвище)"
+es = "Sato (apellido)"
+
+[[new]]
+ja = "マスター"
+en = "bar owner, bartender"
+ru = "хозяин бара, бармен"
+uk = "господар бару, бармен"
+es = "dueño del bar, barman"
+
+[[new]]
+ja = "新[しん]宿[じゅく]"
+en = "Shinjuku (a district of Tokyo)"
+ru = "Синдзюку (район Токио)"
+uk = "Сіндзюку (район Токіо)"
+es = "Shinjuku (un barrio de Tokio)"
+
+[[new]]
+ja = "バー"
+en = "bar"
+ru = "бар"
+uk = "бар"
+es = "bar"
+
+[[new]]
+ja = "カウンター"
+en = "counter (at a bar)"
+ru = "стойка"
+uk = "стійка"
+es = "barra"
+
+[[new]]
+ja = "アムステルダム"
+en = "Amsterdam"
+ru = "Амстердам"
+uk = "Амстердам"
+es = "Ámsterdam"
+
+[[new]]
+ja = "オランダ"
+en = "the Netherlands"
+ru = "Нидерланды"
+uk = "Нідерланди"
+es = "Países Bajos"
+
+[[new]]
+ja = "日[に]本[ほん]"
+en = "Japan"
+ru = "Япония"
+uk = "Японія"
+es = "Japón"
+
+[[new]]
+ja = "文[ぶん]化[か]"
+en = "culture"
+ru = "культура"
+uk = "культура"
+es = "cultura"
+
+[[new]]
+ja = "興[きょう]味[み]"
+en = "interest (～に興味があります: be interested in ～)"
+ru = "интерес (～に興味があります — интересоваться ～)"
+uk = "інтерес (～に興味があります — цікавитися ～)"
+es = "interés (～に興味があります: interesarse por ～)"
+
+[[new]]
+ja = "二[ふた]人[り]"
+en = "two people, the two of them"
+ru = "двое, вдвоём"
+uk = "двоє, удвох"
+es = "dos personas, los dos"
+
+[[new]]
+ja = "話[はなし]"
+en = "talk, story (～の話をします: talk about ～)"
+ru = "разговор, рассказ (～の話をします — говорить о ～)"
+uk = "розмова, розповідь (～の話をします — говорити про ～)"
+es = "charla, historia (～の話をします: hablar de ～)"
+
+[[new]]
+ja = "運[うん]河[が]"
+en = "canal"
+ru = "канал"
+uk = "канал"
+es = "canal"
+
+[[new]]
+ja = "雨[あめ]"
+en = "rain"
+ru = "дождь"
+uk = "дощ"
+es = "lluvia"
+
+[[new]]
+ja = "降[ふ]ります"
+en = "fall (rain, snow)"
+ru = "идти (о дожде, снеге)"
+uk = "іти, падати (про дощ, сніг)"
+es = "caer (lluvia, nieve)"
+
+[[new]]
+ja = "言[い]います"
+en = "say"
+ru = "говорить, сказать"
+uk = "казати, сказати"
+es = "decir"
+
+[[new]]
+ja = "最[さい]後[ご]"
+en = "last, at the end"
+ru = "последний, напоследок"
+uk = "останній, наостанок"
+es = "último, al final"
+
+[[new]]
+ja = "おごります"
+en = "treat someone, pay for someone"
+ru = "угощать, платить за кого-то"
+uk = "пригощати, платити за когось"
+es = "invitar, pagar por alguien"
+
+[[new]]
+ja = "一[ひと]人[り]"
+en = "one person, alone"
+ru = "один человек, один"
+uk = "одна людина, сам"
+es = "una persona, solo"
+
+[[new]]
+ja = "ハイボール"
+en = "highball (whisky and soda)"
+ru = "хайбол (виски с содовой)"
+uk = "хайбол (віскі з содовою)"
+es = "highball (whisky con soda)"
+
+[[new]]
+ja = "乾[かん]杯[ぱい]"
+en = "cheers!"
+ru = "за здоровье!, будем!"
+uk = "будьмо!"
+es = "¡salud!"

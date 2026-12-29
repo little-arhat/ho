@@ -1,0 +1,474 @@
+title = { en = "First time at the onsen", ru = "Впервые в онсэне", uk = "Уперше в онсені", es = "La primera vez en un onsen" }
+scene = "An outdoor hot spring bath at a mountain inn in autumn: a rocky pool with steam rising, red maple leaves around it, a roofed washing area with low wooden stools, small wooden buckets and folded white towels on a bench; no people."
+
+[[prose]]
+ja = "土[ど]曜[よう]日[び]|、|アンナ|さん|は|由[ゆ]紀[き]|さん|と|箱[はこ]根[ね]|の|温[おん]泉[せん]|へ|行[い]きました=行[い]きます|。|アンナ|さん|は|温[おん]泉[せん]|が|初[はじ]めて|です|。|由[ゆ]紀[き]|さん|は|サウナ|が|大[だい]好[す]き|です|から|、|先[さき]|に|サウナ|へ|行[い]きました=行[い]きます|。"
+en = "On Saturday Anna went to a hot spring in Hakone with Yuki. It was Anna's first time at an onsen. Yuki loves saunas, so she went to the sauna first."
+ru = "В субботу Анна поехала с Юки на горячие источники в Хаконэ. Для Анны это был первый онсэн. Юки обожает сауну, поэтому сначала пошла туда."
+uk = "У суботу Анна поїхала з Юкі на гарячі джерела в Хаконе. Для Анни це був перший онсен. Юкі обожнює сауну, тому спершу пішла туди."
+es = "El sábado Anna fue con Yuki a unas aguas termales de Hakone. Era la primera vez que Anna iba a un onsen. A Yuki le encanta la sauna, así que fue primero allí."
+
+[[prose]]
+ja = "アンナ|さん|は|一[ひと]人[り]で|お風[ふ]呂[ろ]=風[ふ]呂[ろ]|へ|行[い]きました=行[い]きます|。|でも|、|入[はい]り方[かた]|が|よく|分[わ]かりませんでした=分[わ]かります|。|その|時[とき]|、|隣[となり]|の|おばあさん|が|話[はな]しかけました=話[はな]しかけます|。"
+en = "Anna went into the bath on her own. But she didn't really know what to do. Just then, an old woman next to her spoke to her."
+ru = "Анна пошла в купальню одна. Но она толком не знала, как тут купаются. И тут с ней заговорила бабушка, стоявшая рядом."
+uk = "Анна пішла до купальні сама. Але вона до ладу не знала, як тут купаються. І тут до неї заговорила бабуся, що стояла поруч."
+es = "Anna entró sola en el baño. Pero no sabía muy bien cómo se hacía. Justo entonces le habló una señora mayor que estaba a su lado."
+
+[[prose]]
+ja = "おばあさん|は|入[はい]り方[かた]|を|教[おし]えて=教[おし]えます|くれました|。|まず|体[からだ]|を|洗[あら]います|。|タオル|は|お湯[ゆ]=湯[ゆ]|に|入[い]れません=入[い]れます|。|長[なが]い|髪[かみ]|は|結[むす]びます|。"
+en = "The old woman showed her what to do. First you wash your body. The towel doesn't go in the water. Long hair is tied up."
+ru = "Бабушка объяснила ей, что делать. Сначала моются. Полотенце в воду не кладут. Длинные волосы собирают."
+uk = "Бабуся пояснила їй, що робити. Спершу миються. Рушник у воду не кладуть. Довге волосся збирають."
+es = "La señora le explicó cómo se hace. Primero te lavas el cuerpo. La toalla no se mete en el agua. El pelo largo se recoge."
+
+[[prose]]
+ja = "お湯[ゆ]=湯[ゆ]|は|ちょっと|熱[あつ]かったです=熱[あつ]い|。|でも|、|とても|気[き]持[も]ちよかったです=気[き]持[も]ちいい|。|後[あと]|で|由[ゆ]紀[き]|さん|も|来[き]ました=来[き]ます|。|アンナ|さん|は|「|また|来[き]たいです=来[き]ます|」|と|言[い]いました=言[い]います|。"
+en = "The water was a bit hot. But it felt wonderful. Later Yuki came too. Anna said, \"I want to come again.\""
+ru = "Вода была горячеватой. Но было очень приятно. Потом пришла и Юки. Анна сказала: «Хочу приехать ещё»."
+uk = "Вода була гарячуватою. Але було дуже приємно. Потім прийшла й Юкі. Анна сказала: «Хочу приїхати ще»."
+es = "El agua estaba un poco caliente. Pero sentaba de maravilla. Luego llegó también Yuki. Anna dijo: «Quiero volver»."
+
+[[dialog]]
+speaker = "おばあさん"
+ja = "こんにちは|。|日[に]本[ほん]語[ご]|、|話[はな]せます|か|。"
+en = "Hello. Do you speak Japanese?"
+ru = "Здравствуйте. Вы говорите по-японски?"
+uk = "Добрий день. Ви розмовляєте японською?"
+es = "Hola. ¿Habla japonés?"
+uses = ["日本語[にほんご]、話[はな]せますか"]
+
+[[dialog]]
+speaker = "アンナ"
+ja = "はい|、|少[すこ]し|だけ|です|。"
+en = "Yes, just a little."
+ru = "Да, совсем немного."
+uk = "Так, зовсім трохи."
+es = "Sí, solo un poco."
+
+[[dialog]]
+speaker = "おばあさん"
+ja = "温[おん]泉[せん]|は|初[はじ]めて|です|か|。"
+en = "Is this your first time at an onsen?"
+ru = "Вы впервые в онсэне?"
+uk = "Ви вперше в онсені?"
+es = "¿Es su primera vez en un onsen?"
+uses = ["温泉[おんせん]は初[はじ]めてですか"]
+
+[[dialog]]
+speaker = "アンナ"
+ja = "はい|、|初[はじ]めて|です|。|ちょっと|緊[きん]張[ちょう]して=緊[きん]張[ちょう]します|います|。"
+en = "Yes, it's my first time. I'm a little nervous."
+ru = "Да, впервые. Немного волнуюсь."
+uk = "Так, уперше. Трохи хвилююся."
+es = "Sí, es la primera vez. Estoy un poco nerviosa."
+
+[[dialog]]
+speaker = "おばあさん"
+ja = "入[はい]り方[かた]|、|分[わ]かります|か|。"
+en = "Do you know what to do?"
+ru = "Знаете, как тут купаться?"
+uk = "Знаєте, як тут купатися?"
+es = "¿Sabe cómo se hace?"
+uses = ["入[はい]り方[かた]、分[わ]かりますか"]
+
+[[dialog]]
+speaker = "アンナ"
+ja = "いいえ|。|入[はい]り方[かた]|を|教[おし]えて=教[おし]えます|いただけます|か|。"
+en = "No. Could you show me what to do?"
+ru = "Нет. Не подскажете, как правильно?"
+uk = "Ні. Не підкажете, як правильно?"
+es = "No. ¿Me podría explicar cómo se hace?"
+uses = ["入[はい]り方[かた]を教[おし]えていただけますか"]
+
+[[dialog]]
+speaker = "おばあさん"
+ja = "いい|です|よ|。|まず|体[からだ]|を|洗[あら]って=洗[あら]います|から|入[はい]って=入[はい]ります|ください|。|あそこ|に|シャワー|が|あります|。"
+en = "Of course. Wash yourself first, then get in. The showers are over there."
+ru = "Конечно. Сначала помойтесь, потом заходите в воду. Души вон там."
+uk = "Звісно. Спершу помийтеся, потім заходьте у воду. Душі он там."
+es = "Claro. Primero lávese y luego entre. Las duchas están allí."
+uses = ["まず体[からだ]を洗[あら]ってから入[はい]ってください"]
+
+[[dialog]]
+speaker = "アンナ"
+ja = "シャンプー|も|あります|か|。"
+en = "Is there shampoo too?"
+ru = "А шампунь там тоже есть?"
+uk = "А шампунь там теж є?"
+es = "¿Hay champú también?"
+
+[[dialog]]
+speaker = "おばあさん"
+ja = "ええ|、|あります|よ|。|それから|、|タオル|は|お湯[ゆ]=湯[ゆ]|に|入[い]れないで=入[い]れます|ください|。"
+en = "Yes, there is. And please don't put your towel in the water."
+ru = "Да, есть. И ещё: пожалуйста, не опускайте полотенце в воду."
+uk = "Так, є. І ще: будь ласка, не опускайте рушник у воду."
+es = "Sí, hay. Y, por favor, no meta la toalla en el agua."
+uses = ["タオルはお湯[ゆ]に入[い]れないでください"]
+
+[[dialog]]
+speaker = "アンナ"
+ja = "じゃあ|、|タオル|は|どこ|に|置[お]きます|か|。"
+en = "Then where do I put the towel?"
+ru = "А куда тогда класть полотенце?"
+uk = "А куди тоді класти рушник?"
+es = "¿Y dónde dejo la toalla?"
+
+[[dialog]]
+speaker = "おばあさん"
+ja = "頭[あたま]|の|上[うえ]|です|よ|。|あ|、|髪[かみ]|の|長[なが]い|方[かた]|は|結[むす]んで=結[むす]びます|ください|。"
+en = "On your head. Oh, and if your hair is long, please tie it up."
+ru = "На голову. Ах да, длинные волосы, пожалуйста, соберите."
+uk = "На голову. Ах так, довге волосся, будь ласка, зберіть."
+es = "Encima de la cabeza. Ah, y si tiene el pelo largo, recójaselo, por favor."
+uses = ["髪[かみ]の長[なが]い方[かた]は結[むす]んでください"]
+
+[[dialog]]
+speaker = "アンナ"
+ja = "分[わ]かりました|。|ありがとう ございます|。"
+en = "I see. Thank you very much."
+ru = "Поняла. Большое спасибо."
+uk = "Зрозуміла. Щиро дякую."
+es = "Entendido. Muchas gracias."
+
+[[dialog]]
+speaker = "アンナ"
+ja = "わあ|、|ちょっと|熱[あつ]い|です|ね|。"
+en = "Wow, it's a bit hot, isn't it?"
+ru = "Ох, горячевато, да?"
+uk = "Ох, гарячувато, так?"
+es = "Uf, está un poco caliente, ¿no?"
+uses = ["ちょっと熱[あつ]いですね"]
+
+[[dialog]]
+speaker = "おばあさん"
+ja = "最[さい]初[しょ]|は|ね|。|ゆっくり|入[はい]って=入[はい]ります|ください|。"
+en = "At first, yes. Get in slowly."
+ru = "Сначала да. Заходите потихоньку."
+uk = "Спочатку так. Заходьте потихеньку."
+es = "Al principio, sí. Entre despacio."
+
+[[dialog]]
+speaker = "アンナ"
+ja = "……|本[ほん]当[とう]|だ|。|気[き]持[も]ちいい|です|ね|。"
+en = "…You're right. This feels great."
+ru = "…И правда. Как же хорошо."
+uk = "…І справді. Як же добре."
+es = "…Es verdad. Qué gusto."
+uses = ["気持[きも]ちいいですね"]
+
+[[dialog]]
+speaker = "おばあさん"
+ja = "でしょう|。|でも|、|のぼせないように|気[き]をつけて|ください|ね|。"
+en = "Isn't it? But be careful not to get light-headed."
+ru = "Вот видите. Только смотрите не перегрейтесь."
+uk = "От бачите. Тільки дивіться не перегрійтеся."
+es = "¿Verdad? Pero cuidado, no se maree por el calor."
+uses = ["のぼせないように気[き]をつけてくださいね"]
+
+[[dialog]]
+speaker = "由[ゆ]紀[き]"
+ja = "アンナ|さん|！|サウナ|、|最[さい]高[こう]|でした|よ|。|温[おん]泉[せん]|は|どう|です|か|。"
+en = "Anna! The sauna was amazing. How's the onsen?"
+ru = "Анна! Сауна была просто супер. Как тебе онсэн?"
+uk = "Анно! Сауна була просто супер. Як тобі онсен?"
+es = "¡Anna! La sauna ha sido genial. ¿Qué tal el onsen?"
+
+[[dialog]]
+speaker = "アンナ"
+ja = "とても|いい|です|。|この|方[かた]|が|入[はい]り方[かた]|を|教[おし]えて=教[おし]えます|くださいました|。"
+en = "It's lovely. This lady showed me what to do."
+ru = "Очень хорошо. Вот эта госпожа мне всё объяснила."
+uk = "Дуже добре. Ось ця пані мені все пояснила."
+es = "Muy bien. Esta señora me ha explicado cómo se hace."
+
+[[dialog]]
+speaker = "由[ゆ]紀[き]"
+ja = "そう|です|か|。|ありがとう ございました|。"
+en = "Oh, really? Thank you so much."
+ru = "Правда? Большое вам спасибо."
+uk = "Справді? Щиро вам дякую."
+es = "¿De verdad? Muchísimas gracias."
+
+[[dialog]]
+speaker = "おばあさん"
+ja = "いいえ|。|じゃあ|、|お先[さき]|に|失[しつ]礼[れい]します|。"
+en = "Not at all. Well, I'll be going before you. Enjoy."
+ru = "Не за что. Ну, я пойду, всего доброго."
+uk = "Нема за що. Ну, я піду, усього доброго."
+es = "No hay de qué. Bueno, me voy ya, con permiso."
+uses = ["お先[さき]に失礼[しつれい]します"]
+
+[[new]]
+ja = "アンナ"
+en = "Anna (a name)"
+ru = "Анна (имя)"
+uk = "Анна (ім'я)"
+es = "Anna (nombre)"
+
+[[new]]
+ja = "由[ゆ]紀[き]"
+en = "Yuki (a name)"
+ru = "Юки (имя)"
+uk = "Юкі (ім'я)"
+es = "Yuki (nombre)"
+
+[[new]]
+ja = "おばあさん"
+en = "old woman; grandmother"
+ru = "бабушка, пожилая женщина"
+uk = "бабуся, літня жінка"
+es = "señora mayor; abuela"
+
+[[new]]
+ja = "箱[はこ]根[ね]"
+en = "Hakone (hot-spring town near Mt Fuji)"
+ru = "Хаконэ (курорт с источниками у Фудзи)"
+uk = "Хаконе (курорт із джерелами біля Фудзі)"
+es = "Hakone (pueblo termal cerca del Fuji)"
+
+[[new]]
+ja = "温[おん]泉[せん]"
+en = "hot spring, onsen"
+ru = "горячий источник, онсэн"
+uk = "гаряче джерело, онсен"
+es = "aguas termales, onsen"
+
+[[new]]
+ja = "初[はじ]めて"
+en = "for the first time"
+ru = "впервые"
+uk = "уперше"
+es = "por primera vez"
+
+[[new]]
+ja = "サウナ"
+en = "sauna"
+ru = "сауна"
+uk = "сауна"
+es = "sauna"
+
+[[new]]
+ja = "先[さき]"
+en = "first, ahead"
+ru = "сначала, вперёд"
+uk = "спершу, наперед"
+es = "primero, antes"
+
+[[new]]
+ja = "風[ふ]呂[ろ]"
+en = "bath (お風呂, polite)"
+ru = "ванна, купальня (お風呂 — вежливо)"
+uk = "ванна, купальня (お風呂 — увічливо)"
+es = "baño (お風呂, cortés)"
+
+[[new]]
+ja = "入[はい]り方[かた]"
+en = "how to get in; how to bathe"
+ru = "как заходить; как купаться"
+uk = "як заходити; як купатися"
+es = "cómo entrar; cómo bañarse"
+
+[[new]]
+ja = "時[とき]"
+en = "time, moment (その時: just then)"
+ru = "время, момент (その時 — в тот момент)"
+uk = "час, мить (その時 — у ту мить)"
+es = "momento (その時: en ese momento)"
+
+[[new]]
+ja = "隣[となり]"
+en = "next to, neighbour"
+ru = "соседний, рядом"
+uk = "сусідній, поруч"
+es = "al lado, vecino"
+
+[[new]]
+ja = "話[はな]しかけます"
+en = "speak to, start talking to"
+ru = "заговорить с кем-то"
+uk = "заговорити з кимось"
+es = "dirigirse a alguien, hablarle"
+
+[[new]]
+ja = "体[からだ]"
+en = "body"
+ru = "тело"
+uk = "тіло"
+es = "cuerpo"
+
+[[new]]
+ja = "洗[あら]います"
+en = "wash"
+ru = "мыть"
+uk = "мити"
+es = "lavar"
+
+[[new]]
+ja = "タオル"
+en = "towel"
+ru = "полотенце"
+uk = "рушник"
+es = "toalla"
+
+[[new]]
+ja = "湯[ゆ]"
+en = "hot water (お湯, polite)"
+ru = "горячая вода (お湯 — вежливо)"
+uk = "гаряча вода (お湯 — увічливо)"
+es = "agua caliente (お湯, cortés)"
+
+[[new]]
+ja = "入[い]れます"
+en = "put in"
+ru = "класть внутрь, опускать"
+uk = "класти всередину, опускати"
+es = "meter, poner dentro"
+
+[[new]]
+ja = "長[なが]い"
+en = "long"
+ru = "длинный"
+uk = "довгий"
+es = "largo"
+
+[[new]]
+ja = "髪[かみ]"
+en = "hair"
+ru = "волосы"
+uk = "волосся"
+es = "pelo"
+
+[[new]]
+ja = "結[むす]びます"
+en = "tie (up)"
+ru = "завязывать, собирать"
+uk = "зав'язувати, збирати"
+es = "atar, recoger"
+
+[[new]]
+ja = "気[き]持[も]ちいい"
+en = "feels good, pleasant"
+ru = "приятно, хорошо"
+uk = "приємно, добре"
+es = "agradable, qué gusto"
+
+[[new]]
+ja = "後[あと]"
+en = "after, later (後で: later)"
+ru = "после, потом (後で — позже)"
+uk = "після, потім (後で — пізніше)"
+es = "después (後で: más tarde)"
+
+[[new]]
+ja = "言[い]います"
+en = "say"
+ru = "говорить, сказать"
+uk = "казати, сказати"
+es = "decir"
+
+[[new]]
+ja = "話[はな]せます"
+en = "can speak"
+ru = "уметь говорить"
+uk = "уміти говорити"
+es = "saber hablar, poder hablar"
+
+[[new]]
+ja = "緊[きん]張[ちょう]します"
+en = "be nervous"
+ru = "волноваться, нервничать"
+uk = "хвилюватися, нервуватися"
+es = "ponerse nervioso"
+
+[[new]]
+ja = "入[はい]ります"
+en = "go in, get into (a bath)"
+ru = "входить, заходить (в воду)"
+uk = "входити, заходити (у воду)"
+es = "entrar, meterse (en el baño)"
+
+[[new]]
+ja = "シャワー"
+en = "shower"
+ru = "душ"
+uk = "душ"
+es = "ducha"
+
+[[new]]
+ja = "シャンプー"
+en = "shampoo"
+ru = "шампунь"
+uk = "шампунь"
+es = "champú"
+
+[[new]]
+ja = "置[お]きます"
+en = "put, leave (something)"
+ru = "класть, оставлять"
+uk = "класти, залишати"
+es = "poner, dejar"
+
+[[new]]
+ja = "頭[あたま]"
+en = "head"
+ru = "голова"
+uk = "голова"
+es = "cabeza"
+
+[[new]]
+ja = "上[うえ]"
+en = "on, above"
+ru = "на, сверху"
+uk = "на, зверху"
+es = "encima, sobre"
+
+[[new]]
+ja = "方[かた]"
+en = "person (polite)"
+ru = "человек (вежливо)"
+uk = "людина (увічливо)"
+es = "persona (cortés)"
+
+[[new]]
+ja = "最[さい]初[しょ]"
+en = "first, at first"
+ru = "сначала, вначале"
+uk = "спочатку"
+es = "al principio"
+
+[[new]]
+ja = "本[ほん]当[とう]"
+en = "true, real (本当だ: it's true)"
+ru = "правда (本当だ — и правда)"
+uk = "правда (本当だ — і справді)"
+es = "verdad (本当だ: es verdad)"
+
+[[new]]
+ja = "気[き]をつけて"
+en = "be careful (気をつけてください)"
+ru = "будьте осторожны (気をつけてください)"
+uk = "будьте обережні (気をつけてください)"
+es = "ten cuidado (気をつけてください)"
+
+[[new]]
+ja = "のぼせないように"
+en = "so as not to get light-headed (from the heat)"
+ru = "чтобы не перегреться"
+uk = "щоб не перегрітися"
+es = "para no marearse (por el calor)"
+
+[[new]]
+ja = "最[さい]高[こう]"
+en = "the best, amazing"
+ru = "лучше всех, супер"
+uk = "найкраще, супер"
+es = "lo mejor, genial"
+
+[[new]]
+ja = "お先[さき]"
+en = "before (you) (お先に失礼します: excuse me for leaving first)"
+ru = "раньше (お先に失礼します — я пойду раньше, простите)"
+uk = "раніше (お先に失礼します — я піду раніше, вибачте)"
+es = "antes (お先に失礼します: con permiso, me voy antes)"

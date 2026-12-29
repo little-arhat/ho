@@ -1,0 +1,397 @@
+title = { en = "At the bar: Ajax and the World Cup", ru = "В баре: «Аякс» и чемпионат мира", uk = "У барі: «Аякс» і чемпіонат світу", es = "En el bar: el Ajax y el Mundial" }
+scene = "The same small Tokyo bar on another night: a wall-mounted TV showing a green football pitch with players in red and white, no score graphics, two men at the wooden counter raising beer glasses, a bartender smiling behind the bar, warm light on whisky bottles."
+
+[[prose]]
+ja = "一[いっ]週[しゅう]間[かん]|後[ご]|、|ルーカス|さん|は|また|あの|バー|へ|行[い]きました=行[い]きます|。|佐[さ]藤[とう]|さん|も|いました=います|。|テレビ|で|サッカー|の|試[し]合[あい]|を|して|いました|。"
+en = "A week later Lucas went to that bar again. Mr. Sato was there too. A football match was on TV."
+ru = "Через неделю Лукас снова пошёл в тот бар. Сато-сан тоже был там. По телевизору шёл футбольный матч."
+uk = "Через тиждень Лукас знову пішов до того бару. Сато-сан теж був там. По телевізору йшов футбольний матч."
+es = "Una semana después Lucas volvió a aquel bar. El señor Sato también estaba. En la tele daban un partido de fútbol."
+
+[[prose]]
+ja = "佐[さ]藤[とう]|さん|は|サッカー|が|大[だい]好[す]き|です|。|ルーカス|さん|は|アヤックス|の|ファン|です|。|アヤックス|は|アムステルダム|の|チーム|で|、|日[に]本[ほん]|人[じん]|の|板[いた]倉[くら]|選[せん]手[しゅ]|が|います|。"
+en = "Mr. Sato loves football. Lucas is an Ajax fan. Ajax is Amsterdam's team, and it has a Japanese player, Itakura."
+ru = "Сато-сан обожает футбол. Лукас болеет за «Аякс». «Аякс» — амстердамская команда, и в ней играет японец Итакура."
+uk = "Сато-сан обожнює футбол. Лукас уболіває за «Аякс». «Аякс» — амстердамська команда, і в ній грає японець Ітакура."
+es = "Al señor Sato le encanta el fútbol. Lucas es del Ajax. El Ajax es el equipo de Ámsterdam y en él juega un japonés, Itakura."
+
+[[prose]]
+ja = "二[ふた]人[り]|は|ワールドカップ|の|話[はなし]|も|しました=します|。|日[に]本[ほん]|と|オランダ|の|試[し]合[あい]|は|二[に]対[たい]二[に]|でした|。|二[ふた]人[り]|とも|「|いい|試[し]合[あい]|でした|」|と|言[い]いました=言[い]います|。"
+en = "The two of them also talked about the World Cup. The match between Japan and the Netherlands ended two all. Both of them said, \"It was a good match.\""
+ru = "Ещё они поговорили о чемпионате мира. Матч Япония — Нидерланды закончился 2:2. Оба сказали: «Хороший был матч»."
+uk = "Ще вони поговорили про чемпіонат світу. Матч Японія — Нідерланди закінчився 2:2. Обидва сказали: «Гарний був матч»."
+es = "Los dos hablaron también del Mundial. El partido entre Japón y los Países Bajos acabó dos a dos. Los dos dijeron: «Fue un buen partido»."
+
+[[prose]]
+ja = "この前[まえ]|は|佐[さ]藤[とう]|さん|が|おごりました=おごります|。|それで|、|今日[きょう]|は|ルーカス|さん|が|ビール|を|おごりました=おごります|。"
+en = "Last time Mr. Sato had paid. So today Lucas bought the beers."
+ru = "В прошлый раз угощал Сато-сан. Поэтому сегодня пиво взял Лукас."
+uk = "Минулого разу пригощав Сато-сан. Тому сьогодні пиво взяв Лукас."
+es = "La otra vez había invitado el señor Sato. Así que hoy las cervezas las pagó Lucas."
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "あ|、|ルーカス|さん|！|こんばんは|。"
+en = "Oh, Lucas! Good evening."
+ru = "О, Лукас! Добрый вечер."
+uk = "О, Лукасе! Добрий вечір."
+es = "¡Anda, Lucas! Buenas noches."
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "こんばんは|。|お隣[となり]=隣[となり]|、|よろしい|です|か|。"
+en = "Good evening. May I sit next to you?"
+ru = "Добрый вечер. Можно рядом с вами?"
+uk = "Добрий вечір. Можна поруч із вами?"
+es = "Buenas noches. ¿Puedo sentarme a su lado?"
+uses = ["お隣[となり]、よろしいですか"]
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "どうぞ|。|ルーカス|さん|、|サッカー|は|好[す]き|です|か|。"
+en = "Please. Lucas, do you like football?"
+ru = "Прошу. Лукас, вы любите футбол?"
+uk = "Прошу. Лукасе, ви любите футбол?"
+es = "Adelante. Lucas, ¿te gusta el fútbol?"
+uses = ["サッカーは好[す]きですか"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "はい|、|大[だい]好[す]き|です|。"
+en = "Yes, I love it."
+ru = "Да, очень."
+uk = "Так, дуже."
+es = "Sí, me encanta."
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "どこ|の|チーム|の|ファン|です|か|。"
+en = "Which team do you support?"
+ru = "За какую команду болеете?"
+uk = "За яку команду вболіваєте?"
+es = "¿De qué equipo eres?"
+uses = ["どこのチームのファンですか"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "アヤックス|の|ファン|です|。|アムステルダム|の|チーム|です|。"
+en = "I'm an Ajax fan. It's Amsterdam's team."
+ru = "За «Аякс». Это амстердамская команда."
+uk = "За «Аякс». Це амстердамська команда."
+es = "Soy del Ajax. Es el equipo de Ámsterdam."
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "アヤックス|に|は|日[に]本[ほん]|人[じん]|の|選[せん]手[しゅ]|が|います|よ|。"
+en = "Ajax has a Japanese player, you know."
+ru = "А в «Аяксе» играет японец."
+uk = "А в «Аяксі» грає японець."
+es = "En el Ajax juega un japonés, ¿sabes?"
+uses = ["〇〇には日本人[にほんじん]の選手[せんしゅ]がいますよ"]
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "知[し]って=知[し]ります|います|。|板[いた]倉[くら]|選[せん]手[しゅ]|です|ね|。|ディフェンダー|です|。"
+en = "I know. That's Itakura. He's a defender."
+ru = "Знаю. Это Итакура. Он защитник."
+uk = "Знаю. Це Ітакура. Він захисник."
+es = "Lo sé. Es Itakura. Es defensa."
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "昔[むかし]|、|小[お]野[の]|伸[しん]二[じ]|選[せん]手[しゅ]|は|フェイエノールト|に|いました=います|ね|。"
+en = "Long ago Shinji Ono played for Feyenoord, didn't he?"
+ru = "Когда-то за «Фейеноорд» играл Синдзи Оно, да?"
+uk = "Колись за «Феєнорд» грав Сіндзі Оно, так?"
+es = "Hace años Shinji Ono jugaba en el Feyenoord, ¿no?"
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "ああ|、|フェイエノールト|……|。|アヤックス|の|ファン|と|フェイエノールト|の|ファン|は|仲[なか]|が|悪[わる]い|ん|です|。"
+en = "Ah, Feyenoord… Ajax fans and Feyenoord fans don't get along."
+ru = "А, «Фейеноорд»… Болельщики «Аякса» и «Фейеноорда» друг друга не любят."
+uk = "А, «Феєнорд»… Уболівальники «Аякса» і «Феєнорда» одне одного не люблять."
+es = "Ah, el Feyenoord… Los del Ajax y los del Feyenoord no se llevan bien."
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "はは|、|そう|です|か|。|ワールドカップ|の|日[に]本[ほん]|と|オランダ|の|試[し]合[あい]|、|見[み]ました=見[み]ます|か|。"
+en = "Ha ha, I see. Did you watch the World Cup match, Japan against the Netherlands?"
+ru = "Ха-ха, вот как. А матч Япония — Нидерланды на чемпионате мира смотрели?"
+uk = "Ха-ха, ось як. А матч Японія — Нідерланди на чемпіонаті світу дивилися?"
+es = "Ja, ja, ya veo. ¿Viste el partido del Mundial, Japón contra los Países Bajos?"
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "見[み]ました=見[み]ます|！|二[に]対[たい]二[に]|でした|ね|。"
+en = "I did! It was two all."
+ru = "Смотрел! Было 2:2."
+uk = "Дивився! Було 2:2."
+es = "¡Sí! Acabó dos a dos."
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "いい|試[し]合[あい]|でした|ね|。"
+en = "That was a good match."
+ru = "Хороший был матч."
+uk = "Гарний був матч."
+es = "Fue un buen partido."
+uses = ["いい試合[しあい]でしたね"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "本[ほん]当[とう]|に|。|マスター|、|ビール|を|二[ふた]つ|お願[ねが]いします|。|今日[きょう]|は|私[わたし]|が|おごります|。"
+en = "It really was. Two beers, please. Tonight it's on me."
+ru = "И правда. Два пива, пожалуйста. Сегодня я угощаю."
+uk = "Справді. Два пива, будь ласка. Сьогодні я пригощаю."
+es = "Sí que lo fue. Dos cervezas, por favor. Hoy invito yo."
+
+[[dialog]]
+speaker = "マスター"
+ja = "かしこまりました|。"
+en = "Certainly."
+ru = "Сейчас."
+uk = "Зараз."
+es = "Enseguida."
+uses = ["かしこまりました"]
+
+[[dialog]]
+speaker = "佐[さ]藤[とう]"
+ja = "ありがとう|！|じゃあ|、|アヤックス|に|、|乾[かん]杯[ぱい]|！"
+en = "Thanks! Well then, to Ajax, cheers!"
+ru = "Спасибо! Ну, за «Аякс»!"
+uk = "Дякую! Ну, за «Аякс»!"
+es = "¡Gracias! Bueno, ¡por el Ajax, salud!"
+uses = ["乾杯[かんぱい]！"]
+
+[[new]]
+ja = "一[いっ]週[しゅう]間[かん]"
+en = "one week"
+ru = "одна неделя"
+uk = "один тиждень"
+es = "una semana"
+
+[[new]]
+ja = "後[ご]"
+en = "after, later (一週間後: a week later)"
+ru = "спустя (一週間後 — через неделю)"
+uk = "згодом (一週間後 — через тиждень)"
+es = "después (一週間後: una semana después)"
+
+[[new]]
+ja = "ルーカス"
+en = "Lucas (a name)"
+ru = "Лукас (имя)"
+uk = "Лукас (ім'я)"
+es = "Lucas (nombre)"
+
+[[new]]
+ja = "佐[さ]藤[とう]"
+en = "Sato (a surname)"
+ru = "Сато (фамилия)"
+uk = "Сато (прізвище)"
+es = "Sato (apellido)"
+
+[[new]]
+ja = "マスター"
+en = "bar owner, bartender"
+ru = "хозяин бара, бармен"
+uk = "господар бару, бармен"
+es = "dueño del bar, barman"
+
+[[new]]
+ja = "バー"
+en = "bar"
+ru = "бар"
+uk = "бар"
+es = "bar"
+
+[[new]]
+ja = "試[し]合[あい]"
+en = "match, game"
+ru = "матч, игра"
+uk = "матч, гра"
+es = "partido"
+
+[[new]]
+ja = "アヤックス"
+en = "Ajax (Amsterdam football club)"
+ru = "«Аякс» (футбольный клуб Амстердама)"
+uk = "«Аякс» (футбольний клуб Амстердама)"
+es = "Ajax (club de fútbol de Ámsterdam)"
+
+[[new]]
+ja = "ファン"
+en = "fan"
+ru = "болельщик, фанат"
+uk = "уболівальник, фанат"
+es = "aficionado, fan"
+
+[[new]]
+ja = "アムステルダム"
+en = "Amsterdam"
+ru = "Амстердам"
+uk = "Амстердам"
+es = "Ámsterdam"
+
+[[new]]
+ja = "チーム"
+en = "team"
+ru = "команда"
+uk = "команда"
+es = "equipo"
+
+[[new]]
+ja = "日[に]本[ほん]"
+en = "Japan"
+ru = "Япония"
+uk = "Японія"
+es = "Japón"
+
+[[new]]
+ja = "板[いた]倉[くら]"
+en = "Itakura (Ko Itakura, Japan's centre-back at Ajax)"
+ru = "Итакура (Ко Итакура, японский защитник «Аякса»)"
+uk = "Ітакура (Ко Ітакура, японський захисник «Аякса»)"
+es = "Itakura (Ko Itakura, defensa japonés del Ajax)"
+
+[[new]]
+ja = "選[せん]手[しゅ]"
+en = "player, athlete (after a name: like 'Mr.')"
+ru = "спортсмен, игрок (после имени — как «господин»)"
+uk = "спортсмен, гравець (після імені — як «пан»)"
+es = "jugador, deportista (tras un nombre, como «señor»)"
+
+[[new]]
+ja = "二[ふた]人[り]"
+en = "two people, the two of them"
+ru = "двое, вдвоём"
+uk = "двоє, удвох"
+es = "dos personas, los dos"
+
+[[new]]
+ja = "ワールドカップ"
+en = "the World Cup"
+ru = "чемпионат мира"
+uk = "чемпіонат світу"
+es = "el Mundial"
+
+[[new]]
+ja = "話[はなし]"
+en = "talk (～の話をします: talk about ～)"
+ru = "разговор (～の話をします — говорить о ～)"
+uk = "розмова (～の話をします — говорити про ～)"
+es = "charla (～の話をします: hablar de ～)"
+
+[[new]]
+ja = "オランダ"
+en = "the Netherlands"
+ru = "Нидерланды"
+uk = "Нідерланди"
+es = "Países Bajos"
+
+[[new]]
+ja = "二[に]対[たい]二[に]"
+en = "two all, 2–2"
+ru = "два — два, 2:2"
+uk = "два — два, 2:2"
+es = "dos a dos, 2-2"
+
+[[new]]
+ja = "言[い]います"
+en = "say"
+ru = "говорить, сказать"
+uk = "казати, сказати"
+es = "decir"
+
+[[new]]
+ja = "おごります"
+en = "treat someone, pay for someone"
+ru = "угощать, платить за кого-то"
+uk = "пригощати, платити за когось"
+es = "invitar, pagar por alguien"
+
+[[new]]
+ja = "隣[となり]"
+en = "next to (お隣: the seat next to you, polite)"
+ru = "рядом (お隣 — место рядом, вежливо)"
+uk = "поруч (お隣 — місце поруч, увічливо)"
+es = "al lado (お隣: el sitio de al lado, cortés)"
+
+[[new]]
+ja = "知[し]ります"
+en = "get to know (知っています: know)"
+ru = "узнавать (知っています — знать)"
+uk = "дізнаватися (知っています — знати)"
+es = "conocer, enterarse (知っています: saber)"
+
+[[new]]
+ja = "ディフェンダー"
+en = "defender"
+ru = "защитник"
+uk = "захисник"
+es = "defensa"
+
+[[new]]
+ja = "昔[むかし]"
+en = "long ago, in the old days"
+ru = "давно, когда-то"
+uk = "давно, колись"
+es = "hace tiempo, antes"
+
+[[new]]
+ja = "小[お]野[の]"
+en = "Ono (Shinji Ono, played for Feyenoord 2001–2006)"
+ru = "Оно (Синдзи Оно, играл за «Фейеноорд» в 2001–2006)"
+uk = "Оно (Сіндзі Оно, грав за «Феєнорд» у 2001–2006)"
+es = "Ono (Shinji Ono, jugó en el Feyenoord de 2001 a 2006)"
+
+[[new]]
+ja = "伸[しん]二[じ]"
+en = "Shinji (a given name)"
+ru = "Синдзи (имя)"
+uk = "Сіндзі (ім'я)"
+es = "Shinji (nombre)"
+
+[[new]]
+ja = "フェイエノールト"
+en = "Feyenoord (Rotterdam football club)"
+ru = "«Фейеноорд» (футбольный клуб Роттердама)"
+uk = "«Феєнорд» (футбольний клуб Роттердама)"
+es = "Feyenoord (club de fútbol de Róterdam)"
+
+[[new]]
+ja = "仲[なか]"
+en = "relations (仲が悪い: don't get along)"
+ru = "отношения (仲が悪い — не ладят)"
+uk = "стосунки (仲が悪い — не ладнають)"
+es = "relación (仲が悪い: llevarse mal)"
+
+
+[[new]]
+ja = "本[ほん]当[とう]"
+en = "true (本当に: really)"
+ru = "правда (本当に — действительно)"
+uk = "правда (本当に — справді)"
+es = "verdad (本当に: de verdad)"
+
+[[new]]
+ja = "乾[かん]杯[ぱい]"
+en = "cheers!"
+ru = "за здоровье!, будем!"
+uk = "будьмо!"
+es = "¡salud!"
+
+[[new]]
+ja = "この前[まえ]"
+en = "the other day, last time"
+ru = "на днях, в прошлый раз"
+uk = "нещодавно, минулого разу"
+es = "el otro día, la otra vez"
+
+[[new]]
+ja = "二[ふた]つ"
+en = "two (things)"
+ru = "две штуки"
+uk = "дві штуки"
+es = "dos (cosas)"
