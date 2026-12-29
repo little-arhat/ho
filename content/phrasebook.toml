@@ -3664,6 +3664,125 @@ note = "Phone booking. They'll ask お名前[なまえ]とお電話番号[でん
 
 [[phrase]]
 topic = "food"
+section = "Arriving"
+kind = "hear"
+ja = "お一人様[ひとりさま]ですか"
+en = "Just one person?"
+ru = "Вы один?"
+uk = "Ви сам?"
+es = "¿Es usted solo?"
+answers = [
+    { ja = "はい、一人[ひとり]です", en = "Yes, just me", ru = "Да, один", uk = "Так, сам", es = "Sí, solo yo" },
+    { ja = "いいえ、後[あと]からもう一人[ひとり]来[き]ます", en = "No, one more is coming later", ru = "Нет, позже придёт ещё один", uk = "Ні, пізніше прийде ще одна людина", es = "No, luego viene otra persona" },
+]
+
+[[phrase]]
+topic = "food"
+section = "Arriving"
+kind = "say"
+ja = "二人[ふたり]ですが、空[あ]いていますか"
+en = "Two of us. Do you have a table?"
+ru = "Нас двое. Есть свободные места?"
+uk = "Нас двоє. Є вільні місця?"
+es = "Somos dos. ¿Hay sitio?"
+casual = "二人[ふたり]、空[あ]いてる？"
+note = "Say it as you walk in; showing two fingers helps."
+
+[[phrase]]
+topic = "food"
+section = "Arriving"
+kind = "hear"
+ja = "テーブル席[せき]とカウンター席[せき]、どちらがよろしいですか"
+en = "Table or counter?"
+ru = "Вам за столик или за стойку?"
+uk = "Вам за столик чи за стійку?"
+es = "¿Mesa o barra?"
+answers = [
+    { ja = "カウンターでお願[ねが]いします", en = "The counter, please", ru = "За стойку, пожалуйста", uk = "За стійку, будь ласка", es = "En la barra, por favor" },
+    { ja = "テーブルでお願[ねが]いします", en = "A table, please", ru = "За столик, пожалуйста", uk = "За столик, будь ласка", es = "Una mesa, por favor" },
+    { ja = "どちらでもいいです", en = "Either is fine", ru = "Всё равно", uk = "Байдуже", es = "Me da igual" },
+]
+
+[[phrase]]
+topic = "food"
+section = "Arriving"
+kind = "say"
+ja = "カウンター席[せき]がいいです"
+en = "I'd like a counter seat"
+ru = "Я бы сел за стойку"
+uk = "Я б сів за стійку"
+es = "Prefiero la barra"
+note = "At sushi, ramen and yakitori places the counter is the best seat: you watch the cooking and can order from the chef."
+
+[[phrase]]
+topic = "food"
+section = "Arriving"
+kind = "say"
+ja = "テーブル席[せき]はありますか"
+en = "Do you have a table?"
+ru = "Есть столик?"
+uk = "Є столик?"
+es = "¿Tienen mesa?"
+
+[[phrase]]
+topic = "food"
+section = "Arriving"
+kind = "hear"
+ja = "相席[あいせき]でもよろしいですか"
+en = "Would you mind sharing a table?"
+ru = "Вы не против сесть за общий столик?"
+uk = "Ви не проти сісти за спільний столик?"
+es = "¿Le importa compartir mesa?"
+answers = [
+    { ja = "はい、大丈夫[だいじょうぶ]です", en = "Sure, that's fine", ru = "Да, конечно", uk = "Так, звісно", es = "Sí, no hay problema" },
+    { ja = "じゃあ、待[ま]ちます", en = "Then I'll wait", ru = "Тогда я подожду", uk = "Тоді я зачекаю", es = "Entonces espero" },
+]
+
+[[phrase]]
+topic = "food"
+section = "Arriving"
+kind = "hear"
+ja = "30分[ぷん]ほどお待[ま]ちいただきますが、よろしいですか"
+en = "It'll be about a 30-minute wait. Is that OK?"
+ru = "Придётся подождать минут тридцать. Вас устроит?"
+uk = "Доведеться почекати хвилин тридцять. Вам підходить?"
+es = "Hay que esperar unos 30 minutos. ¿Le va bien?"
+answers = [
+    { ja = "はい、待[ま]ちます", en = "Yes, I'll wait", ru = "Да, подожду", uk = "Так, зачекаю", es = "Sí, espero" },
+    { ja = "じゃあ、また来[き]ます", en = "Then I'll come back another time", ru = "Тогда зайду в другой раз", uk = "Тоді зайду іншим разом", es = "Entonces vuelvo otro día" },
+]
+
+[[phrase]]
+topic = "food"
+section = "Arriving"
+kind = "say"
+ja = "個室[こしつ]はありますか"
+en = "Do you have a private room?"
+ru = "Есть отдельный кабинет?"
+uk = "Є окрема кімната?"
+es = "¿Tienen un reservado?"
+
+[[phrase]]
+topic = "food"
+section = "Arriving"
+kind = "hear"
+ja = "お席[せき]は2時間[じかん]制[せい]となっております"
+en = "Tables are for two hours"
+ru = "Столик даётся на два часа"
+uk = "Столик дається на дві години"
+es = "La mesa es para dos horas"
+answers = [
+    { ja = "わかりました", en = "OK", ru = "Хорошо", uk = "Добре", es = "De acuerdo" },
+]
+
+[[phrase]]
+topic = "food"
+section = "Arriving"
+kind = "tip"
+note = "No reservation is normal for one or two people. Busy places keep a list by the door: write your name and the number in your group, then wait to be called. Small places often have only counter seats, which suit one or two."
+
+[[phrase]]
+topic = "food"
 section = "Calling staff & menu"
 kind = "say"
 ja = "すみません！"
@@ -4065,6 +4184,140 @@ en = "It's hot, be careful"
 ru = "Осторожно, горячо"
 uk = "Обережно, гаряче"
 es = "Está caliente, cuidado"
+
+[[phrase]]
+topic = "food"
+section = "Ordering · several ways"
+kind = "say"
+ja = "まだ決[き]まっていません"
+en = "We haven't decided yet"
+ru = "Мы ещё не выбрали"
+uk = "Ми ще не вибрали"
+es = "Aún no lo hemos decidido"
+casual = "まだ決[き]まってない"
+
+[[phrase]]
+topic = "food"
+section = "Ordering · several ways"
+kind = "say"
+ja = "二人[ふたり]で分[わ]けて食[た]べます"
+en = "We'll share it between the two of us"
+ru = "Мы разделим на двоих"
+uk = "Ми поділимо на двох"
+es = "Lo compartimos entre los dos"
+
+[[phrase]]
+topic = "food"
+section = "Ordering · several ways"
+kind = "say"
+ja = "一人前[いちにんまえ]でも注文[ちゅうもん]できますか"
+en = "Can I order a single portion?"
+ru = "Можно заказать одну порцию?"
+uk = "Можна замовити одну порцію?"
+es = "¿Puedo pedir una sola ración?"
+note = "Hot pots and some set dishes are often for two or more (2人前[ふたりまえ]から)."
+
+[[phrase]]
+topic = "food"
+section = "Ordering · several ways"
+kind = "say"
+ja = "〇〇を追加[ついか]でお願[ねが]いします"
+en = "Could we add 〇〇 to the order?"
+ru = "Добавьте, пожалуйста, 〇〇"
+uk = "Додайте, будь ласка, 〇〇"
+es = "Añada 〇〇, por favor"
+
+[[phrase]]
+topic = "food"
+section = "Drinks"
+kind = "say"
+ja = "飲[の]み物[もの]のメニューはありますか"
+en = "Do you have a drinks menu?"
+ru = "Есть меню напитков?"
+uk = "Є меню напоїв?"
+es = "¿Tienen carta de bebidas?"
+casual = "ドリンクメニューある？"
+
+[[phrase]]
+topic = "food"
+section = "Drinks"
+kind = "say"
+ja = "ビールは何[なに]がありますか"
+en = "What beers do you have?"
+ru = "Какое у вас есть пиво?"
+uk = "Яке у вас є пиво?"
+es = "¿Qué cervezas tienen?"
+
+[[phrase]]
+topic = "food"
+section = "Drinks"
+kind = "hear"
+ja = "瓶[びん]と生[なま]、どちらにしますか"
+en = "Bottled or draught?"
+ru = "Бутылочное или разливное?"
+uk = "Пляшкове чи розливне?"
+es = "¿De botella o de barril?"
+answers = [
+    { ja = "生[なま]でお願[ねが]いします", en = "Draught, please", ru = "Разливное, пожалуйста", uk = "Розливне, будь ласка", es = "De barril, por favor" },
+    { ja = "瓶[びん]でお願[ねが]いします", en = "A bottle, please", ru = "Бутылку, пожалуйста", uk = "Пляшку, будь ласка", es = "Una botella, por favor" },
+]
+
+[[phrase]]
+topic = "food"
+section = "Drinks"
+kind = "say"
+ja = "中[ちゅう]ジョッキでお願[ねが]いします"
+en = "A medium mug, please"
+ru = "Среднюю кружку, пожалуйста"
+uk = "Середній кухоль, будь ласка"
+es = "Una jarra mediana, por favor"
+note = "Draught beer comes in 小[しょう] / 中[ちゅう] / 大[だい] ジョッキ; 中 is the usual one."
+
+[[phrase]]
+topic = "food"
+section = "Drinks"
+kind = "say"
+ja = "グラスワインはありますか"
+en = "Do you have wine by the glass?"
+ru = "Есть вино по бокалам?"
+uk = "Є вино на келихи?"
+es = "¿Tienen vino por copas?"
+answers = [
+    { ja = "赤[あか]と白[しろ]があります", en = "We have red and white", ru = "Есть красное и белое", uk = "Є червоне й біле", es = "Hay tinto y blanco" },
+]
+
+[[phrase]]
+topic = "food"
+section = "Drinks"
+kind = "say"
+ja = "ソフトドリンクは何[なに]がありますか"
+en = "What soft drinks do you have?"
+ru = "Какие есть безалкогольные напитки?"
+uk = "Які є безалкогольні напої?"
+es = "¿Qué refrescos tienen?"
+answers = [
+    { ja = "ウーロン茶[ちゃ]とオレンジジュースとコーラがあります", en = "Oolong tea, orange juice and cola", ru = "Улун, апельсиновый сок и кола", uk = "Улун, апельсиновий сік і кола", es = "Té oolong, zumo de naranja y cola" },
+]
+
+[[phrase]]
+topic = "food"
+section = "Drinks"
+kind = "say"
+ja = "お茶[ちゃ]をいただけますか"
+en = "Could I have some tea?"
+ru = "Можно чаю?"
+uk = "Можна чаю?"
+es = "¿Me trae un té?"
+
+[[phrase]]
+topic = "food"
+section = "Drinks"
+kind = "say"
+ja = "飲[の]み物[もの]は後[あと]でお願[ねが]いします"
+en = "We'll order drinks later"
+ru = "Напитки закажем позже"
+uk = "Напої замовимо пізніше"
+es = "Las bebidas, luego"
 
 [[phrase]]
 topic = "food"
@@ -4755,6 +5008,56 @@ ru = "Можно здесь немного поработать?"
 uk = "Можна тут трохи попрацювати?"
 es = "¿Puedo trabajar aquí un rato?"
 casual = "ここで作業[さぎょう]していい？"
+
+[[phrase]]
+topic = "food"
+section = "When something's wrong"
+kind = "say"
+ja = "注文[ちゅうもん]したものがまだ来[き]ていません"
+en = "Something we ordered hasn't come yet"
+ru = "Наш заказ ещё не принесли"
+uk = "Наше замовлення ще не принесли"
+es = "Aún no ha llegado lo que pedimos"
+
+[[phrase]]
+topic = "food"
+section = "When something's wrong"
+kind = "say"
+ja = "これは頼[たの]んでいません"
+en = "We didn't order this"
+ru = "Мы это не заказывали"
+uk = "Ми цього не замовляли"
+es = "Esto no lo hemos pedido"
+
+[[phrase]]
+topic = "food"
+section = "When something's wrong"
+kind = "say"
+ja = "注文[ちゅうもん]を変[か]えてもいいですか"
+en = "Can I change my order?"
+ru = "Можно поменять заказ?"
+uk = "Можна змінити замовлення?"
+es = "¿Puedo cambiar el pedido?"
+
+[[phrase]]
+topic = "food"
+section = "When something's wrong"
+kind = "say"
+ja = "お箸[はし]をもう一膳[いちぜん]いただけますか"
+en = "Could I have another pair of chopsticks?"
+ru = "Можно ещё одну пару палочек?"
+uk = "Можна ще одну пару паличок?"
+es = "¿Me trae otro par de palillos?"
+
+[[phrase]]
+topic = "food"
+section = "When something's wrong"
+kind = "hear"
+ja = "大変[たいへん]お待[ま]たせしました"
+en = "Sorry for the long wait"
+ru = "Простите, что так долго"
+uk = "Вибачте, що так довго"
+es = "Perdone la larga espera"
 
 [[phrase]]
 topic = "food"
