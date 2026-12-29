@@ -275,6 +275,7 @@ html:not([data-langs*=" "]) div.prose::before { content: none; }
 .rule-table { border-collapse: collapse; font-size: 15px; margin: 6px 0 10px; }
 .rule-table th, .rule-table td { border: 1px solid var(--line); padding: 4px 10px; text-align: left; vertical-align: top; }
 .rule-table th { background: var(--accent-soft); font-weight: 600; }
+.rule-table .rt-mean { font: 400 14px var(--f-body); color: var(--muted); vertical-align: middle; }
 .examples { display: grid; gap: 8px; margin-top: 6px; }
 .ex-line { border-left: 2px solid var(--say); padding-left: 10px; }
 .ex-ja { font: 500 18px/1.9 var(--f-jp); }

@@ -38,8 +38,8 @@
     <div class="explain">{{ prose(r.explain) }}</div>
     {% if r.table %}
     <div class="tw"><table class="rule-table" lang="ja">
-      <thead><tr>{% for h in r.table.head %}<th>{{ h | ruby }}</th>{% endfor %}</tr></thead>
-      <tbody>{% for row in r.table.rows %}<tr>{% for c in row %}<td>{{ c | ruby }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+      <thead><tr>{% for h in r.table.head %}<th>{{ h | ruby }}</th>{% endfor %}{% if r.table.meaning %}<th></th>{% endif %}</tr></thead>
+      <tbody>{% for row in r.table.rows %}<tr>{% for c in row %}<td>{{ c | ruby }}</td>{% endfor %}{% if r.table.meaning %}<td class="rt-mean">{{ tr(r.table.meaning[loop.index0]) }}</td>{% endif %}</tr>{% endfor %}</tbody>
     </table></div>
     {% endif %}
     {% if r.examples %}<div class="examples">{% for x in r.examples %}{{ line(x) }}{% endfor %}</div>{% endif %}

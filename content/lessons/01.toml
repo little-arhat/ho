@@ -41,10 +41,10 @@ pattern = [
   { slot = "thing", en = "statement", ru = "утверждение", uk = "твердження", es = "afirmación" },
   { ja = "か" },
 ]
-explain.en = "Add か at the end of a sentence to make it a question. Word order does not change, and there is no question mark in careful writing. Answer with はい、そうです (yes) or いいえ、… じゃ ありません (no). A question word (だれ, なんさい) goes where the answer would stand."
-explain.ru = "Добавьте か в конце предложения — и это вопрос. Порядок слов не меняется. Ответ: はい、そうです (да) или いいえ、… じゃ ありません (нет). Вопросительное слово (だれ, なんさい) ставится туда, где будет ответ."
-explain.uk = "Додайте か у кінці речення — і це питання. Порядок слів не змінюється. Відповідь: はい、そうです (так) або いいえ、… じゃ ありません (ні). Питальне слово (だれ, なんさい) стоїть там, де буде відповідь."
-explain.es = "Añade か al final de la frase para hacer una pregunta. El orden de las palabras no cambia y, en la escritura cuidada, no se pone signo de interrogación. Responde con はい、そうです (sí) o いいえ、… じゃ ありません (no). La palabra interrogativa (だれ, なんさい) va donde iría la respuesta."
+explain.en = "Add か at the end of a sentence to make it a question. Word order does not change, and there is no question mark in careful writing.\n\nAnswer with はい、そうです (yes) or いいえ、… じゃ ありません (no). A question word (だれ, なんさい) goes where the answer would stand."
+explain.ru = "Добавьте か в конце предложения — и это вопрос. Порядок слов не меняется.\n\nОтвет: はい、そうです (да) или いいえ、… じゃ ありません (нет). Вопросительное слово (だれ, なんさい) ставится туда, где будет ответ."
+explain.uk = "Додайте か у кінці речення — і це питання. Порядок слів не змінюється.\n\nВідповідь: はい、そうです (так) або いいえ、… じゃ ありません (ні). Питальне слово (だれ, なんさい) стоїть там, де буде відповідь."
+explain.es = "Añade か al final de la frase para hacer una pregunta. El orden de las palabras no cambia y, en la escritura cuidada, no se pone signo de interrogación.\n\nResponde con はい、そうです (sí) o いいえ、… じゃ ありません (no). La palabra interrogativa (だれ, なんさい) va donde iría la respuesta."
 example = [
   { ja = "ミラーさんは会[かい]社[しゃ]員[いん]ですか。", en = "Is Mr. Miller a company employee?", ru = "Миллер-сан служащий компании?", uk = "Міллер-сан працівник компанії?", es = "¿El señor Miller es empleado de una empresa?" },
   { ja = "はい、そうです。", en = "Yes, he is.", ru = "Да, это так.", uk = "Так, це так.", es = "Sí, lo es." },
@@ -114,10 +114,10 @@ example = [
 
 [[rule]]
 title = { en = "Numbers", ru = "Числа", uk = "Числа", es = "Números" }
-explain.en = "Japanese counts in units of ten thousand (万), not thousands: 10,000 = いちまん, 100,000 = じゅうまん, 1,000,000 = ひゃくまん. 4 is usually よん and 9 usually きゅう (し and く sound like death and suffering). 7 is なな or しち. Sound changes: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3,000 さんぜん, 8,000 はっせん. Zero is ゼロ or れい; in phone numbers often まる."
-explain.ru = "Японцы считают десятками тысяч (万), а не тысячами: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん. 4 обычно よん, 9 обычно きゅう (し и く звучат как «смерть» и «страдание»). 7 — なな или しち. Изменения звука: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. Ноль — ゼロ или れい; в номерах телефонов часто まる."
-explain.uk = "Японці рахують десятками тисяч (万), а не тисячами: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん. 4 зазвичай よん, 9 зазвичай きゅう (し і く звучать як «смерть» і «страждання»). 7 — なな або しち. Зміни звуку: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. Нуль — ゼロ або れい; у номерах телефонів часто まる."
-explain.es = "El japonés cuenta en unidades de diez mil (万), no de mil: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん. El 4 suele ser よん y el 9 suele ser きゅう (し y く suenan como «muerte» y «sufrimiento»). El 7 es なな o しち. Cambios de sonido: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. El cero es ゼロ o れい; en los números de teléfono, a menudo まる."
+explain.en = "Japanese counts in units of ten thousand (万), not thousands: 10,000 = いちまん, 100,000 = じゅうまん, 1,000,000 = ひゃくまん.\n\n4 is usually よん and 9 usually きゅう (し and く sound like death and suffering). 7 is なな or しち.\n\nSound changes: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3,000 さんぜん, 8,000 はっせん. Zero is ゼロ or れい; in phone numbers often まる."
+explain.ru = "Японцы считают десятками тысяч (万), а не тысячами: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん.\n\n4 обычно よん, 9 обычно きゅう (し и く звучат как «смерть» и «страдание»). 7 — なな или しち.\n\nИзменения звука: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. Ноль — ゼロ или れい; в номерах телефонов часто まる."
+explain.uk = "Японці рахують десятками тисяч (万), а не тисячами: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん.\n\n4 зазвичай よん, 9 зазвичай きゅう (し і く звучать як «смерть» і «страждання»). 7 — なな або しち.\n\nЗміни звуку: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. Нуль — ゼロ або れい; у номерах телефонів часто まる."
+explain.es = "El japonés cuenta en unidades de diez mil (万), no de mil: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん.\n\nEl 4 suele ser よん y el 9 suele ser きゅう (し y く suenan como «muerte» y «sufrimiento»). El 7 es なな o しち.\n\nCambios de sonido: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. El cero es ゼロ o れい; en los números de teléfono, a menudo まる."
 table = { head = ["", "", "", ""], rows = [
   ["1 いち", "11 じゅういち", "100 ひゃく", "1,000 せん"],
   ["2 に", "12 じゅうに", "200 にひゃく", "2,000 にせん"],

@@ -34,6 +34,7 @@ class Part:
 class Table:
     head: tuple[str, ...]
     rows: tuple[tuple[str, ...], ...]
+    meaning: tuple[Text, ...] = ()  # one per row, shown beside it in the learner's language
 
 
 @dataclass(frozen=True)
@@ -105,12 +106,15 @@ def _part(row: dict[str, Any], where: str) -> Part:
 
 
 def _table(row: dict[str, Any], where: str) -> Table:
-    check_keys(row, {"head", "rows"}, set(), where)
+    check_keys(row, {"head", "rows"}, {"meaning"}, where)
     head = tuple(japanese(h, where) for h in row["head"])
     rows = tuple(tuple(japanese(c, where) for c in r) for r in row["rows"])
     if any(len(r) != len(head) for r in rows):
         raise ContentError(f"{where}: every row needs {len(head)} cells")
-    return Table(head, rows)
+    meaning = tuple(translations(m, f"{where} meaning #{i + 1}") for i, m in enumerate(row.get("meaning", ())))
+    if meaning and len(meaning) != len(rows):
+        raise ContentError(f"{where}: meaning needs one entry per row ({len(rows)})")
+    return Table(head, rows, meaning)
 
 
 def _rule(row: dict[str, Any], where: str) -> Rule:

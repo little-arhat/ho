@@ -78,3 +78,13 @@ def test_translation_in_the_wrong_alphabet_is_caught():
         translations({"en": "child", "ru": "дітина", "uk": "дитина", "es": "niño"}, "w")
     with pytest.raises(ContentError, match="es has the letter"):
         translations({"en": "child", "ru": "ребёнок", "uk": "дитина", "es": "дитина"}, "w")
+
+
+
+
+def test_table_meaning_is_one_per_row():
+    from ho.lessons import _table
+    t = _table({"head": ["", "猫[ねこ]が"], "rows": [["＋", "好[す]きです"]], "meaning": [{"en": "I like it", "ru": "a", "uk": "a", "es": "a"}]}, "t")
+    assert t.meaning[0].en == "I like it"
+    with pytest.raises(ContentError, match="one entry per row"):
+        _table({"head": [""], "rows": [["＋"], ["−"]], "meaning": [{"en": "a", "ru": "a", "uk": "a", "es": "a"}]}, "t")

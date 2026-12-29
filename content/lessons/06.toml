@@ -79,10 +79,10 @@ pattern = [
   { slot = "verb", en = "verb", ru = "глагол", uk = "дієслово", es = "verbo" },
   { ja = "ませんか" },
 ]
-explain.en = "でも after a noun in an invitation means \"…or something\": it keeps the offer light (コーヒーでも 飲みませんか = how about a coffee or something?). でも replaces を. ～ましょうか with か offers to do something for the other person: 消しましょうか = shall I turn it off?"
-explain.ru = "でも после существительного в приглашении значит «…или что-нибудь такое» и делает его ненавязчивым (コーヒーでも 飲みませんか — не выпить ли кофе или чего-нибудь?). でも заменяет を. ～ましょうか с か предлагает что-то сделать для собеседника: 消しましょうか — выключить?"
-explain.uk = "でも після іменника в запрошенні означає «…чи щось таке» і робить його ненав'язливим (コーヒーでも 飲みませんか — може, вип'ємо кави чи чогось?). でも заміняє を. ～ましょうか з か пропонує щось зробити для співрозмовника: 消しましょうか — вимкнути?"
-explain.es = "でも después de un sustantivo en una invitación significa «…o algo»: hace la oferta más ligera (コーヒーでも 飲みませんか = ¿tomamos un café o algo?). でも sustituye a を. ～ましょうか con か ofrece hacer algo por el otro: 消しましょうか = ¿la apago?"
+explain.en = "でも after a noun in an invitation means \"…or something\": it keeps the offer light (コーヒーでも 飲みませんか = how about a coffee or something?).\n\nでも replaces を. ～ましょうか with か offers to do something for the other person: 消しましょうか = shall I turn it off?"
+explain.ru = "でも после существительного в приглашении значит «…или что-нибудь такое» и делает его ненавязчивым (コーヒーでも 飲みませんか — не выпить ли кофе или чего-нибудь?).\n\nでも заменяет を. ～ましょうか с か предлагает что-то сделать для собеседника: 消しましょうか — выключить?"
+explain.uk = "でも після іменника в запрошенні означає «…чи щось таке» і робить його ненав'язливим (コーヒーでも 飲みませんか — може, вип'ємо кави чи чогось?).\n\nでも заміняє を. ～ましょうか з か пропонує щось зробити для співрозмовника: 消しましょうか — вимкнути?"
+explain.es = "でも después de un sustantivo en una invitación significa «…o algo»: hace la oferta más ligera (コーヒーでも 飲みませんか = ¿tomamos un café o algo?).\n\nでも sustituye a を. ～ましょうか con か ofrece hacer algo por el otro: 消しましょうか = ¿la apago?"
 example = [
   { ja = "コーヒーでも飲[の]みませんか。", en = "How about a coffee or something?", ru = "Не выпить ли кофе или чего-нибудь?", uk = "Може, вип'ємо кави чи чогось?", es = "¿Tomamos un café o algo?" },
   { ja = "すしでも食[た]べませんか。", en = "How about some sushi or something?", ru = "Не поесть ли суши или чего-нибудь?", uk = "Може, поїмо суші чи щось таке?", es = "¿Comemos sushi o algo?" },
@@ -142,10 +142,10 @@ example = [
 
 [[rule]]
 title = { en = "Verb groups (ます form)", ru = "Группы глаголов (форма ます)", uk = "Групи дієслів (форма ます)", es = "Grupos verbales (forma ます)" }
-explain.en = "Look at the sound just before ます. Group I: an い-row sound (い, ち, り, み, に, び, き, ぎ, し): すいます, たちます, かえります, のみます, よびます, かきます, いそぎます, はなします. Group II: an え-row sound: たべます, ねます. A few group II verbs have an い-row sound and must be learned: みます, おきます, あびます, かります, きます (wear), できます, おります, います, たります. Group III: only します (and noun + します: べんきょうします) and きます (come)."
-explain.ru = "Смотрите на звук перед ます. Группа I: звук ряда い (い, ち, り, み, に, び, き, ぎ, し): すいます, たちます, かえります, のみます, よびます, かきます, いそぎます, はなします. Группа II: звук ряда え: たべます, ねます. Некоторые глаголы группы II имеют звук ряда い, их надо запомнить: みます, おきます, あびます, かります, きます (надевать), できます, おります, います, たります. Группа III: только します (и сущ. + します: べんきょうします) и きます (приходить)."
-explain.uk = "Дивіться на звук перед ます. Група I: звук ряду い (い, ち, り, み, に, び, き, ぎ, し): すいます, たちます, かえります, のみます, よびます, かきます, いそぎます, はなします. Група II: звук ряду え: たべます, ねます. Деякі дієслова групи II мають звук ряду い, їх треба запам'ятати: みます, おきます, あびます, かります, きます (вдягати), できます, おります, います, たります. Група III: лише します (та імен. + します: べんきょうします) і きます (приходити)."
-explain.es = "Mira el sonido justo antes de ます. Grupo I: un sonido de la fila い (い, ち, り, み, に, び, き, ぎ, し): すいます, たちます, かえります, のみます, よびます, かきます, いそぎます, はなします. Grupo II: un sonido de la fila え: たべます, ねます. Unos pocos verbos del grupo II tienen sonido de la fila い y hay que aprenderlos: みます, おきます, あびます, かります, きます (ponerse), できます, おります, います, たります. Grupo III: solo します (y sustantivo + します: べんきょうします) y きます (venir)."
+explain.en = "Look at the sound just before ます. Group I: an い-row sound (い, ち, り, み, に, び, き, ぎ, し): すいます, たちます, かえります, のみます, よびます, かきます, いそぎます, はなします.\n\nGroup II: an え-row sound: たべます, ねます. A few group II verbs have an い-row sound and must be learned: みます, おきます, あびます, かります, きます (wear), できます, おります, います, たります.\n\nGroup III: only します (and noun + します: べんきょうします) and きます (come)."
+explain.ru = "Смотрите на звук перед ます. Группа I: звук ряда い (い, ち, り, み, に, び, き, ぎ, し): すいます, たちます, かえります, のみます, よびます, かきます, いそぎます, はなします.\n\nГруппа II: звук ряда え: たべます, ねます. Некоторые глаголы группы II имеют звук ряда い, их надо запомнить: みます, おきます, あびます, かります, きます (надевать), できます, おります, います, たります.\n\nГруппа III: только します (и сущ. + します: べんきょうします) и きます (приходить)."
+explain.uk = "Дивіться на звук перед ます. Група I: звук ряду い (い, ち, り, み, に, び, き, ぎ, し): すいます, たちます, かえります, のみます, よびます, かきます, いそぎます, はなします.\n\nГрупа II: звук ряду え: たべます, ねます. Деякі дієслова групи II мають звук ряду い, їх треба запам'ятати: みます, おきます, あびます, かります, きます (вдягати), できます, おります, います, たります.\n\nГрупа III: лише します (та імен. + します: べんきょうします) і きます (приходити)."
+explain.es = "Mira el sonido justo antes de ます. Grupo I: un sonido de la fila い (い, ち, り, み, に, び, き, ぎ, し): すいます, たちます, かえります, のみます, よびます, かきます, いそぎます, はなします.\n\nGrupo II: un sonido de la fila え: たべます, ねます. Unos pocos verbos del grupo II tienen sonido de la fila い y hay que aprenderlos: みます, おきます, あびます, かります, きます (ponerse), できます, おります, います, たります.\n\nGrupo III: solo します (y sustantivo + します: べんきょうします) y きます (venir)."
 table = { head = ["group", "before ます", "examples"], rows = [
   ["I", "い-row: い ち り み に び き ぎ し", "すいます、かえります、のみます、かきます、はなします"],
   ["II", "え-row (+ exceptions)", "たべます、ねます、みます、おきます、います"],
