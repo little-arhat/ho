@@ -25,6 +25,7 @@ The lesson is the **MnN chapter**, from the page tab, page number or content, ne
 ## 2. Write content (formats are enforced by the loaders)
 
 - Japanese is always furigana notation: `会[かい]社[しゃ]`. The ruby base is the kanji run right before `[`.
+- In a lesson, every kanji carries a reading, in rule titles and explanations too (Japanese inside an English or Russian sentence included): the loader fails on a bare kanji. Only teacher's notes stay verbatim.
 - Learner-facing text always has `en`, `ru`, `uk`, `es`. Write RU/UK/ES yourself as finished text, not drafts: before shipping, reread each line against the Japanese for meaning, tense, register, gender and natural word order (楽しかった is "it was fun", not a calque).
 - **Teacher's notes**: verbatim, no names, `date = YYYY-MM-DD` set to today. Keep the layout with full-width spaces.
 - **Rules**: state the rule explicitly (what the slides only show by example). Add a `pattern` when there is a slot structure, a `table` for paradigms and verb pairs (cells are Japanese; head cells may be symbols like `Ⓐ → Ⓑ`). Add 1–2 `[[exercise]]`s (`choice` with `＿`, or `reorder`) per new point.

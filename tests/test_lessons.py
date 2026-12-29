@@ -88,3 +88,21 @@ def test_table_meaning_is_one_per_row():
     assert t.meaning[0].en == "I like it"
     with pytest.raises(ContentError, match="one entry per row"):
         _table({"head": [""], "rows": [["＋"], ["−"]], "meaning": [{"en": "a", "ru": "a", "uk": "a", "es": "a"}]}, "t")
+
+
+RULE = '''
+[[rule]]
+title = {{ en = "{t}", ru = "т", uk = "т", es = "t" }}
+explain = {{ en = "e", ru = "р", uk = "у", es = "s" }}
+'''
+
+
+def test_rule_kanji_needs_a_reading(tmp_path):
+    with pytest.raises(ContentError, match="'好' needs a reading"):
+        load_lesson(write(tmp_path, RULE.format(t="が 好き")))
+    assert load_lesson(write(tmp_path, RULE.format(t="が 好[す]き"))).rules
+
+
+def test_teacher_notes_stay_verbatim(tmp_path):
+    lesson = load_lesson(write(tmp_path, '[[note]]\ntext = "お母さん"\n'))
+    assert lesson.notes

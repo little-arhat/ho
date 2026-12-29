@@ -3,7 +3,7 @@ title = { en = "Going places", ru = "Куда и на чём ехать", uk = "
 grammar = "へ・で・と・いつ・何[なに]も・～本[ほん]・～人[にん]"
 
 [[rule]]
-title = { en = "Place へ 行きます・来ます・帰ります", ru = "Место へ 行きます・来ます・帰ります", uk = "Місце へ 行きます・来ます・帰ります", es = "Lugar へ 行きます・来ます・帰ります" }
+title = { en = "Place へ 行[い]きます・来[き]ます・帰[かえ]ります", ru = "Место へ 行[い]きます・来[き]ます・帰[かえ]ります", uk = "Місце へ 行[い]きます・来[き]ます・帰[かえ]ります", es = "Lugar へ 行[い]きます・来[き]ます・帰[かえ]ります" }
 pattern = [
   { slot = "person", en = "who", ru = "кто", uk = "хто", es = "quién" },
   { ja = "は" },
@@ -11,10 +11,10 @@ pattern = [
   { ja = "へ" },
   { slot = "verb", en = "go / come / go home", ru = "идти / прийти / вернуться", uk = "іти / прийти / повернутися", es = "ir / venir / volver a casa" },
 ]
-explain.en = "へ (read e) marks the direction of movement with 行きます (go), 来ます (come) and 帰ります (go home, return). に also works with these verbs: スーパーに 行きます. Ask with どこへ."
-explain.ru = "へ (читается «э») отмечает направление движения с 行きます (идти), 来ます (приходить) и 帰ります (возвращаться домой). С этими глаголами можно и に: スーパーに 行きます. Вопрос — どこへ («куда»)."
-explain.uk = "へ (читається «е») позначає напрямок руху з 行きます (іти), 来ます (приходити) і 帰ります (повертатися додому). З цими дієсловами можна й に: スーパーに 行きます. Питання — どこへ («куди»)."
-explain.es = "へ (se lee e) marca la dirección del movimiento con 行きます (ir), 来ます (venir) y 帰ります (volver a casa, regresar). Con estos verbos también vale に: スーパーに 行きます. Se pregunta con どこへ."
+explain.en = "へ (read e) marks the direction of movement with 行[い]きます (go), 来[き]ます (come) and 帰[かえ]ります (go home, return). に also works with these verbs: スーパーに 行[い]きます. Ask with どこへ."
+explain.ru = "へ (читается «э») отмечает направление движения с 行[い]きます (идти), 来[き]ます (приходить) и 帰[かえ]ります (возвращаться домой). С этими глаголами можно и に: スーパーに 行[い]きます. Вопрос — どこへ («куда»)."
+explain.uk = "へ (читається «е») позначає напрямок руху з 行[い]きます (іти), 来[き]ます (приходити) і 帰[かえ]ります (повертатися додому). З цими дієсловами можна й に: スーパーに 行[い]きます. Питання — どこへ («куди»)."
+explain.es = "へ (se lee e) marca la dirección del movimiento con 行[い]きます (ir), 来[き]ます (venir) y 帰[かえ]ります (volver a casa, regresar). Con estos verbos también vale に: スーパーに 行[い]きます. Se pregunta con どこへ."
 example = [
   { ja = "わたしはスーパーへ行[い]きます。", en = "I'm going to the supermarket.", ru = "Я иду в супермаркет.", uk = "Я йду до супермаркету.", es = "Voy al supermercado." },
   { ja = "あなたはどこへ行[い]きますか。", en = "Where are you going?", ru = "Куда вы идёте?", uk = "Куди ви йдете?", es = "¿Adónde vas?" },
@@ -51,10 +51,10 @@ pattern = [
   { ja = "へ" },
   { slot = "verb", en = "verb", ru = "глагол", uk = "дієслово", es = "verbo" },
 ]
-explain.en = "で marks the means: バスで = by bus, 電車で = by train. On foot is different: 歩いて 行きます, with no で. Ask with 何で."
-explain.ru = "で отмечает средство, как творительный падеж: バスで — на автобусе, 電車で — на электричке. Пешком — иначе: 歩いて 行きます, без で. Вопрос — 何で («на чём»)."
-explain.uk = "で позначає засіб, як орудний відмінок: バスで — автобусом, 電車で — електричкою. Пішки — інакше: 歩いて 行きます, без で. Питання — 何で («чим»)."
-explain.es = "で marca el medio: バスで = en autobús, 電車で = en tren. A pie es distinto: 歩いて 行きます, sin で. Se pregunta con 何で."
+explain.en = "で marks the means: バスで = by bus, 電[でん]車[しゃ]で = by train. On foot is different: 歩[ある]いて 行[い]きます, with no で. Ask with 何[なん]で."
+explain.ru = "で отмечает средство, как творительный падеж: バスで — на автобусе, 電[でん]車[しゃ]で — на электричке. Пешком — иначе: 歩[ある]いて 行[い]きます, без で. Вопрос — 何[なん]で («на чём»)."
+explain.uk = "で позначає засіб, як орудний відмінок: バスで — автобусом, 電[でん]車[しゃ]で — електричкою. Пішки — інакше: 歩[ある]いて 行[い]きます, без で. Питання — 何[なん]で («чим»)."
+explain.es = "で marca el medio: バスで = en autobús, 電[でん]車[しゃ]で = en tren. A pie es distinto: 歩[ある]いて 行[い]きます, sin で. Se pregunta con 何[なん]で."
 example = [
   { ja = "バスで会[かい]社[しゃ]へ行[い]きます。", en = "I go to the office by bus.", ru = "Я езжу на работу на автобусе.", uk = "Я їжджу на роботу автобусом.", es = "Voy a la oficina en autobús." },
   { ja = "何[なん]で会[かい]社[しゃ]へ行[い]きますか。", en = "How do you get to work?", ru = "На чём вы ездите на работу?", uk = "Чим ви їздите на роботу?", es = "¿Cómo vas al trabajo?" },
@@ -63,10 +63,10 @@ example = [
 
 [[rule]]
 title = { en = "Person と: with someone", ru = "Человек と: с кем-то", uk = "Людина と: з кимось", es = "Persona と: con alguien" }
-explain.en = "と after a person = together with them: 友達と 行きます. Alone is ひとりで. Ask with だれと."
-explain.ru = "と после человека — «вместе с ним»: 友達と 行きます. Одному — ひとりで. Вопрос — だれと («с кем»)."
-explain.uk = "と після людини — «разом із нею»: 友達と 行きます. Самому — ひとりで. Питання — だれと («з ким»)."
-explain.es = "と después de una persona = junto con ella: 友達と 行きます. Solo es ひとりで. Se pregunta con だれと."
+explain.en = "と after a person = together with them: 友[とも]達[だち]と 行[い]きます. Alone is ひとりで. Ask with だれと."
+explain.ru = "と после человека — «вместе с ним»: 友[とも]達[だち]と 行[い]きます. Одному — ひとりで. Вопрос — だれと («с кем»)."
+explain.uk = "と після людини — «разом із нею»: 友[とも]達[だち]と 行[い]きます. Самому — ひとりで. Питання — だれと («з ким»)."
+explain.es = "と después de una persona = junto con ella: 友[とも]達[だち]と 行[い]きます. Solo es ひとりで. Se pregunta con だれと."
 example = [
   { ja = "お兄[にい]さんといっしょに行[い]きます。", en = "I'm going with my (older) brother.", ru = "Я иду вместе со старшим братом.", uk = "Я йду разом зі старшим братом.", es = "Voy con mi hermano (mayor)." },
   { ja = "ひとりで東[とう]京[きょう]へ来[き]ました。", en = "I came to Tokyo alone.", ru = "Я приехал в Токио один.", uk = "Я приїхав до Токіо сам.", es = "Vine solo a Tokio." },
@@ -85,10 +85,10 @@ example = [
 
 [[rule]]
 title = { en = "Nowhere, no one, nothing: question word + も + negative", ru = "Никуда, никто, ничего: вопр. слово + も + отрицание", uk = "Нікуди, ніхто, нічого: пит. слово + も + заперечення", es = "Ningún sitio, nadie, nada: palabra interrogativa + も + negativo" }
-explain.en = "A question word with も and a negative verb means \"no …\": どこ(へ)も 行きません = I go nowhere, だれも 来ません = no one comes, 何も しません = I do nothing. The verb must be negative."
-explain.ru = "Вопросительное слово с も и отрицательный глагол — «никто / ничто»: どこ(へ)も 行きません — никуда не иду, だれも 来ません — никто не приходит, 何も しません — ничего не делаю. Как в русском, двойное отрицание: глагол обязательно отрицательный."
-explain.uk = "Питальне слово з も і заперечне дієслово — «ніхто / ніщо»: どこ(へ)も 行きません — нікуди не йду, だれも 来ません — ніхто не приходить, 何も しません — нічого не роблю. Як в українській, подвійне заперечення: дієслово обов'язково заперечне."
-explain.es = "Una palabra interrogativa con も y un verbo en negativo significa «ningún…»: どこ(へ)も 行きません = no voy a ningún sitio, だれも 来ません = no viene nadie, 何も しません = no hago nada. El verbo tiene que ir en negativo."
+explain.en = "A question word with も and a negative verb means \"no …\": どこ(へ)も 行[い]きません = I go nowhere, だれも 来[き]ません = no one comes, 何[なに]も しません = I do nothing. The verb must be negative."
+explain.ru = "Вопросительное слово с も и отрицательный глагол — «никто / ничто»: どこ(へ)も 行[い]きません — никуда не иду, だれも 来[き]ません — никто не приходит, 何[なに]も しません — ничего не делаю. Как в русском, двойное отрицание: глагол обязательно отрицательный."
+explain.uk = "Питальне слово з も і заперечне дієслово — «ніхто / ніщо»: どこ(へ)も 行[い]きません — нікуди не йду, だれも 来[き]ません — ніхто не приходить, 何[なに]も しません — нічого не роблю. Як в українській, подвійне заперечення: дієслово обов'язково заперечне."
+explain.es = "Una palabra interrogativa con も y un verbo en negativo significa «ningún…»: どこ(へ)も 行[い]きません = no voy a ningún sitio, だれも 来[き]ません = no viene nadie, 何[なに]も しません = no hago nada. El verbo tiene que ir en negativo."
 example = [
   { ja = "どこも行[い]きたくないです。", en = "I don't want to go anywhere.", ru = "Я никуда не хочу идти.", uk = "Я нікуди не хочу йти.", es = "No quiero ir a ningún sitio." },
   { ja = "だれも来[き]ませんでした。", en = "No one came.", ru = "Никто не пришёл.", uk = "Ніхто не прийшов.", es = "No vino nadie." },
@@ -96,11 +96,11 @@ example = [
 ]
 
 [[rule]]
-title = { en = "Counting things: ～本・～人・～枚", ru = "Счёт предметов: ～本・～人・～枚", uk = "Лічба предметів: ～本・～人・～枚", es = "Contar cosas: ～本・～人・～枚" }
-explain.en = "Japanese counts with a counter word chosen by the shape of the thing. 本 (ほん): long thin things like pens, bottles, bananas. 人 (にん): people, with ひとり and ふたり for one and two. 枚 (まい): thin flat things like paper, tickets, shirts. 本 changes its sound: いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん."
-explain.ru = "В японском считают со счётным словом, выбранным по форме предмета. 本 (ほん): длинное и тонкое — ручки, бутылки, бананы. 人 (にん): люди, причём «один, двое» — ひとり, ふたり. 枚 (まい): тонкое и плоское — бумага, билеты, рубашки. 本 меняет звук: いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん."
-explain.uk = "У японській рахують з лічильним словом, обраним за формою предмета. 本 (ほん): довге й тонке — ручки, пляшки, банани. 人 (にん): люди, причому «один, двоє» — ひとり, ふたり. 枚 (まい): тонке й пласке — папір, квитки, сорочки. 本 змінює звук: いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん."
-explain.es = "El japonés cuenta con un contador elegido según la forma de la cosa. 本 (ほん): cosas largas y finas como bolígrafos, botellas, plátanos. 人 (にん): personas, con ひとり y ふたり para una y dos. 枚 (まい): cosas finas y planas como papel, billetes, camisas. 本 cambia de sonido: いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん."
+title = { en = "Counting things: ～本[ほん]・～人[にん]・～枚[まい]", ru = "Счёт предметов: ～本[ほん]・～人[にん]・～枚[まい]", uk = "Лічба предметів: ～本[ほん]・～人[にん]・～枚[まい]", es = "Contar cosas: ～本[ほん]・～人[にん]・～枚[まい]" }
+explain.en = "Japanese counts with a counter word chosen by the shape of the thing. 本[ほん] (ほん): long thin things like pens, bottles, bananas. 人[にん] (にん): people, with ひとり and ふたり for one and two. 枚[まい] (まい): thin flat things like paper, tickets, shirts. 本[ほん] changes its sound: いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん."
+explain.ru = "В японском считают со счётным словом, выбранным по форме предмета. 本[ほん] (ほん): длинное и тонкое — ручки, бутылки, бананы. 人[にん] (にん): люди, причём «один, двое» — ひとり, ふたり. 枚[まい] (まい): тонкое и плоское — бумага, билеты, рубашки. 本[ほん] меняет звук: いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん."
+explain.uk = "У японській рахують з лічильним словом, обраним за формою предмета. 本[ほん] (ほん): довге й тонке — ручки, пляшки, банани. 人[にん] (にん): люди, причому «один, двоє» — ひとり, ふたり. 枚[まい] (まい): тонке й пласке — папір, квитки, сорочки. 本[ほん] змінює звук: いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん."
+explain.es = "El japonés cuenta con un contador elegido según la forma de la cosa. 本[ほん] (ほん): cosas largas y finas como bolígrafos, botellas, plátanos. 人[にん] (にん): personas, con ひとり y ふたり para una y dos. 枚[まい] (まい): cosas finas y planas como papel, billetes, camisas. 本[ほん] cambia de sonido: いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん."
 table = { head = ["", "-本[ほん]", "-人[にん]", "-枚[まい]"], rows = [
   ["1", "いっぽん", "ひとり", "いちまい"],
   ["2", "にほん", "ふたり", "にまい"],

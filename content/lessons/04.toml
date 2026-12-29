@@ -3,16 +3,16 @@ title = { en = "Time and the daily routine", ru = "Время и распоря�
 grammar = "～時[じ]・ます・ました・に・から・まで"
 
 [[rule]]
-title = { en = "Telling the time: ～時～分", ru = "Время: ～時～分", uk = "Час: ～時～分", es = "Decir la hora: ～時～分" }
+title = { en = "Telling the time: ～時[じ]～分[ふん]", ru = "Время: ～時[じ]～分[ふん]", uk = "Час: ～時[じ]～分[ふん]", es = "Decir la hora: ～時[じ]～分[ふん]" }
 pattern = [
   { ja = "今[いま]" },
   { slot = "time", en = "～じ ～ふん", ru = "～じ ～ふん", uk = "～じ ～ふん", es = "～じ ～ふん" },
   { ja = "です" },
 ]
-explain.en = "Hours take 時 (じ), minutes take 分 (ふん / ぷん). Watch 4時 よじ, 7時 しちじ, 9時 くじ. 分 is ぷん after 1, 3, 4, 6, 8, 10 (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん). 半 (はん) = half past. 午前 = a.m., 午後 = p.m., and they come first: 午後 3時."
-explain.ru = "Часы — 時 (じ), минуты — 分 (ふん / ぷん). Внимание: 4時 よじ, 7時 しちじ, 9時 くじ. 分 читается ぷん после 1, 3, 4, 6, 8, 10 (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん). 半 (はん) — половина. 午前 — до полудня, 午後 — после, и они стоят первыми: 午後 3時."
-explain.uk = "Години — 時 (じ), хвилини — 分 (ふん / ぷん). Увага: 4時 よじ, 7時 しちじ, 9時 くじ. 分 читається ぷん після 1, 3, 4, 6, 8, 10 (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん). 半 (はん) — пів. 午前 — до полудня, 午後 — після, і вони стоять першими: 午後 3時."
-explain.es = "Las horas llevan 時 (じ) y los minutos 分 (ふん / ぷん). Fíjate en 4時 よじ, 7時 しちじ, 9時 くじ. 分 es ぷん después de 1, 3, 4, 6, 8, 10 (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん). 半 (はん) = y media. 午前 = a. m., 午後 = p. m., y van delante: 午後 3時."
+explain.en = "Hours take 時[じ] (じ), minutes take 分[ふん] (ふん / ぷん). Watch 4時[じ] よじ, 7時[じ] しちじ, 9時[じ] くじ. 分[ふん] is ぷん after 1, 3, 4, 6, 8, 10 (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん). 半[はん] (はん) = half past. 午[ご]前[ぜん] = a.m., 午[ご]後[ご] = p.m., and they come first: 午[ご]後[ご] 3時[じ]."
+explain.ru = "Часы — 時[じ] (じ), минуты — 分[ふん] (ふん / ぷん). Внимание: 4時[じ] よじ, 7時[じ] しちじ, 9時[じ] くじ. 分[ふん] читается ぷん после 1, 3, 4, 6, 8, 10 (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん). 半[はん] (はん) — половина. 午[ご]前[ぜん] — до полудня, 午[ご]後[ご] — после, и они стоят первыми: 午[ご]後[ご] 3時[じ]."
+explain.uk = "Години — 時[じ] (じ), хвилини — 分[ふん] (ふん / ぷん). Увага: 4時[じ] よじ, 7時[じ] しちじ, 9時[じ] くじ. 分[ふん] читається ぷん після 1, 3, 4, 6, 8, 10 (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん). 半[はん] (はん) — пів. 午[ご]前[ぜん] — до полудня, 午[ご]後[ご] — після, і вони стоять першими: 午[ご]後[ご] 3時[じ]."
+explain.es = "Las horas llevan 時[じ] (じ) y los minutos 分[ふん] (ふん / ぷん). Fíjate en 4時[じ] よじ, 7時[じ] しちじ, 9時[じ] くじ. 分[ふん] es ぷん después de 1, 3, 4, 6, 8, 10 (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん). 半[はん] (はん) = y media. 午[ご]前[ぜん] = a. m., 午[ご]後[ご] = p. m., y van delante: 午[ご]後[ご] 3時[じ]."
 example = [
   { ja = "今[いま]４時[じ]５分[ふん]です。", en = "It is 4:05 now.", ru = "Сейчас 4:05.", uk = "Зараз 4:05.", es = "Ahora son las 4:05." },
   { ja = "今[いま]９時[じ]半[はん]です。", en = "It is half past nine.", ru = "Сейчас половина десятого.", uk = "Зараз пів на десяту.", es = "Son las nueve y media." },
@@ -45,10 +45,10 @@ pattern = [
   { ja = "に" },
   { slot = "verb", en = "verb", ru = "глагол", uk = "дієслово", es = "verbo" },
 ]
-explain.en = "に marks a point in time when it has a number: ～時～分に, ～年～月～日に. With days of the week に is optional (金曜日に or 金曜日). Relative time words never take に: きのう, きょう, あした, けさ, 毎日, あさ, こんばん. ことし の ３がつに: the number part keeps に."
-explain.ru = "に отмечает момент времени, если в нём есть число: ～時～分に, ～年～月～日に. С днями недели に необязателен (金曜日に или 金曜日). Относительные слова времени никогда не берут に: きのう, きょう, あした, けさ, 毎日, あさ, こんばん. ことし の ３がつに: часть с числом сохраняет に."
-explain.uk = "に позначає момент часу, якщо в ньому є число: ～時～分に, ～年～月～日に. З днями тижня に необов'язковий (金曜日に або 金曜日). Відносні слова часу ніколи не беруть に: きのう, きょう, あした, けさ, 毎日, あさ, こんばん. ことし の ３がつに: частина з числом зберігає に."
-explain.es = "に marca un momento cuando lleva un número: ～時～分に, ～年～月～日に. Con los días de la semana に es opcional (金曜日に o 金曜日). Las palabras de tiempo relativo nunca llevan に: きのう, きょう, あした, けさ, 毎日, あさ, こんばん. ことし の ３がつに: la parte con número conserva に."
+explain.en = "に marks a point in time when it has a number: ～時[じ]～分[ふん]に, ～年[ねん]～月[がつ]～日[にち]に. With days of the week に is optional (金曜[きんよう]日[び]に or 金曜[きんよう]日[び]). Relative time words never take に: きのう, きょう, あした, けさ, 毎[まい]日[にち], あさ, こんばん. ことし の ３がつに: the number part keeps に."
+explain.ru = "に отмечает момент времени, если в нём есть число: ～時[じ]～分[ふん]に, ～年[ねん]～月[がつ]～日[にち]に. С днями недели に необязателен (金曜[きんよう]日[び]に или 金曜[きんよう]日[び]). Относительные слова времени никогда не берут に: きのう, きょう, あした, けさ, 毎[まい]日[にち], あさ, こんばん. ことし の ３がつに: часть с числом сохраняет に."
+explain.uk = "に позначає момент часу, якщо в ньому є число: ～時[じ]～分[ふん]に, ～年[ねん]～月[がつ]～日[にち]に. З днями тижня に необов'язковий (金曜[きんよう]日[び]に або 金曜[きんよう]日[び]). Відносні слова часу ніколи не беруть に: きのう, きょう, あした, けさ, 毎[まい]日[にち], あさ, こんばん. ことし の ３がつに: частина з числом зберігає に."
+explain.es = "に marca un momento cuando lleva un número: ～時[じ]～分[ふん]に, ～年[ねん]～月[がつ]～日[にち]に. Con los días de la semana に es opcional (金曜[きんよう]日[び]に o 金曜[きんよう]日[び]). Las palabras de tiempo relativo nunca llevan に: きのう, きょう, あした, けさ, 毎[まい]日[にち], あさ, こんばん. ことし の ３がつに: la parte con número conserva に."
 example = [
   { ja = "わたしは毎[まい]朝[あさ]６時[じ]に起[お]きます。", en = "I get up at six every morning.", ru = "Каждое утро я встаю в шесть.", uk = "Щоранку я встаю о шостій.", es = "Me levanto a las seis cada mañana." },
   { ja = "わたしは９時[じ]に日[に]本[ほん]語[ご]を勉[べん]強[きょう]します。", en = "I study Japanese at nine.", ru = "Я учу японский в девять.", uk = "Я вчу японську о дев'ятій.", es = "Estudio japonés a las nueve." },
@@ -86,10 +86,10 @@ example = [
 
 [[rule]]
 title = { en = "～ね: isn't it?", ru = "～ね: не так ли?", uk = "～ね: чи не так?", es = "～ね: ¿verdad?" }
-explain.en = "ね at the end asks for agreement or shows sympathy: 大変ですね = that's tough, isn't it? Like a soft \"right?\"."
-explain.ru = "ね в конце ищет согласия или выражает сочувствие: 大変ですね — тяжело вам, да? Как мягкое «правда?»."
-explain.uk = "ね у кінці шукає згоди або висловлює співчуття: 大変ですね — важко вам, так? Як м'яке «правда ж?»."
-explain.es = "ね al final busca acuerdo o muestra empatía: 大変ですね = qué duro, ¿verdad? Como un suave «¿no?»."
+explain.en = "ね at the end asks for agreement or shows sympathy: 大[たい]変[へん]ですね = that's tough, isn't it? Like a soft \"right?\"."
+explain.ru = "ね в конце ищет согласия или выражает сочувствие: 大[たい]変[へん]ですね — тяжело вам, да? Как мягкое «правда?»."
+explain.uk = "ね у кінці шукає згоди або висловлює співчуття: 大[たい]変[へん]ですね — важко вам, так? Як м'яке «правда ж?»."
+explain.es = "ね al final busca acuerdo o muestra empatía: 大[たい]変[へん]ですね = qué duro, ¿verdad? Como un suave «¿no?»."
 example = [
   { ja = "毎[まい]晩[ばん]１２時[じ]まで勉[べん]強[きょう]します。— 大[たい]変[へん]ですね。", en = "I study until midnight every night. — That's tough.", ru = "Каждый вечер занимаюсь до двенадцати. — Тяжело вам.", uk = "Щовечора вчуся до дванадцятої. — Важко вам.", es = "Estudio hasta medianoche todas las noches. — Qué duro." },
 ]

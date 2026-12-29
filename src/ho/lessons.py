@@ -10,7 +10,8 @@ from __future__ import annotations
 import csv
 import re
 import tomllib
-from dataclasses import dataclass
+from collections.abc import Iterator
+from dataclasses import dataclass, fields, is_dataclass
 from pathlib import Path
 from typing import Any
 
@@ -117,6 +118,25 @@ def _table(row: dict[str, Any], where: str) -> Table:
     return Table(head, rows, meaning)
 
 
+def _strings(value: object) -> Iterator[str]:
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, tuple):
+        for v in value:
+            yield from _strings(v)
+    elif is_dataclass(value):
+        for f in fields(value):
+            yield from _strings(getattr(value, f.name))
+
+
+def _require_readings(value: object, where: str) -> None:
+    """A lesson teaches from its text, so every kanji in it carries a reading
+    (the teacher's notes, kept verbatim, aside)."""
+    for text in _strings(value):
+        if kanji := furigana.unread_kanji(text):
+            raise ContentError(f"{where}: {kanji!r} needs a reading in {text!r}")
+
+
 def _rule(row: dict[str, Any], where: str) -> Rule:
     check_keys(row, {"title", "explain"}, {"pattern", "table", "example"}, where)
     return Rule(
@@ -198,7 +218,7 @@ def load_lesson(path: Path) -> Lesson:
     if f"{data['number']:02d}.toml" != path.name:
         raise ContentError(f"{where}: number {data['number']} does not match the file name")
     vocab_path = path.with_name(f"{data['number']:02d}.vocab.csv")
-    return Lesson(
+    lesson = Lesson(
         number=data["number"],
         title=translations(data["title"], f"{where} title"),
         grammar=japanese(data["grammar"], f"{where} grammar"),
@@ -207,6 +227,8 @@ def load_lesson(path: Path) -> Lesson:
         notes=tuple(teacher_note(n, f"{where} note #{i + 1}") for i, n in enumerate(data.get("note", ()))),
         vocab=load_vocab(vocab_path) if vocab_path.exists() else (),
     )
+    _require_readings((lesson.title, lesson.grammar, lesson.rules, lesson.exercises), where)
+    return lesson
 
 
 def load_lessons(directory: Path) -> tuple[Lesson, ...]:

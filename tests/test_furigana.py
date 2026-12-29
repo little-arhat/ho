@@ -43,3 +43,10 @@ def test_errors(bad):
 
 def test_segments_json():
     assert segments_json("お茶[ちゃ]") == [["お"], ["茶", "ちゃ"]]
+
+
+def test_unread_kanji():
+    from ho.furigana import unread_kanji
+    assert unread_kanji("音[おん]楽[がく]が好[す]きです") is None
+    assert unread_kanji("音楽[おんがく]が好きです") == "好"
+    assert unread_kanji("ひらがな and English") is None

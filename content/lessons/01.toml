@@ -58,10 +58,10 @@ pattern = [
   { ja = "も" },
   { slot = "thing", en = "…です", ru = "…です", uk = "…です", es = "…です" },
 ]
-explain.en = "も means \"also, too\". It replaces は: ミラーさんも会社員です, not ミラーさんはも."
-explain.ru = "も значит «тоже, также». Он заменяет は: ミラーさんも会社員です, а не ミラーさんはも."
-explain.uk = "も означає «теж, також». Він замінює は: ミラーさんも会社員です, а не ミラーさんはも."
-explain.es = "も significa «también». Sustituye a は: ミラーさんも会社員です, no ミラーさんはも."
+explain.en = "も means \"also, too\". It replaces は: ミラーさんも会[かい]社[しゃ]員[いん]です, not ミラーさんはも."
+explain.ru = "も значит «тоже, также». Он заменяет は: ミラーさんも会[かい]社[しゃ]員[いん]です, а не ミラーさんはも."
+explain.uk = "も означає «теж, також». Він замінює は: ミラーさんも会[かい]社[しゃ]員[いん]です, а не ミラーさんはも."
+explain.es = "も significa «también». Sustituye a は: ミラーさんも会[かい]社[しゃ]員[いん]です, no ミラーさんはも."
 example = [
   { ja = "ミラーさんは会[かい]社[しゃ]員[いん]です。グプタさんも会[かい]社[しゃ]員[いん]です。", en = "Mr. Miller is a company employee. Mr. Gupta is also a company employee.", ru = "Миллер-сан служащий компании. Гупта-сан тоже служащий компании.", uk = "Міллер-сан працівник компанії. Гупта-сан теж працівник компанії.", es = "El señor Miller es empleado de una empresa. El señor Gupta también es empleado de una empresa." },
 ]
@@ -85,10 +85,10 @@ example = [
 
 [[rule]]
 title = { en = "～さん: names and titles", ru = "～さん: имена и обращения", uk = "～さん: імена та звертання", es = "～さん: nombres y tratamientos" }
-explain.en = "Add さん after another person's family or given name: 田中さん. Never after your own name. Children get ～ちゃん, boys often ～くん. Some titles replace さん: 先生 (teacher, doctor)."
-explain.ru = "さん ставится после фамилии или имени другого человека: 田中さん. Никогда — после своего имени. Детям — ～ちゃん, мальчикам часто ～くん. Некоторые звания заменяют さん: 先生 (учитель, врач)."
-explain.uk = "さん ставиться після прізвища чи імені іншої людини: 田中さん. Ніколи — після свого імені. Дітям — ～ちゃん, хлопчикам часто ～くん. Деякі звання замінюють さん: 先生 (учитель, лікар)."
-explain.es = "Añade さん tras el apellido o el nombre de otra persona: 田中さん. Nunca tras tu propio nombre. A los niños se les dice ～ちゃん, a los chicos a menudo ～くん. Algunos títulos sustituyen a さん: 先生 (profesor, médico)."
+explain.en = "Add さん after another person's family or given name: 田[た]中[なか]さん. Never after your own name. Children get ～ちゃん, boys often ～くん. Some titles replace さん: 先[せん]生[せい] (teacher, doctor)."
+explain.ru = "さん ставится после фамилии или имени другого человека: 田[た]中[なか]さん. Никогда — после своего имени. Детям — ～ちゃん, мальчикам часто ～くん. Некоторые звания заменяют さん: 先[せん]生[せい] (учитель, врач)."
+explain.uk = "さん ставиться після прізвища чи імені іншої людини: 田[た]中[なか]さん. Ніколи — після свого імені. Дітям — ～ちゃん, хлопчикам часто ～くん. Деякі звання замінюють さん: 先[せん]生[せい] (учитель, лікар)."
+explain.es = "Añade さん tras el apellido o el nombre de otra persona: 田[た]中[なか]さん. Nunca tras tu propio nombre. A los niños se les dice ～ちゃん, a los chicos a menudo ～くん. Algunos títulos sustituyen a さん: 先[せん]生[せい] (profesor, médico)."
 
 [[rule]]
 title = { en = "Age: ～さい, なんさい / おいくつ", ru = "Возраст: ～さい, なんさい / おいくつ", uk = "Вік: ～さい, なんさい / おいくつ", es = "Edad: ～さい, なんさい / おいくつ" }
@@ -98,10 +98,10 @@ pattern = [
   { slot = "question", en = "なんさい / おいくつ", ru = "なんさい / おいくつ", uk = "なんさい / おいくつ", es = "なんさい / おいくつ" },
   { ja = "ですか" },
 ]
-explain.en = "Count years with the counter 歳 (さい). Ask ～は なんさいですか (plain) or ～は おいくつですか (polite, with respect). Watch the sound changes at 1, 8 and 10; 20 years old has its own word, はたち."
-explain.ru = "Годы считают счётным словом 歳 (さい). Спрашивают ～は なんさいですか (просто) или ～は おいくつですか (вежливо, с уважением). Следите за изменением звука на 1, 8 и 10; 20 лет — отдельное слово はたち."
-explain.uk = "Роки рахують лічильним словом 歳 (さい). Питають ～は なんさいですか (просто) або ～は おいくつですか (ввічливо, з повагою). Стежте за зміною звуку на 1, 8 і 10; 20 років — окреме слово はたち."
-explain.es = "Los años se cuentan con el contador 歳 (さい). Pregunta ～は なんさいですか (neutro) o ～は おいくつですか (cortés, con respeto). Fíjate en los cambios de sonido en 1, 8 y 10; los 20 años tienen su propia palabra, はたち."
+explain.en = "Count years with the counter 歳[さい] (さい). Ask ～は なんさいですか (plain) or ～は おいくつですか (polite, with respect). Watch the sound changes at 1, 8 and 10; 20 years old has its own word, はたち."
+explain.ru = "Годы считают счётным словом 歳[さい] (さい). Спрашивают ～は なんさいですか (просто) или ～は おいくつですか (вежливо, с уважением). Следите за изменением звука на 1, 8 и 10; 20 лет — отдельное слово はたち."
+explain.uk = "Роки рахують лічильним словом 歳[さい] (さい). Питають ～は なんさいですか (просто) або ～は おいくつですか (ввічливо, з повагою). Стежте за зміною звуку на 1, 8 і 10; 20 років — окреме слово はたち."
+explain.es = "Los años se cuentan con el contador 歳[さい] (さい). Pregunta ～は なんさいですか (neutro) o ～は おいくつですか (cortés, con respeto). Fíjate en los cambios de sonido en 1, 8 y 10; los 20 años tienen su propia palabra, はたち."
 table = { head = ["", "-歳[さい]"], rows = [
   ["1", "いっさい"], ["2", "にさい"], ["3", "さんさい"], ["4", "よんさい"], ["5", "ごさい"],
   ["6", "ろくさい"], ["7", "ななさい"], ["8", "はっさい"], ["9", "きゅうさい"], ["10", "じゅっさい、じっさい"],
@@ -114,10 +114,10 @@ example = [
 
 [[rule]]
 title = { en = "Numbers", ru = "Числа", uk = "Числа", es = "Números" }
-explain.en = "Japanese counts in units of ten thousand (万), not thousands: 10,000 = いちまん, 100,000 = じゅうまん, 1,000,000 = ひゃくまん.\n\n4 is usually よん and 9 usually きゅう (し and く sound like death and suffering). 7 is なな or しち.\n\nSound changes: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3,000 さんぜん, 8,000 はっせん. Zero is ゼロ or れい; in phone numbers often まる."
-explain.ru = "Японцы считают десятками тысяч (万), а не тысячами: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん.\n\n4 обычно よん, 9 обычно きゅう (し и く звучат как «смерть» и «страдание»). 7 — なな или しち.\n\nИзменения звука: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. Ноль — ゼロ или れい; в номерах телефонов часто まる."
-explain.uk = "Японці рахують десятками тисяч (万), а не тисячами: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん.\n\n4 зазвичай よん, 9 зазвичай きゅう (し і く звучать як «смерть» і «страждання»). 7 — なな або しち.\n\nЗміни звуку: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. Нуль — ゼロ або れい; у номерах телефонів часто まる."
-explain.es = "El japonés cuenta en unidades de diez mil (万), no de mil: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん.\n\nEl 4 suele ser よん y el 9 suele ser きゅう (し y く suenan como «muerte» y «sufrimiento»). El 7 es なな o しち.\n\nCambios de sonido: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. El cero es ゼロ o れい; en los números de teléfono, a menudo まる."
+explain.en = "Japanese counts in units of ten thousand (万[まん]), not thousands: 10,000 = いちまん, 100,000 = じゅうまん, 1,000,000 = ひゃくまん.\n\n4 is usually よん and 9 usually きゅう (し and く sound like death and suffering). 7 is なな or しち.\n\nSound changes: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3,000 さんぜん, 8,000 はっせん. Zero is ゼロ or れい; in phone numbers often まる."
+explain.ru = "Японцы считают десятками тысяч (万[まん]), а не тысячами: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん.\n\n4 обычно よん, 9 обычно きゅう (し и く звучат как «смерть» и «страдание»). 7 — なな или しち.\n\nИзменения звука: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. Ноль — ゼロ или れい; в номерах телефонов часто まる."
+explain.uk = "Японці рахують десятками тисяч (万[まん]), а не тисячами: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん.\n\n4 зазвичай よん, 9 зазвичай きゅう (し і く звучать як «смерть» і «страждання»). 7 — なな або しち.\n\nЗміни звуку: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. Нуль — ゼロ або れい; у номерах телефонів часто まる."
+explain.es = "El japonés cuenta en unidades de diez mil (万[まん]), no de mil: 10 000 = いちまん, 100 000 = じゅうまん, 1 000 000 = ひゃくまん.\n\nEl 4 suele ser よん y el 9 suele ser きゅう (し y く suenan como «muerte» y «sufrimiento»). El 7 es なな o しち.\n\nCambios de sonido: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 8000 はっせん. El cero es ゼロ o れい; en los números de teléfono, a menudo まる."
 table = { head = ["", "", "", ""], rows = [
   ["1 いち", "11 じゅういち", "100 ひゃく", "1,000 せん"],
   ["2 に", "12 じゅうに", "200 にひゃく", "2,000 にせん"],

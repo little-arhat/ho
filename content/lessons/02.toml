@@ -27,10 +27,10 @@ pattern = [
   { ja = "は" },
   { slot = "thing", en = "…です", ru = "…です", uk = "…です", es = "…です" },
 ]
-explain.en = "この, その, あの never stand alone: a noun always follows (この本 = this book). Same distances as これ, それ, あれ. Wrong: このは. Right: これは or この本は."
-explain.ru = "この, その, あの никогда не стоят одни: за ними всегда идёт существительное (この本 = эта книга). Расстояние то же, что у これ, それ, あれ. Неправильно: このは. Правильно: これは или この本は."
-explain.uk = "この, その, あの ніколи не стоять самі: за ними завжди йде іменник (この本 = ця книга). Відстань та сама, що в これ, それ, あれ. Неправильно: このは. Правильно: これは або この本は."
-explain.es = "この, その, あの nunca van solos: siempre les sigue un sustantivo (この本 = este libro). Las mismas distancias que これ, それ, あれ. Mal: このは. Bien: これは o この本は."
+explain.en = "この, その, あの never stand alone: a noun always follows (この本[ほん] = this book). Same distances as これ, それ, あれ. Wrong: このは. Right: これは or この本[ほん]は."
+explain.ru = "この, その, あの никогда не стоят одни: за ними всегда идёт существительное (この本[ほん] = эта книга). Расстояние то же, что у これ, それ, あれ. Неправильно: このは. Правильно: これは или この本[ほん]は."
+explain.uk = "この, その, あの ніколи не стоять самі: за ними завжди йде іменник (この本[ほん] = ця книга). Відстань та сама, що в これ, それ, あれ. Неправильно: このは. Правильно: これは або この本[ほん]は."
+explain.es = "この, その, あの nunca van solos: siempre les sigue un sustantivo (この本[ほん] = este libro). Las mismas distancias que これ, それ, あれ. Mal: このは. Bien: これは o この本[ほん]は."
 example = [
   { ja = "この本[ほん]は私[わたし]のです。", en = "This book is mine.", ru = "Эта книга моя.", uk = "Ця книга моя.", es = "Este libro es mío." },
   { ja = "あの人[ひと]はだれですか。", en = "Who is that person over there?", ru = "Кто вон тот человек?", uk = "Хто он та людина?", es = "¿Quién es aquella persona?" },
@@ -56,10 +56,10 @@ example = [
 
 [[rule]]
 title = { en = "N₁ の N₂: what kind / about what", ru = "N₁ の N₂: какой / о чём", uk = "N₁ の N₂: який / про що", es = "N₁ の N₂: de qué tipo / sobre qué" }
-explain.en = "の also says what something is about or what kind it is: コンピューターの本 = a book about computers, 日本語の本 = a Japanese(-language) book, 車の雑誌 = a car magazine. Ask with 何の: これは 何の本ですか."
-explain.ru = "の также говорит, о чём предмет или какого он рода: コンピューターの本 — книга о компьютерах, 日本語の本 — книга на японском, 車の雑誌 — автомобильный журнал. Вопрос: 何の: これは 何の本ですか."
-explain.uk = "の також каже, про що предмет або якого він роду: コンピューターの本 — книга про комп'ютери, 日本語の本 — книга японською, 車の雑誌 — автомобільний журнал. Питання: 何の: これは 何の本ですか."
-explain.es = "の también dice de qué trata algo o de qué tipo es: コンピューターの本 = un libro sobre ordenadores, 日本語の本 = un libro en japonés, 車の雑誌 = una revista de coches. Se pregunta con 何の: これは 何の本ですか."
+explain.en = "の also says what something is about or what kind it is: コンピューターの本[ほん] = a book about computers, 日[に]本[ほん]語[ご]の本[ほん] = a Japanese(-language) book, 車[くるま]の雑[ざっ]誌[し] = a car magazine. Ask with 何[なん]の: これは 何[なん]の本[ほん]ですか."
+explain.ru = "の также говорит, о чём предмет или какого он рода: コンピューターの本[ほん] — книга о компьютерах, 日[に]本[ほん]語[ご]の本[ほん] — книга на японском, 車[くるま]の雑[ざっ]誌[し] — автомобильный журнал. Вопрос: 何[なん]の: これは 何[なん]の本[ほん]ですか."
+explain.uk = "の також каже, про що предмет або якого він роду: コンピューターの本[ほん] — книга про комп'ютери, 日[に]本[ほん]語[ご]の本[ほん] — книга японською, 車[くるま]の雑[ざっ]誌[し] — автомобільний журнал. Питання: 何[なん]の: これは 何[なん]の本[ほん]ですか."
+explain.es = "の también dice de qué trata algo o de qué tipo es: コンピューターの本[ほん] = un libro sobre ordenadores, 日[に]本[ほん]語[ご]の本[ほん] = un libro en japonés, 車[くるま]の雑[ざっ]誌[し] = una revista de coches. Se pregunta con 何[なん]の: これは 何[なん]の本[ほん]ですか."
 example = [
   { ja = "これは車[くるま]の本[ほん]です。", en = "This is a book about cars.", ru = "Это книга об автомобилях.", uk = "Це книга про автомобілі.", es = "Este es un libro sobre coches." },
   { ja = "それは何[なん]の雑[ざっ]誌[し]ですか。", en = "What is that magazine about?", ru = "О чём этот журнал?", uk = "Про що цей журнал?", es = "¿De qué trata esa revista?" },
@@ -67,10 +67,10 @@ example = [
 
 [[rule]]
 title = { en = "なん: what", ru = "なん: что", uk = "なん: що", es = "なん: qué" }
-explain.en = "何 is read なん before です, の and counters (なんですか, なんの, なんさい), and なに elsewhere (なにを). It stands exactly where the answer will stand."
-explain.ru = "何 читается なん перед です, の и счётными словами (なんですか, なんの, なんさい), а в остальных случаях なに (なにを). Стоит там же, где будет ответ."
-explain.uk = "何 читається なん перед です, の і лічильними словами (なんですか, なんの, なんさい), а в інших випадках なに (なにを). Стоїть там само, де буде відповідь."
-explain.es = "何 se lee なん delante de です, の y los contadores (なんですか, なんの, なんさい), y なに en los demás casos (なにを). Va exactamente donde irá la respuesta."
+explain.en = "何[なに] is read なん before です, の and counters (なんですか, なんの, なんさい), and なに elsewhere (なにを). It stands exactly where the answer will stand."
+explain.ru = "何[なに] читается なん перед です, の и счётными словами (なんですか, なんの, なんさい), а в остальных случаях なに (なにを). Стоит там же, где будет ответ."
+explain.uk = "何[なに] читається なん перед です, の і лічильними словами (なんですか, なんの, なんさい), а в інших випадках なに (なにを). Стоїть там само, де буде відповідь."
+explain.es = "何[なに] se lee なん delante de です, の y los contadores (なんですか, なんの, なんさい), y なに en los demás casos (なにを). Va exactamente donde irá la respuesta."
 example = [
   { ja = "これは何[なん]ですか。", en = "What is this?", ru = "Что это?", uk = "Що це?", es = "¿Qué es esto?" },
   { ja = "名[めい]刺[し]です。", en = "It's a business card.", ru = "Это визитная карточка.", uk = "Це візитівка.", es = "Es una tarjeta de visita." },
@@ -88,11 +88,11 @@ example = [
 ]
 
 [[rule]]
-title = { en = "そうです / 違います: yes it is / no it isn't", ru = "そうです / 違います: да / нет", uk = "そうです / 違います: так / ні", es = "そうです / 違います: sí lo es / no lo es" }
-explain.en = "To a yes-no question about a noun, answer はい、そうです (yes, it is) or いいえ、違います (no, it isn't). そうですか with falling tone means \"I see\"."
-explain.ru = "На вопрос «да или нет» о существительном отвечают はい、そうです (да, так) или いいえ、違います (нет, не так). そうですか с понижением тона значит «понятно»."
-explain.uk = "На питання «так чи ні» про іменник відповідають はい、そうです (так) або いいえ、違います (ні, не так). そうですか зі зниженням тону означає «зрозуміло»."
-explain.es = "A una pregunta de sí o no sobre un sustantivo, responde はい、そうです (sí, lo es) o いいえ、違います (no, no lo es). そうですか con entonación descendente significa «ya veo»."
+title = { en = "そうです / 違[ちが]います: yes it is / no it isn't", ru = "そうです / 違[ちが]います: да / нет", uk = "そうです / 違[ちが]います: так / ні", es = "そうです / 違[ちが]います: sí lo es / no lo es" }
+explain.en = "To a yes-no question about a noun, answer はい、そうです (yes, it is) or いいえ、違[ちが]います (no, it isn't). そうですか with falling tone means \"I see\"."
+explain.ru = "На вопрос «да или нет» о существительном отвечают はい、そうです (да, так) или いいえ、違[ちが]います (нет, не так). そうですか с понижением тона значит «понятно»."
+explain.uk = "На питання «так чи ні» про іменник відповідають はい、そうです (так) або いいえ、違[ちが]います (ні, не так). そうですか зі зниженням тону означає «зрозуміло»."
+explain.es = "A una pregunta de sí o no sobre un sustantivo, responde はい、そうです (sí, lo es) o いいえ、違[ちが]います (no, no lo es). そうですか con entonación descendente significa «ya veo»."
 example = [
   { ja = "それはテレホンカードですか。", en = "Is that a telephone card?", ru = "Это телефонная карта?", uk = "Це телефонна картка?", es = "¿Eso es una tarjeta telefónica?" },
   { ja = "いいえ、違[ちが]います。", en = "No, it isn't.", ru = "Нет, не так.", uk = "Ні, не так.", es = "No, no lo es." },

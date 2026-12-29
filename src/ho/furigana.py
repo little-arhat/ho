@@ -15,6 +15,7 @@ from ho.errors import ContentError
 
 KANJI = "㐀-鿿豈-﫿々〆ヶ"
 _RUBY = re.compile(rf"([{KANJI}]+)\[([^\[\]]*)\]")
+_KANJI_RUN = re.compile(rf"[{KANJI}]+")
 _KANA = re.compile(r"[ぁ-ゖァ-ヺー]+")
 
 
@@ -44,6 +45,14 @@ def _plain(whole: str, chunk: str, out: list[Segment]) -> None:
     if "[" in chunk or "]" in chunk:
         raise ContentError(f"bracket without a kanji base in {whole!r}")
     out.append(Segment(chunk, None))
+
+
+def unread_kanji(text: str) -> str | None:
+    """The first run of kanji in `text` written without a reading, if any."""
+    for seg in parse(text):
+        if seg.ruby is None and (m := _KANJI_RUN.search(seg.text)):
+            return m.group()
+    return None
 
 
 def plain(text: str) -> str:

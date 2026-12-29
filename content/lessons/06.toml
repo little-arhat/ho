@@ -11,10 +11,10 @@ pattern = [
   { ja = "を" },
   { slot = "verb", en = "verb", ru = "глагол", uk = "дієслово", es = "verbo" },
 ]
-explain.en = "を (read o) marks what the action is done to: ごはんを 食べます = I eat a meal. Some verbs take a different particle: 友達に 会います (meet a friend) uses に."
-explain.ru = "を (читается «о») отмечает, на что направлено действие, как винительный падеж: ごはんを 食べます — ем еду. Некоторые глаголы берут другую частицу: 友達に 会います (встретиться с другом) — с に."
-explain.uk = "を (читається «о») позначає, на що спрямована дія, як знахідний відмінок: ごはんを 食べます — їм їжу. Деякі дієслова беруть іншу частку: 友達に 会います (зустрітися з другом) — з に."
-explain.es = "を (se lee o) marca aquello sobre lo que recae la acción: ごはんを 食べます = como. Algunos verbos llevan otra partícula: 友達に 会います (ver a un amigo) usa に."
+explain.en = "を (read o) marks what the action is done to: ごはんを 食[た]べます = I eat a meal. Some verbs take a different particle: 友[とも]達[だち]に 会[あ]います (meet a friend) uses に."
+explain.ru = "を (читается «о») отмечает, на что направлено действие, как винительный падеж: ごはんを 食[た]べます — ем еду. Некоторые глаголы берут другую частицу: 友[とも]達[だち]に 会[あ]います (встретиться с другом) — с に."
+explain.uk = "を (читається «о») позначає, на що спрямована дія, як знахідний відмінок: ごはんを 食[た]べます — їм їжу. Деякі дієслова беруть іншу частку: 友[とも]達[だち]に 会[あ]います (зустрітися з другом) — з に."
+explain.es = "を (se lee o) marca aquello sobre lo que recae la acción: ごはんを 食[た]べます = como. Algunos verbos llevan otra partícula: 友[とも]達[だち]に 会[あ]います (ver a un amigo) usa に."
 example = [
   { ja = "わたしはジュースを飲[の]みます。", en = "I drink juice.", ru = "Я пью сок.", uk = "Я п'ю сік.", es = "Bebo zumo." },
   { ja = "毎[まい]朝[あさ]新[しん]聞[ぶん]を読[よ]みます。", en = "I read the newspaper every morning.", ru = "Каждое утро я читаю газету.", uk = "Щоранку я читаю газету.", es = "Leo el periódico cada mañana." },
@@ -22,10 +22,10 @@ example = [
 
 [[rule]]
 title = { en = "N を します: do, play", ru = "N を します: делать, играть", uk = "N を します: робити, грати", es = "N を します: hacer, jugar" }
-explain.en = "します (do) makes verbs from many nouns: テニスを します = play tennis, 宿題を します = do homework, お花見を します = go cherry-blossom viewing. Ask what someone does with 何を しますか."
-explain.ru = "します (делать) образует глаголы от многих существительных: テニスを します — играть в теннис, 宿題を します — делать уроки, お花見を します — любоваться сакурой. Вопрос: 何を しますか — что делаете?"
-explain.uk = "します (робити) утворює дієслова від багатьох іменників: テニスを します — грати в теніс, 宿題を します — робити уроки, お花見を します — милуватися сакурою. Питання: 何を しますか — що робите?"
-explain.es = "します (hacer) forma verbos a partir de muchos sustantivos: テニスを します = jugar al tenis, 宿題を します = hacer los deberes, お花見を します = ir a ver los cerezos en flor. Para preguntar qué hace alguien: 何を しますか."
+explain.en = "します (do) makes verbs from many nouns: テニスを します = play tennis, 宿[しゅく]題[だい]を します = do homework, お花[はな]見[み]を します = go cherry-blossom viewing. Ask what someone does with 何[なに]を しますか."
+explain.ru = "します (делать) образует глаголы от многих существительных: テニスを します — играть в теннис, 宿[しゅく]題[だい]を します — делать уроки, お花[はな]見[み]を します — любоваться сакурой. Вопрос: 何[なに]を しますか — что делаете?"
+explain.uk = "します (робити) утворює дієслова від багатьох іменників: テニスを します — грати в теніс, 宿[しゅく]題[だい]を します — робити уроки, お花[はな]見[み]を します — милуватися сакурою. Питання: 何[なに]を しますか — що робите?"
+explain.es = "します (hacer) forma verbos a partir de muchos sustantivos: テニスを します = jugar al tenis, 宿[しゅく]題[だい]を します = hacer los deberes, お花[はな]見[み]を します = ir a ver los cerezos en flor. Para preguntar qué hace alguien: 何[なに]を しますか."
 example = [
   { ja = "日[にち]曜[よう]日[び]何[なに]をしますか。", en = "What do you do on Sundays?", ru = "Что вы делаете в воскресенье?", uk = "Що ви робите в неділю?", es = "¿Qué haces los domingos?" },
   { ja = "テニスをします。", en = "I play tennis.", ru = "Играю в теннис.", uk = "Граю в теніс.", es = "Juego al tenis." },
@@ -40,10 +40,10 @@ pattern = [
   { ja = "を" },
   { slot = "verb", en = "verb", ru = "глагол", uk = "дієслово", es = "verbo" },
 ]
-explain.en = "で after a place marks where an action takes place: デパートで 紅茶を 買いました = I bought tea at the department store. Do not confuse with へ (direction of movement): デパートへ 行きます = I go to the department store."
-explain.ru = "で после места отмечает, где происходит действие: デパートで 紅茶を 買いました — я купил чай в универмаге. Не путайте с へ (направление движения): デパートへ 行きます — иду в универмаг."
-explain.uk = "で після місця позначає, де відбувається дія: デパートで 紅茶を 買いました — я купив чай в універмазі. Не плутайте з へ (напрямок руху): デパートへ 行きます — іду до універмагу."
-explain.es = "で después de un lugar marca dónde ocurre una acción: デパートで 紅茶を 買いました = compré té en los grandes almacenes. No lo confundas con へ (dirección del movimiento): デパートへ 行きます = voy a los grandes almacenes."
+explain.en = "で after a place marks where an action takes place: デパートで 紅[こう]茶[ちゃ]を 買[か]いました = I bought tea at the department store. Do not confuse with へ (direction of movement): デパートへ 行[い]きます = I go to the department store."
+explain.ru = "で после места отмечает, где происходит действие: デパートで 紅[こう]茶[ちゃ]を 買[か]いました — я купил чай в универмаге. Не путайте с へ (направление движения): デパートへ 行[い]きます — иду в универмаг."
+explain.uk = "で після місця позначає, де відбувається дія: デパートで 紅[こう]茶[ちゃ]を 買[か]いました — я купив чай в універмазі. Не плутайте з へ (напрямок руху): デパートへ 行[い]きます — іду до універмагу."
+explain.es = "で después de un lugar marca dónde ocurre una acción: デパートで 紅[こう]茶[ちゃ]を 買[か]いました = compré té en los grandes almacenes. No lo confundas con へ (dirección del movimiento): デパートへ 行[い]きます = voy a los grandes almacenes."
 example = [
   { ja = "デパートで紅[こう]茶[ちゃ]を買[か]いました。", en = "I bought black tea at the department store.", ru = "Я купил чай в универмаге.", uk = "Я купив чай в універмазі.", es = "Compré té negro en los grandes almacenes." },
   { ja = "どこで紅[こう]茶[ちゃ]を買[か]いましたか。", en = "Where did you buy the tea?", ru = "Где вы купили чай?", uk = "Де ви купили чай?", es = "¿Dónde compraste el té?" },
@@ -51,10 +51,10 @@ example = [
 
 [[rule]]
 title = { en = "V ませんか: won't you…? (inviting)", ru = "V ませんか: не хотите ли…? (приглашение)", uk = "V ませんか: чи не хочете…? (запрошення)", es = "V ませんか: ¿por qué no…? (invitar)" }
-explain.en = "The negative question ～ませんか is a polite invitation: いっしょに 京都へ 行きませんか = won't you come to Kyoto with me? It is softer than a direct question, because it leaves room to say no."
-explain.ru = "Отрицательный вопрос ～ませんか — вежливое приглашение: いっしょに 京都へ 行きませんか — не хотите поехать со мной в Киото? Это мягче прямого вопроса: оставляет место для отказа, как русское «не хотите ли…»."
-explain.uk = "Заперечне питання ～ませんか — ввічливе запрошення: いっしょに 京都へ 行きませんか — чи не хочете поїхати зі мною до Кіото? Це м'якше за пряме питання: лишає місце для відмови, як українське «чи не хотіли б…»."
-explain.es = "La pregunta negativa ～ませんか es una invitación cortés: いっしょに 京都へ 行きませんか = ¿por qué no vienes a Kioto conmigo? Es más suave que una pregunta directa, porque deja sitio para decir que no."
+explain.en = "The negative question ～ませんか is a polite invitation: いっしょに 京[きょう]都[と]へ 行[い]きませんか = won't you come to Kyoto with me? It is softer than a direct question, because it leaves room to say no."
+explain.ru = "Отрицательный вопрос ～ませんか — вежливое приглашение: いっしょに 京[きょう]都[と]へ 行[い]きませんか — не хотите поехать со мной в Киото? Это мягче прямого вопроса: оставляет место для отказа, как русское «не хотите ли…»."
+explain.uk = "Заперечне питання ～ませんか — ввічливе запрошення: いっしょに 京[きょう]都[と]へ 行[い]きませんか — чи не хочете поїхати зі мною до Кіото? Це м'якше за пряме питання: лишає місце для відмови, як українське «чи не хотіли б…»."
+explain.es = "La pregunta negativa ～ませんか es una invitación cortés: いっしょに 京[きょう]都[と]へ 行[い]きませんか = ¿por qué no vienes a Kioto conmigo? Es más suave que una pregunta directa, porque deja sitio para decir que no."
 example = [
   { ja = "いっしょに京[きょう]都[と]へ行[い]きませんか。", en = "Won't you come to Kyoto with me?", ru = "Не хотите поехать со мной в Киото?", uk = "Чи не хочете поїхати зі мною до Кіото?", es = "¿Por qué no vienes a Kioto conmigo?" },
   { ja = "ええ、いいですね。", en = "Yes, that sounds good.", ru = "Да, с удовольствием.", uk = "Так, залюбки.", es = "Sí, buena idea." },
@@ -62,10 +62,10 @@ example = [
 
 [[rule]]
 title = { en = "V ましょう: let's…", ru = "V ましょう: давайте…", uk = "V ましょう: давайте…", es = "V ましょう: vamos a…" }
-explain.en = "～ましょう = let's do it. It answers an invitation or makes a suggestion when the other person is already on board: ちょっと 休みましょう = let's take a short break."
-explain.ru = "～ましょう — «давайте сделаем». Отвечает на приглашение или предлагает, когда собеседник уже согласен: ちょっと 休みましょう — давайте немного отдохнём."
-explain.uk = "～ましょう — «давайте зробимо». Відповідає на запрошення або пропонує, коли співрозмовник уже згоден: ちょっと 休みましょう — давайте трохи відпочинемо."
-explain.es = "～ましょう = hagámoslo. Responde a una invitación o propone algo cuando el otro ya está de acuerdo: ちょっと 休みましょう = descansemos un poco."
+explain.en = "～ましょう = let's do it. It answers an invitation or makes a suggestion when the other person is already on board: ちょっと 休[やす]みましょう = let's take a short break."
+explain.ru = "～ましょう — «давайте сделаем». Отвечает на приглашение или предлагает, когда собеседник уже согласен: ちょっと 休[やす]みましょう — давайте немного отдохнём."
+explain.uk = "～ましょう — «давайте зробимо». Відповідає на запрошення або пропонує, коли співрозмовник уже згоден: ちょっと 休[やす]みましょう — давайте трохи відпочинемо."
+explain.es = "～ましょう = hagámoslo. Responde a una invitación o propone algo cuando el otro ya está de acuerdo: ちょっと 休[やす]みましょう = descansemos un poco."
 example = [
   { ja = "ちょっと休[やす]みましょう。", en = "Let's take a short break.", ru = "Давайте немного отдохнём.", uk = "Давайте трохи відпочинемо.", es = "Descansemos un poco." },
   { ja = "どこで会[あ]いましょうか。", en = "Where shall we meet?", ru = "Где встретимся?", uk = "Де зустрінемося?", es = "¿Dónde quedamos?" },
@@ -79,10 +79,10 @@ pattern = [
   { slot = "verb", en = "verb", ru = "глагол", uk = "дієслово", es = "verbo" },
   { ja = "ませんか" },
 ]
-explain.en = "でも after a noun in an invitation means \"…or something\": it keeps the offer light (コーヒーでも 飲みませんか = how about a coffee or something?).\n\nでも replaces を. ～ましょうか with か offers to do something for the other person: 消しましょうか = shall I turn it off?"
-explain.ru = "でも после существительного в приглашении значит «…или что-нибудь такое» и делает его ненавязчивым (コーヒーでも 飲みませんか — не выпить ли кофе или чего-нибудь?).\n\nでも заменяет を. ～ましょうか с か предлагает что-то сделать для собеседника: 消しましょうか — выключить?"
-explain.uk = "でも після іменника в запрошенні означає «…чи щось таке» і робить його ненав'язливим (コーヒーでも 飲みませんか — може, вип'ємо кави чи чогось?).\n\nでも заміняє を. ～ましょうか з か пропонує щось зробити для співрозмовника: 消しましょうか — вимкнути?"
-explain.es = "でも después de un sustantivo en una invitación significa «…o algo»: hace la oferta más ligera (コーヒーでも 飲みませんか = ¿tomamos un café o algo?).\n\nでも sustituye a を. ～ましょうか con か ofrece hacer algo por el otro: 消しましょうか = ¿la apago?"
+explain.en = "でも after a noun in an invitation means \"…or something\": it keeps the offer light (コーヒーでも 飲[の]みませんか = how about a coffee or something?).\n\nでも replaces を. ～ましょうか with か offers to do something for the other person: 消[け]しましょうか = shall I turn it off?"
+explain.ru = "でも после существительного в приглашении значит «…или что-нибудь такое» и делает его ненавязчивым (コーヒーでも 飲[の]みませんか — не выпить ли кофе или чего-нибудь?).\n\nでも заменяет を. ～ましょうか с か предлагает что-то сделать для собеседника: 消[け]しましょうか — выключить?"
+explain.uk = "でも після іменника в запрошенні означає «…чи щось таке» і робить його ненав'язливим (コーヒーでも 飲[の]みませんか — може, вип'ємо кави чи чогось?).\n\nでも заміняє を. ～ましょうか з か пропонує щось зробити для співрозмовника: 消[け]しましょうか — вимкнути?"
+explain.es = "でも después de un sustantivo en una invitación significa «…o algo»: hace la oferta más ligera (コーヒーでも 飲[の]みませんか = ¿tomamos un café o algo?).\n\nでも sustituye a を. ～ましょうか con か ofrece hacer algo por el otro: 消[け]しましょうか = ¿la apago?"
 example = [
   { ja = "コーヒーでも飲[の]みませんか。", en = "How about a coffee or something?", ru = "Не выпить ли кофе или чего-нибудь?", uk = "Може, вип'ємо кави чи чогось?", es = "¿Tomamos un café o algo?" },
   { ja = "すしでも食[た]べませんか。", en = "How about some sushi or something?", ru = "Не поесть ли суши или чего-нибудь?", uk = "Може, поїмо суші чи щось таке?", es = "¿Comemos sushi o algo?" },
@@ -90,27 +90,27 @@ example = [
 ]
 
 [[rule]]
-title = { en = "Order of events: 先に… 次に…, それから", ru = "Порядок действий: 先に… 次に…, それから", uk = "Порядок дій: 先に… 次に…, それから", es = "Orden de los hechos: 先に… 次に…, それから" }
-explain.en = "先に (さきに) = first, 次に (つぎに) = next, それから = and then, after that. Don't mix it up with これから = from now on, starting now."
-explain.ru = "先に (さきに) — сначала, 次に (つぎに) — затем, それから — а потом, после этого. Не путайте с これから — с этого момента, сейчас начнём."
-explain.uk = "先に (さきに) — спершу, 次に (つぎに) — далі, それから — а потім, після цього. Не плутайте з これから — відтепер, зараз почнемо."
-explain.es = "先に (さきに) = primero, 次に (つぎに) = después, それから = y luego, después de eso. No lo confundas con これから = a partir de ahora."
+title = { en = "Order of events: 先[さき]に… 次[つぎ]に…, それから", ru = "Порядок действий: 先[さき]に… 次[つぎ]に…, それから", uk = "Порядок дій: 先[さき]に… 次[つぎ]に…, それから", es = "Orden de los hechos: 先[さき]に… 次[つぎ]に…, それから" }
+explain.en = "先[さき]に (さきに) = first, 次[つぎ]に (つぎに) = next, それから = and then, after that. Don't mix it up with これから = from now on, starting now."
+explain.ru = "先[さき]に (さきに) — сначала, 次[つぎ]に (つぎに) — затем, それから — а потом, после этого. Не путайте с これから — с этого момента, сейчас начнём."
+explain.uk = "先[さき]に (さきに) — спершу, 次[つぎ]に (つぎに) — далі, それから — а потім, після цього. Не плутайте з これから — відтепер, зараз почнемо."
+explain.es = "先[さき]に (さきに) = primero, 次[つぎ]に (つぎに) = después, それから = y luego, después de eso. No lo confundas con これから = a partir de ahora."
 example = [
   { ja = "先[さき]に宿[しゅく]題[だい]をします。次[つぎ]に、晩[ばん]ご飯[はん]を食[た]べます。", en = "First I do my homework. Next, I have dinner.", ru = "Сначала делаю домашнее задание. Затем ужинаю.", uk = "Спершу роблю домашнє завдання. Далі вечеряю.", es = "Primero hago los deberes. Después ceno." },
   { ja = "それからCDを聞[き]きます。", en = "After that I listen to a CD.", ru = "А потом слушаю CD.", uk = "А потім слухаю CD.", es = "Luego escucho un CD." },
 ]
 
 [[rule]]
-title = { en = "N の 後で: after N", ru = "N の 後で: после N", uk = "N の 後で: після N", es = "N の 後で: después de N" }
+title = { en = "N の 後[あと]で: after N", ru = "N の 後[あと]で: после N", uk = "N の 後[あと]で: після N", es = "N の 後[あと]で: después de N" }
 pattern = [
   { slot = "event", en = "event", ru = "событие", uk = "подія", es = "evento" },
   { ja = "の後[あと]で" },
   { slot = "action", en = "what you do", ru = "что делаете", uk = "що робите", es = "lo que haces" },
 ]
-explain.en = "後で (あとで) = later. After an event noun with の it means \"after\": 授業の 後で = after class, 食事の 後で = after the meal. The whole phrase sits where a time word would: 授業の 後で 散歩します = after class I take a walk."
-explain.ru = "後で (あとで) — потом. После существительного-события с の — «после»: 授業の 後で — после занятия, 食事の 後で — после еды. Вся группа стоит там, где стояло бы слово времени: 授業の 後で 散歩します — после занятия гуляю."
-explain.uk = "後で (あとで) — потім. Після іменника-події з の — «після»: 授業の 後で — після заняття, 食事の 後で — після їжі. Уся група стоїть там, де стояло б слово часу: 授業の 後で 散歩します — після заняття гуляю."
-explain.es = "後で (あとで) = luego. Tras un sustantivo de evento con の significa «después de»: 授業の 後で = después de clase, 食事の 後で = después de comer. Toda la expresión va donde iría una palabra de tiempo: 授業の 後で 散歩します = después de clase doy un paseo."
+explain.en = "後[あと]で (あとで) = later. After an event noun with の it means \"after\": 授[じゅ]業[ぎょう]の 後[あと]で = after class, 食[しょく]事[じ]の 後[あと]で = after the meal. The whole phrase sits where a time word would: 授[じゅ]業[ぎょう]の 後[あと]で 散[さん]歩[ぽ]します = after class I take a walk."
+explain.ru = "後[あと]で (あとで) — потом. После существительного-события с の — «после»: 授[じゅ]業[ぎょう]の 後[あと]で — после занятия, 食[しょく]事[じ]の 後[あと]で — после еды. Вся группа стоит там, где стояло бы слово времени: 授[じゅ]業[ぎょう]の 後[あと]で 散[さん]歩[ぽ]します — после занятия гуляю."
+explain.uk = "後[あと]で (あとで) — потім. Після іменника-події з の — «після»: 授[じゅ]業[ぎょう]の 後[あと]で — після заняття, 食[しょく]事[じ]の 後[あと]で — після їжі. Уся група стоїть там, де стояло б слово часу: 授[じゅ]業[ぎょう]の 後[あと]で 散[さん]歩[ぽ]します — після заняття гуляю."
+explain.es = "後[あと]で (あとで) = luego. Tras un sustantivo de evento con の significa «después de»: 授[じゅ]業[ぎょう]の 後[あと]で = después de clase, 食[しょく]事[じ]の 後[あと]で = después de comer. Toda la expresión va donde iría una palabra de tiempo: 授[じゅ]業[ぎょう]の 後[あと]で 散[さん]歩[ぽ]します = después de clase doy un paseo."
 example = [
   { ja = "日[に]本[ほん]語[ご]の授[じゅ]業[ぎょう]の後[あと]で、何[なに]をしますか。", en = "What do you do after the Japanese class?", ru = "Что вы делаете после урока японского?", uk = "Що ви робите після уроку японської?", es = "¿Qué haces después de la clase de japonés?" },
   { ja = "授[じゅ]業[ぎょう]の後[あと]で、公[こう]園[えん]を散[さん]歩[ぽ]します。", en = "After class I take a walk in the park.", ru = "После занятия я гуляю в парке.", uk = "Після заняття я гуляю в парку.", es = "Después de clase doy un paseo por el parque." },
@@ -118,11 +118,11 @@ example = [
 ]
 
 [[rule]]
-title = { en = "Something, somewhere, someone: 何か・どこか・誰か", ru = "Что-то, где-то, кто-то: 何か・どこか・誰か", uk = "Щось, десь, хтось: 何か・どこか・誰か", es = "Algo, algún sitio, alguien: 何か・どこか・誰か" }
-explain.en = "A question word + か makes an indefinite word: 何か = something / anything, どこか = somewhere / anywhere, 誰か = someone / anyone. Compare question word + も + negative (lesson 5): 何も しません = I do nothing."
-explain.ru = "Вопросительное слово + か даёт неопределённое слово: 何か — что-то / что-нибудь, どこか — где-то / куда-нибудь, 誰か — кто-то / кто-нибудь. Сравните: вопр. слово + も + отрицание (урок 5): 何も しません — ничего не делаю."
-explain.uk = "Питальне слово + か дає неозначене слово: 何か — щось / що-небудь, どこか — десь / кудись, 誰か — хтось / хто-небудь. Порівняйте: пит. слово + も + заперечення (урок 5): 何も しません — нічого не роблю."
-explain.es = "Una palabra interrogativa + か forma un indefinido: 何か = algo, どこか = algún sitio, 誰か = alguien. Compáralo con palabra interrogativa + も + negativo (lección 5): 何も しません = no hago nada."
+title = { en = "Something, somewhere, someone: 何[なに]か・どこか・誰[だれ]か", ru = "Что-то, где-то, кто-то: 何[なに]か・どこか・誰[だれ]か", uk = "Щось, десь, хтось: 何[なに]か・どこか・誰[だれ]か", es = "Algo, algún sitio, alguien: 何[なに]か・どこか・誰[だれ]か" }
+explain.en = "A question word + か makes an indefinite word: 何[なに]か = something / anything, どこか = somewhere / anywhere, 誰[だれ]か = someone / anyone. Compare question word + も + negative (lesson 5): 何[なに]も しません = I do nothing."
+explain.ru = "Вопросительное слово + か даёт неопределённое слово: 何[なに]か — что-то / что-нибудь, どこか — где-то / куда-нибудь, 誰[だれ]か — кто-то / кто-нибудь. Сравните: вопр. слово + も + отрицание (урок 5): 何[なに]も しません — ничего не делаю."
+explain.uk = "Питальне слово + か дає неозначене слово: 何[なに]か — щось / що-небудь, どこか — десь / кудись, 誰[だれ]か — хтось / хто-небудь. Порівняйте: пит. слово + も + заперечення (урок 5): 何[なに]も しません — нічого не роблю."
+explain.es = "Una palabra interrogativa + か forma un indefinido: 何[なに]か = algo, どこか = algún sitio, 誰[だれ]か = alguien. Compáralo con palabra interrogativa + も + negativo (lección 5): 何[なに]も しません = no hago nada."
 example = [
   { ja = "いっしょに何[なに]かしませんか。", en = "Shall we do something together?", ru = "Давайте что-нибудь сделаем вместе?", uk = "Давайте щось зробимо разом?", es = "¿Hacemos algo juntos?" },
   { ja = "一[いっ]緒[しょ]にどこか行[い]きませんか。", en = "Shall we go somewhere together?", ru = "Не хотите куда-нибудь сходить вместе?", uk = "Чи не хочете кудись сходити разом?", es = "¿Vamos a algún sitio juntos?" },
@@ -130,11 +130,11 @@ example = [
 ]
 
 [[rule]]
-title = { en = "How often: いつも, よく, 時々, あまり, めったに, 一度も", ru = "Как часто: いつも, よく, 時々, あまり, めったに, 一度も", uk = "Як часто: いつも, よく, 時々, あまり, めったに, 一度も", es = "Con qué frecuencia: いつも, よく, 時々, あまり, めったに, 一度も" }
-explain.en = "From always to never: いつも (always), よく (often), 時々 (sometimes) go with a positive verb. あまり (not much), めったに (rarely), 一度も (not once) need a negative verb: めったに 飲みません."
-explain.ru = "От «всегда» до «никогда»: いつも (всегда), よく (часто), 時々 (иногда) — с утвердительным глаголом. あまり (не очень), めったに (редко), 一度も (ни разу) — только с отрицательным: めったに 飲みません."
-explain.uk = "Від «завжди» до «ніколи»: いつも (завжди), よく (часто), 時々 (іноді) — зі ствердним дієсловом. あまり (не дуже), めったに (рідко), 一度も (жодного разу) — лише із заперечним: めったに 飲みません."
-explain.es = "De siempre a nunca: いつも (siempre), よく (a menudo), 時々 (a veces) van con verbo en afirmativo. あまり (no mucho), めったに (casi nunca), 一度も (ni una vez) necesitan verbo en negativo: めったに 飲みません."
+title = { en = "How often: いつも, よく, 時[とき]々[どき], あまり, めったに, 一[いち]度[ど]も", ru = "Как часто: いつも, よく, 時[とき]々[どき], あまり, めったに, 一[いち]度[ど]も", uk = "Як часто: いつも, よく, 時[とき]々[どき], あまり, めったに, 一[いち]度[ど]も", es = "Con qué frecuencia: いつも, よく, 時[とき]々[どき], あまり, めったに, 一[いち]度[ど]も" }
+explain.en = "From always to never: いつも (always), よく (often), 時[とき]々[どき] (sometimes) go with a positive verb. あまり (not much), めったに (rarely), 一[いち]度[ど]も (not once) need a negative verb: めったに 飲[の]みません."
+explain.ru = "От «всегда» до «никогда»: いつも (всегда), よく (часто), 時[とき]々[どき] (иногда) — с утвердительным глаголом. あまり (не очень), めったに (редко), 一[いち]度[ど]も (ни разу) — только с отрицательным: めったに 飲[の]みません."
+explain.uk = "Від «завжди» до «ніколи»: いつも (завжди), よく (часто), 時[とき]々[どき] (іноді) — зі ствердним дієсловом. あまり (не дуже), めったに (рідко), 一[いち]度[ど]も (жодного разу) — лише із заперечним: めったに 飲[の]みません."
+explain.es = "De siempre a nunca: いつも (siempre), よく (a menudo), 時[とき]々[どき] (a veces) van con verbo en afirmativo. あまり (no mucho), めったに (casi nunca), 一[いち]度[ど]も (ni una vez) necesitan verbo en negativo: めったに 飲[の]みません."
 example = [
   { ja = "時[とき]々[どき]お酒[さけ]を飲[の]みます。", en = "I sometimes drink alcohol.", ru = "Иногда я пью алкоголь.", uk = "Іноді я п'ю алкоголь.", es = "A veces bebo alcohol." },
   { ja = "めったにテレビを見[み]ません。", en = "I rarely watch TV.", ru = "Я редко смотрю телевизор.", uk = "Я рідко дивлюся телевізор.", es = "Casi nunca veo la tele." },

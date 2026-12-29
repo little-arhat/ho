@@ -9,10 +9,10 @@ pattern = [
   { ja = "で" },
   { slot = "verb", en = "verb", ru = "глагол", uk = "дієслово", es = "verbo" },
 ]
-explain.en = "で after a tool or method says what you do it with: はしで 食べます = I eat with chopsticks. Languages work the same way: 日本語で 書きます = I write in Japanese. (Lesson 5's で for transport is the same idea.)"
-explain.ru = "で после инструмента или способа говорит, чем делают: はしで 食べます — ем палочками. С языками так же: 日本語で 書きます — пишу по-японски. (で транспорта из 5-го урока — та же идея.)"
-explain.uk = "で після інструмента чи способу каже, чим роблять: はしで 食べます — їм паличками. З мовами так само: 日本語で 書きます — пишу японською. (で транспорту з 5-го уроку — та сама ідея.)"
-explain.es = "で después de una herramienta o un método dice con qué lo haces: はしで 食べます = como con palillos. Con los idiomas funciona igual: 日本語で 書きます = escribo en japonés. (El で del transporte de la lección 5 es la misma idea.)"
+explain.en = "で after a tool or method says what you do it with: はしで 食[た]べます = I eat with chopsticks. Languages work the same way: 日[に]本[ほん]語[ご]で 書[か]きます = I write in Japanese. (Lesson 5's で for transport is the same idea.)"
+explain.ru = "で после инструмента или способа говорит, чем делают: はしで 食[た]べます — ем палочками. С языками так же: 日[に]本[ほん]語[ご]で 書[か]きます — пишу по-японски. (で транспорта из 5-го урока — та же идея.)"
+explain.uk = "で після інструмента чи способу каже, чим роблять: はしで 食[た]べます — їм паличками. З мовами так само: 日[に]本[ほん]語[ご]で 書[か]きます — пишу японською. (で транспорту з 5-го уроку — та сама ідея.)"
+explain.es = "で después de una herramienta o un método dice con qué lo haces: はしで 食[た]べます = como con palillos. Con los idiomas funciona igual: 日[に]本[ほん]語[ご]で 書[か]きます = escribo en japonés. (El で del transporte de la lección 5 es la misma idea.)"
 example = [
   { ja = "はしで食[た]べます。", en = "I eat with chopsticks.", ru = "Ем палочками.", uk = "Їм паличками.", es = "Como con palillos." },
   { ja = "はさみで紙[かみ]を切[き]ります。", en = "I cut paper with scissors.", ru = "Режу бумагу ножницами.", uk = "Ріжу папір ножицями.", es = "Corto papel con tijeras." },
@@ -20,19 +20,19 @@ example = [
 ]
 
 [[rule]]
-title = { en = "「X」は ～語で 「Y」です: X in (a language) is Y", ru = "「X」は ～語で 「Y」です: X на (языке) — Y", uk = "「X」は ～語で 「Y」です: X (мовою) — Y", es = "「X」は ～語で 「Y」です: X en (un idioma) es Y" }
+title = { en = "「X」は ～語[ご]で 「Y」です: X in (a language) is Y", ru = "「X」は ～語[ご]で 「Y」です: X на (языке) — Y", uk = "「X」は ～語[ご]で 「Y」です: X (мовою) — Y", es = "「X」は ～語[ご]で 「Y」です: X en (un idioma) es Y" }
 pattern = [
   { slot = "word", en = "「word」", ru = "「слово」", uk = "「слово」", es = "「palabra」" },
   { ja = "は" },
-  { slot = "language", en = "～語", ru = "～語", uk = "～語", es = "～語" },
+  { slot = "language", en = "～語[ご]", ru = "～語[ご]", uk = "～語[ご]", es = "～語[ご]" },
   { ja = "で" },
-  { slot = "translation", en = "「word」/ 何", ru = "「слово」/ 何", uk = "「слово」/ 何", es = "「palabra」/ 何" },
+  { slot = "translation", en = "「word」/ 何[なに]", ru = "「слово」/ 何[なに]", uk = "「слово」/ 何[なに]", es = "「palabra」/ 何[なに]" },
   { ja = "です" },
 ]
-explain.en = "To say what a word is in another language, put the word first with は, the language with で, and the translation before です: 「ありがとう」は 英語で 「Thank you」です。 To ask, put 何 in the translation's place: 「ありがとう」は 英語で 何ですか。 The answer can be just the word: 「Thank you」です。"
-explain.ru = "Чтобы сказать, как слово звучит на другом языке, ставьте слово с は, язык с で и перевод перед です: 「ありがとう」は 英語で 「Thank you」です。 Чтобы спросить, ставьте 何 на место перевода: 「ありがとう」は 英語で 何ですか。 В ответе можно назвать только слово: 「Thank you」です。"
-explain.uk = "Щоб сказати, як слово звучить іншою мовою, ставте слово з は, мову з で і переклад перед です: 「ありがとう」は 英語で 「Thank you」です。 Щоб запитати, ставте 何 на місце перекладу: 「ありがとう」は 英語で 何ですか。 У відповіді можна назвати лише слово: 「Thank you」です。"
-explain.es = "Para decir cómo es una palabra en otro idioma, pon la palabra con は, el idioma con で y la traducción antes de です: 「ありがとう」は 英語で 「Thank you」です。 Para preguntar, pon 何 en lugar de la traducción: 「ありがとう」は 英語で 何ですか。 La respuesta puede ser solo la palabra: 「Thank you」です。"
+explain.en = "To say what a word is in another language, put the word first with は, the language with で, and the translation before です: 「ありがとう」は 英[えい]語[ご]で 「Thank you」です。 To ask, put 何[なに] in the translation's place: 「ありがとう」は 英[えい]語[ご]で 何[なん]ですか。 The answer can be just the word: 「Thank you」です。"
+explain.ru = "Чтобы сказать, как слово звучит на другом языке, ставьте слово с は, язык с で и перевод перед です: 「ありがとう」は 英[えい]語[ご]で 「Thank you」です。 Чтобы спросить, ставьте 何[なに] на место перевода: 「ありがとう」は 英[えい]語[ご]で 何[なん]ですか。 В ответе можно назвать только слово: 「Thank you」です。"
+explain.uk = "Щоб сказати, як слово звучить іншою мовою, ставте слово з は, мову з で і переклад перед です: 「ありがとう」は 英[えい]語[ご]で 「Thank you」です。 Щоб запитати, ставте 何[なに] на місце перекладу: 「ありがとう」は 英[えい]語[ご]で 何[なん]ですか。 У відповіді можна назвати лише слово: 「Thank you」です。"
+explain.es = "Para decir cómo es una palabra en otro idioma, pon la palabra con は, el idioma con で y la traducción antes de です: 「ありがとう」は 英[えい]語[ご]で 「Thank you」です。 Para preguntar, pon 何[なに] en lugar de la traducción: 「ありがとう」は 英[えい]語[ご]で 何[なん]ですか。 La respuesta puede ser solo la palabra: 「Thank you」です。"
 example = [
   { ja = "「ありがとう」は英[えい]語[ご]で「Thank you」です。", en = "ありがとう in English is \"Thank you\".", ru = "«Аригато» по-английски — «Thank you».", uk = "«Арігато» англійською — «Thank you».", es = "ありがとう en inglés es «Thank you»." },
   { ja = "「ありがとう」はスペイン語[ご]で「Gracias」です。", en = "ありがとう in Spanish is \"Gracias\".", ru = "«Аригато» по-испански — «Gracias».", uk = "«Арігато» іспанською — «Gracias».", es = "ありがとう en español es «Gracias»." },
@@ -68,10 +68,10 @@ pattern = [
   { ja = "を" },
   { ja = "くれます" },
 ]
-explain.en = "くれます is \"give\" when the one who receives is me, or someone on my side (my mother 母, father 父, older sister 姉).\n\nあげます never goes towards me: not 母は わたしに あげました. The same event told from my side is もらいます: 母は わたしに セーターを くれました = わたしは 母に セーターを もらいました.\n\nわたしに is often left out. When the giver is above you, the polite form is くださいます."
-explain.ru = "くれます — «дарить», когда получаю я или кто-то из «своих» (мама 母, папа 父, старшая сестра 姉).\n\nあげます никогда не направлено ко мне: не 母は わたしに あげました. То же событие с моей стороны — もらいます: 母は わたしに セーターを くれました = わたしは 母に セーターを もらいました.\n\nわたしに часто опускают. Если даёт тот, кто выше по статусу, вежливая форма — くださいます."
-explain.uk = "くれます — «дарувати», коли отримую я або хтось зі «своїх» (мама 母, тато 父, старша сестра 姉).\n\nあげます ніколи не спрямоване до мене: не 母は わたしに あげました. Та сама подія з мого боку — もらいます: 母は わたしに セーターを くれました = わたしは 母に セーターを もらいました.\n\nわたしに часто опускають. Якщо дає хтось вищий за статусом, ввічлива форма — くださいます."
-explain.es = "くれます es «dar» cuando quien recibe soy yo o alguien de los míos (mi madre 母, mi padre 父, mi hermana mayor 姉).\n\nあげます nunca va hacia mí: no 母は わたしに あげました. El mismo hecho contado desde mí es もらいます: 母は わたしに セーターを くれました = わたしは 母に セーターを もらいました.\n\nわたしに se omite a menudo. Si quien da está por encima de ti, la forma cortés es くださいます."
+explain.en = "くれます is \"give\" when the one who receives is me, or someone on my side (my mother 母[はは], father 父[ちち], older sister 姉[あね]).\n\nあげます never goes towards me: not 母[はは]は わたしに あげました. The same event told from my side is もらいます: 母[はは]は わたしに セーターを くれました = わたしは 母[はは]に セーターを もらいました.\n\nわたしに is often left out. When the giver is above you, the polite form is くださいます."
+explain.ru = "くれます — «дарить», когда получаю я или кто-то из «своих» (мама 母[はは], папа 父[ちち], старшая сестра 姉[あね]).\n\nあげます никогда не направлено ко мне: не 母[はは]は わたしに あげました. То же событие с моей стороны — もらいます: 母[はは]は わたしに セーターを くれました = わたしは 母[はは]に セーターを もらいました.\n\nわたしに часто опускают. Если даёт тот, кто выше по статусу, вежливая форма — くださいます."
+explain.uk = "くれます — «дарувати», коли отримую я або хтось зі «своїх» (мама 母[はは], тато 父[ちち], старша сестра 姉[あね]).\n\nあげます ніколи не спрямоване до мене: не 母[はは]は わたしに あげました. Та сама подія з мого боку — もらいます: 母[はは]は わたしに セーターを くれました = わたしは 母[はは]に セーターを もらいました.\n\nわたしに часто опускають. Якщо дає хтось вищий за статусом, ввічлива форма — くださいます."
+explain.es = "くれます es «dar» cuando quien recibe soy yo o alguien de los míos (mi madre 母[はは], mi padre 父[ちち], mi hermana mayor 姉[あね]).\n\nあげます nunca va hacia mí: no 母[はは]は わたしに あげました. El mismo hecho contado desde mí es もらいます: 母[はは]は わたしに セーターを くれました = わたしは 母[はは]に セーターを もらいました.\n\nわたしに se omite a menudo. Si quien da está por encima de ti, la forma cortés es くださいます."
 example = [
   { ja = "母[はは]はわたしにセーターをくれました。", en = "My mother gave me a sweater.", ru = "Мама подарила мне свитер.", uk = "Мама подарувала мені светр.", es = "Mi madre me regaló un suéter." },
   { ja = "わたしは母[はは]にセーターをもらいました。", en = "I got a sweater from my mother.", ru = "Я получил свитер от мамы.", uk = "Я отримав светр від мами.", es = "Recibí un suéter de mi madre." },
@@ -92,10 +92,10 @@ table = { head = ["Ⓐ → Ⓑ", "Ⓐ ← Ⓑ"], rows = [
   ["貸[か]します", "借[か]ります"],
   ["教[おし]えます", "習[なら]います"],
 ] }
-explain.en = "Three verb pairs work like あげます / もらいます, in Ⓐは Ⓑに ～を V. The left column goes out from Ⓐ: に is who gets it — 貸します (lend), 教えます (teach).\n\nThe right column comes in to Ⓐ: に is who it comes from (から also works) — 借ります (borrow), 習います (learn).\n\n教えます also means \"tell\" a piece of information: 電話番号を 教えます. 電話を かけます (phone) takes に for the person you call."
-explain.ru = "Три пары глаголов работают как あげます / もらいます, в схеме Ⓐは Ⓑに ～を V. Левый столбец — от Ⓐ наружу: に — кому: 貸します (одалживать), 教えます (учить).\n\nПравый — к Ⓐ: に — от кого (можно и から): 借ります (брать взаймы), 習います (учиться).\n\n教えます значит ещё «сообщить»: 電話番号を 教えます — дать номер телефона. 電話を かけます (звонить) берёт に — кому звонят."
-explain.uk = "Три пари дієслів працюють як あげます / もらいます, у схемі Ⓐは Ⓑに ～を V. Лівий стовпчик — від Ⓐ назовні: に — кому: 貸します (позичати комусь), 教えます (навчати).\n\nПравий — до Ⓐ: に — від кого (можна й から): 借ります (позичати в когось), 習います (вчитися).\n\n教えます означає ще «повідомити»: 電話番号を 教えます — дати номер телефону. 電話を かけます (дзвонити) бере に — кому дзвонять."
-explain.es = "Tres pares de verbos funcionan como あげます / もらいます, en Ⓐは Ⓑに ～を V. La columna izquierda sale de Ⓐ: に es quien lo recibe — 貸します (prestar), 教えます (enseñar).\n\nLa derecha llega a Ⓐ: に es de quien viene (también vale から) — 借ります (pedir prestado), 習います (aprender).\n\n教えます también significa «decir» un dato: 電話番号を 教えます = dar el número de teléfono. 電話を かけます (llamar) lleva に para la persona a quien llamas."
+explain.en = "Three verb pairs work like あげます / もらいます, in Ⓐは Ⓑに ～を V. The left column goes out from Ⓐ: に is who gets it — 貸[か]します (lend), 教[おし]えます (teach).\n\nThe right column comes in to Ⓐ: に is who it comes from (から also works) — 借[か]ります (borrow), 習[なら]います (learn).\n\n教[おし]えます also means \"tell\" a piece of information: 電[でん]話[わ]番[ばん]号[ごう]を 教[おし]えます. 電[でん]話[わ]を かけます (phone) takes に for the person you call."
+explain.ru = "Три пары глаголов работают как あげます / もらいます, в схеме Ⓐは Ⓑに ～を V. Левый столбец — от Ⓐ наружу: に — кому: 貸[か]します (одалживать), 教[おし]えます (учить).\n\nПравый — к Ⓐ: に — от кого (можно и から): 借[か]ります (брать взаймы), 習[なら]います (учиться).\n\n教[おし]えます значит ещё «сообщить»: 電[でん]話[わ]番[ばん]号[ごう]を 教[おし]えます — дать номер телефона. 電[でん]話[わ]を かけます (звонить) берёт に — кому звонят."
+explain.uk = "Три пари дієслів працюють як あげます / もらいます, у схемі Ⓐは Ⓑに ～を V. Лівий стовпчик — від Ⓐ назовні: に — кому: 貸[か]します (позичати комусь), 教[おし]えます (навчати).\n\nПравий — до Ⓐ: に — від кого (можна й から): 借[か]ります (позичати в когось), 習[なら]います (вчитися).\n\n教[おし]えます означає ще «повідомити»: 電[でん]話[わ]番[ばん]号[ごう]を 教[おし]えます — дати номер телефону. 電[でん]話[わ]を かけます (дзвонити) бере に — кому дзвонять."
+explain.es = "Tres pares de verbos funcionan como あげます / もらいます, en Ⓐは Ⓑに ～を V. La columna izquierda sale de Ⓐ: に es quien lo recibe — 貸[か]します (prestar), 教[おし]えます (enseñar).\n\nLa derecha llega a Ⓐ: に es de quien viene (también vale から) — 借[か]ります (pedir prestado), 習[なら]います (aprender).\n\n教[おし]えます también significa «decir» un dato: 電[でん]話[わ]番[ばん]号[ごう]を 教[おし]えます = dar el número de teléfono. 電[でん]話[わ]を かけます (llamar) lleva に para la persona a quien llamas."
 example = [
   { ja = "わたしはワンさんに傘[かさ]を貸[か]しました。", en = "I lent Wang an umbrella.", ru = "Я одолжил Вану зонт.", uk = "Я позичив Ванові парасольку.", es = "Le presté un paraguas a Wang." },
   { ja = "ワンさんはわたしに傘[かさ]を借[か]りました。", en = "Wang borrowed an umbrella from me.", ru = "Ван взял у меня зонт.", uk = "Ван позичив у мене парасольку.", es = "Wang me pidió prestado un paraguas." },
@@ -119,10 +119,10 @@ example = [
 
 [[rule]]
 title = { en = "Visiting someone's home", ru = "В гостях", uk = "У гостях", es = "De visita en una casa" }
-explain.en = "At the door: ごめんください (hello, anyone home?). The host: いらっしゃい, どうぞ お上がり ください (come in). Coming in: 失礼します. Offered something: ～は いかがですか (how about…?); before eating: いただきます."
-explain.ru = "У двери: ごめんください (есть кто дома?). Хозяин: いらっしゃい, どうぞ お上がり ください (проходите). Входя: 失礼します. Угощая: ～は いかがですか (не хотите ли…?); перед едой: いただきます."
-explain.uk = "Біля дверей: ごめんください (є хтось удома?). Господар: いらっしゃい, どうぞ お上がり ください (проходьте). Заходячи: 失礼します. Пригощаючи: ～は いかがですか (чи не бажаєте…?); перед їжею: いただきます."
-explain.es = "En la puerta: ごめんください (¿hola, hay alguien?). El anfitrión: いらっしゃい, どうぞ お上がり ください (pase). Al entrar: 失礼します. Si te ofrecen algo: ～は いかがですか (¿qué tal…?); antes de comer: いただきます."
+explain.en = "At the door: ごめんください (hello, anyone home?). The host: いらっしゃい, どうぞ お上[あ]がり ください (come in). Coming in: 失[しつ]礼[れい]します. Offered something: ～は いかがですか (how about…?); before eating: いただきます."
+explain.ru = "У двери: ごめんください (есть кто дома?). Хозяин: いらっしゃい, どうぞ お上[あ]がり ください (проходите). Входя: 失[しつ]礼[れい]します. Угощая: ～は いかがですか (не хотите ли…?); перед едой: いただきます."
+explain.uk = "Біля дверей: ごめんください (є хтось удома?). Господар: いらっしゃい, どうぞ お上[あ]がり ください (проходьте). Заходячи: 失[しつ]礼[れい]します. Пригощаючи: ～は いかがですか (чи не бажаєте…?); перед їжею: いただきます."
+explain.es = "En la puerta: ごめんください (¿hola, hay alguien?). El anfitrión: いらっしゃい, どうぞ お上[あ]がり ください (pase). Al entrar: 失[しつ]礼[れい]します. Si te ofrecen algo: ～は いかがですか (¿qué tal…?); antes de comer: いただきます."
 example = [
   { ja = "コーヒーはいかがですか。", en = "Would you like some coffee?", ru = "Не хотите кофе?", uk = "Чи не бажаєте кави?", es = "¿Quiere un café?" },
   { ja = "ありがとうございます。いただきます。", en = "Thank you. (before eating or drinking)", ru = "Спасибо. (перед едой)", uk = "Дякую. (перед їжею)", es = "Gracias. (antes de comer o beber)" },
