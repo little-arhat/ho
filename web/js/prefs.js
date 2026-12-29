@@ -1,8 +1,8 @@
 // Site-wide display preferences: which translation languages show, and
 // whether furigana shows. Applied as attributes on <html>; CSS does the hiding.
 // Stored in localStorage when it is available; the page works without it.
+import { LANGS } from "./langs.js";
 
-export const LANGS = ["en", "ru", "uk", "es"]; // the order of src/ho/fields.py LANGS
 const KEY = "ho.prefs";
 const DEFAULT = { langs: ["en"], furigana: true }; // as <html data-langs> in templates/base.html
 

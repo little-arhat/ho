@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -98,11 +99,52 @@ def embed_json(value: Any) -> Markup:
 
 
 def ruby(text: str) -> Markup:
-    """Furigana notation as escaped HTML with <ruby> markup."""
-    return Markup("").join(
-        escape(s.text) if s.ruby is None else Markup("<ruby>%s<rt>%s</rt></ruby>") % (s.text, s.ruby)
-        for s in furigana.parse(text)
-    )
+    """Furigana notation as escaped HTML with <ruby> markup.
+
+    Neighbouring annotated runs share one <ruby> (上[じょう]手[ず] shows じょうず
+    over 上手): a reading wider than its one kanji would otherwise push the
+    kanji of a word apart. web/js/ruby.js renders the same way.
+    """
+    out: list[Markup] = []
+    group: list[furigana.Segment] = []
+
+    def close() -> None:
+        if group:
+            base = "".join(s.text for s in group)
+            reading = "".join(s.ruby or "" for s in group)
+            out.append(Markup("<ruby>%s<rt>%s</rt></ruby>") % (base, reading))
+            group.clear()
+
+    for s in furigana.parse(text):
+        if s.ruby is None:
+            close()
+            out.append(escape(s.text))
+        else:
+            group.append(s)
+    close()
+    return Markup("").join(out)
+
+
+_JAPANESE = rf"[{furigana.KANJI}ぁ-ゖァ-ヺー～〜、。・…「」『』（）！？〇]"
+_JAPANESE_RUN = re.compile(rf"(?:{_JAPANESE}|\[[^\[\]]*\])+(?: +(?:{_JAPANESE}|\[[^\[\]]*\])+)*")
+
+
+def marked(text: str) -> Markup:
+    """Furigana notation as HTML with its Japanese runs marked
+    (`<span class="jp">`), to set them apart from the learner's language."""
+    out: list[Markup] = []
+    pos = 0
+    for m in _JAPANESE_RUN.finditer(text):
+        out.append(escape(text[pos : m.start()]))
+        out.append(Markup('<span class="jp" lang="ja">%s</span>') % ruby(m.group()))
+        pos = m.end()
+    out.append(escape(text[pos:]))
+    return Markup("").join(out)
+
+
+def prose(text: str) -> Markup:
+    """Explanation text: a blank line starts a paragraph; Japanese is marked."""
+    return Markup("").join(Markup("<p>%s</p>") % marked(p.strip()) for p in re.split(r"\n\s*\n", text.strip()))
 
 
 def pages(content: Content) -> tuple[Page, ...]:
@@ -297,6 +339,8 @@ def render_site(content: Content, templates: Path) -> dict[str, str]:
                              undefined=jinja2.StrictUndefined, keep_trailing_newline=True)
     env.globals["LANGS"] = LANGS
     env.filters["ruby"] = ruby
+    env.filters["prose"] = prose
+    env.filters["marked"] = marked
     env.filters["hex"] = lambda c: f"{ord(c):x}"
     env.filters["speech"] = romaji.speech
     env.filters["clip"] = clip_of(content)

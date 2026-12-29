@@ -1,11 +1,29 @@
 // Rendering helpers shared by pages. Japanese arrives as segments
 // [[text], [base, reading], ...] prepared by the build; nothing here parses notation.
-import { LANGS } from "./prefs.js";
+import { LANGS } from "./langs.js";
 
 export const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
+// Neighbouring annotated runs share one <ruby>, as the build's ruby filter renders them (site.ruby).
 export function ruby(segments) {
-  return segments.map((s) => (s.length === 1 ? esc(s[0]) : `<ruby>${esc(s[0])}<rt>${esc(s[1])}</rt></ruby>`)).join("");
+  let out = "";
+  let base = "";
+  let reading = "";
+  const close = () => {
+    if (base) out += `<ruby>${esc(base)}<rt>${esc(reading)}</rt></ruby>`;
+    base = reading = "";
+  };
+  for (const s of segments) {
+    if (s.length === 1) {
+      close();
+      out += esc(s[0]);
+    } else {
+      base += s[0];
+      reading += s[1];
+    }
+  }
+  close();
+  return out;
 }
 
 export function plainText(segments) {

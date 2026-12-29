@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import tr, line %}
+{% from "macros.html" import tr, prose, line %}
 {% block main %}
 <header class="lesson-head">
   <h1 class="page-title">Writing <small lang="ja">作文</small></h1>
@@ -44,7 +44,7 @@
   {% for c in writing.connectors %}
   <article class="rule">
     <h3 class="rule-title"><span lang="ja">{{ c.ja | ruby }}</span></h3>
-    <div class="explain">{{ tr(c.tr, "p") }}</div>
+    <div class="explain">{{ prose(c.tr) }}</div>
     <div class="examples">{{ line(c.example) }}</div>
   </article>
   {% endfor %}

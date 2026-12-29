@@ -5,6 +5,20 @@
 {%- endfor -%}
 {%- endmacro %}
 
+{# A heading in every language, its Japanese marked (site.marked). #}
+{% macro heading(t) -%}
+{%- for l in LANGS -%}
+<span class="tl tr-{{ l }}" data-l="{{ l | upper }}">{{ t[l] | marked }}</span>
+{%- endfor -%}
+{%- endmacro %}
+
+{# Explanation text in every language: paragraphs, with the Japanese in it marked (site.prose). #}
+{% macro prose(t) -%}
+{%- for l in LANGS -%}
+<div class="tl prose tr-{{ l }}" data-l="{{ l | upper }}">{{ t[l] | prose }}</div>
+{%- endfor -%}
+{%- endmacro %}
+
 {# A listen button: the device's Japanese voice reads our kana (see web/js/speech.js). #}
 {% macro say(ja) -%}
 {%- set clip = ja | clip -%}

@@ -4,7 +4,8 @@
 // after fold(), the same folding the build applied to the accepted answers.
 // Close distractors for words come from the build. Nothing is saved but
 // the chosen settings.
-import { LANGS, stored, store } from "./prefs.js";
+import { LANGS } from "./langs.js";
+import { stored, store } from "./prefs.js";
 import { fold } from "./match.js";
 import { esc, ruby, translations } from "./ruby.js";
 import { kanjiSubset } from "./kanji-subset.js";

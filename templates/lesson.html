@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import tr, line, say %}
+{% from "macros.html" import tr, heading, prose, line, say %}
 {% block main %}
 <nav class="lesson-nav">
   <a href="../">All lessons</a>
@@ -26,7 +26,7 @@
   <div class="rules">
   {% for r in lesson.rules %}
   <article class="rule" id="rule-{{ loop.index }}">
-    <h3 class="rule-title"><span class="rule-no">{{ loop.index }}</span>{{ tr(r.title) }}</h3>
+    <h3 class="rule-title"><span class="rule-no">{{ loop.index }}</span>{{ heading(r.title) }}</h3>
     {% if r.pattern %}
     <div class="pattern" lang="ja">
       {% for p in r.pattern %}
@@ -35,7 +35,7 @@
       {% endfor %}
     </div>
     {% endif %}
-    <div class="explain">{{ tr(r.explain, "p") }}</div>
+    <div class="explain">{{ prose(r.explain) }}</div>
     {% if r.table %}
     <div class="tw"><table class="rule-table" lang="ja">
       <thead><tr>{% for h in r.table.head %}<th>{{ h | ruby }}</th>{% endfor %}</tr></thead>
