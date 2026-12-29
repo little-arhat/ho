@@ -31,15 +31,15 @@ example = [
 ]
 
 [[rule]]
-title = { en = "大好き, 好き, 嫌い: how much you like it", ru = "大好き, 好き, 嫌い: насколько нравится", uk = "大好き, 好き, 嫌い: наскільки подобається", es = "大好き, 好き, 嫌い: cuánto te gusta" }
-explain.en = "好き has a stronger form, 大好き (love, adore): 猫が 大好きです. 嫌い is strong, close to 'hate', so people soften it: 好きじゃ ありません (I don't like it), あまり 好きじゃ ありません (not really), or ～は ちょっと…… with the sentence left unfinished. 嫌いじゃ ありません means 'I don't mind it'. が is the usual particle, but in a negative or a contrast は takes its place: 肉は 好きじゃ ありません. 魚は 好きです. Words around liking: 感動します (be moved), 告白します (tell someone you love them), and two set phrases met before their grammar (the ～て います form comes later): 愛して います (I love you) and ～が 気に なって います (I've got my eye on ~, ~ is on my mind), with が, not に."
-explain.ru = "У 好き есть более сильная форма — 大好き (обожать): 猫が 大好きです. 嫌い звучит резко, почти «ненавижу», поэтому его смягчают: 好きじゃ ありません (не нравится), あまり 好きじゃ ありません (не очень), или ～は ちょっと…… с недоговорённой фразой. 嫌いじゃ ありません значит «ничего против не имею». Обычная частица — が, но в отрицании и при противопоставлении её место занимает は: 肉は 好きじゃ ありません. 魚は 好きです. Слова вокруг «нравиться»: 感動します (растрогаться), 告白します (признаться в любви) и два готовых выражения, которые встречаются раньше своей грамматики (форма ～て います будет позже): 愛して います (я тебя люблю) и ～が 気に なって います (мне запал в душу ~, не выходит из головы ~), с が, а не に."
-explain.uk = "У 好き є сильніша форма — 大好き (обожнювати): 猫が 大好きです. 嫌い звучить різко, майже «ненавиджу», тому його пом'якшують: 好きじゃ ありません (не подобається), あまり 好きじゃ ありません (не дуже), або ～は ちょっと…… з недоговореною фразою. 嫌いじゃ ありません означає «нічого проти не маю». Звичайна частка — が, але в запереченні й при протиставленні її місце займає は: 肉は 好きじゃ ありません. 魚は 好きです. Слова навколо «подобатися»: 感動します (розчулитися), 告白します (освідчитися) і два готові вирази, що трапляються раніше за свою граматику (форма ～て います буде пізніше): 愛して います (я тебе кохаю) і ～が 気に なって います (мені запав у душу ~, не йде з голови ~), з が, а не に."
-explain.es = "好き tiene una forma más fuerte, 大好き (encantar): 猫が 大好きです. 嫌い suena fuerte, casi «odiar», así que se suaviza: 好きじゃ ありません (no me gusta), あまり 好きじゃ ありません (no mucho), o ～は ちょっと…… dejando la frase sin acabar. 嫌いじゃ ありません quiere decir «no me disgusta». La partícula normal es が, pero en una negación o un contraste la sustituye は: 肉は 好きじゃ ありません. 魚は 好きです. Palabras en torno a gustar: 感動します (emocionarse), 告白します (declararse), y dos frases hechas que aparecen antes que su gramática (la forma ～て います llega más adelante): 愛して います (te quiero) y ～が 気に なって います (~ me tiene intrigado, no me quito ~ de la cabeza), con が, no に."
-table = { head = ["", "猫[ねこ]が"], rows = [
+title = { en = "大好き … 嫌い: five steps, from love to hate", ru = "大好き … 嫌い: пять ступеней, от «обожаю» до «ненавижу»", uk = "大好き … 嫌い: п'ять сходинок, від «обожнюю» до «ненавиджу»", es = "大好き … 嫌い: cinco escalones, de «me encanta» a «lo odio»" }
+explain.en = "Five steps, strongest first, as in the table:\n\n大好きです: I love it. 好きです: I like it. 嫌いじゃありません: I don't mind it; ふつうです (it's normal, it's OK) says the same. 好きじゃありません: I don't like it. 嫌いです: I hate it.\n\n嫌い is blunt, so it is rarely said. To say no politely, use 好きじゃありません, softer still あまり好きじゃありません (not really) or ～が苦手です (it's not for me), or name the thing and leave the sentence unfinished: 納豆はちょっと…….\n\nWhat you like takes が. In a no, or when two things are set side by side, it takes は: 肉は好きじゃありません。魚は好きです。"
+explain.ru = "Пять ступеней, от самой сильной, как в таблице:\n\n大好きです: обожаю. 好きです: нравится. 嫌いじゃありません: ничего против не имею; ふつうです («нормально») значит то же. 好きじゃありません: не нравится. 嫌いです: ненавижу.\n\n嫌い звучит резко, и его говорят редко. Вежливое «нет» — 好きじゃありません, ещё мягче — あまり好きじゃありません («не очень») или ～が苦手です («это не моё»), или назвать предмет и не договорить: 納豆はちょっと…….\n\nТо, что нравится, отмечают が. В отрицании или когда сравнивают две вещи — は: 肉は好きじゃありません。魚は好きです。"
+explain.uk = "П'ять сходинок, від найсильнішої, як у таблиці:\n\n大好きです: обожнюю. 好きです: подобається. 嫌いじゃありません: нічого проти не маю; ふつうです («нормально») означає те саме. 好きじゃありません: не подобається. 嫌いです: ненавиджу.\n\n嫌い звучить різко, і його кажуть рідко. Ввічливе «ні» — 好きじゃありません, ще м'якше — あまり好きじゃありません («не дуже») або ～が苦手です («це не моє»), або назвати річ і не договорити: 納豆はちょっと…….\n\nТе, що подобається, позначають が. У запереченні або коли порівнюють дві речі — は: 肉は好きじゃありません。魚は好きです。"
+explain.es = "Cinco escalones, del más fuerte al más débil, como en la tabla:\n\n大好きです: me encanta. 好きです: me gusta. 嫌いじゃありません: no me disgusta; ふつうです («normal, está bien») dice lo mismo. 好きじゃありません: no me gusta. 嫌いです: lo odio.\n\n嫌い suena brusco y casi no se dice. Para decir que no con educación, usa 好きじゃありません, más suave あまり好きじゃありません («no mucho») o ～が苦手です («no es lo mío»), o nombra la cosa y deja la frase sin acabar: 納豆はちょっと…….\n\nLo que te gusta lleva が. En una negación, o al comparar dos cosas, lleva は: 肉は好きじゃありません。魚は好きです。"
+table = { head = ["", "猫[ねこ]が…"], rows = [
   ["＋＋", "大[だい]好[す]きです"],
   ["＋", "好[す]きです"],
-  ["±", "嫌[きら]いじゃありません"],
+  ["±", "嫌[きら]いじゃありません／ふつうです"],
   ["−", "好[す]きじゃありません"],
   ["−−", "嫌[きら]いです"],
 ] }
@@ -48,6 +48,18 @@ example = [
   { ja = "肉[にく]は好[す]きじゃありません。", en = "I don't like meat.", ru = "Мясо я не люблю.", uk = "М'ясо я не люблю.", es = "La carne no me gusta." },
   { ja = "野[や]菜[さい]は嫌[きら]いじゃありません。", en = "I don't mind vegetables.", ru = "Против овощей я ничего не имею.", uk = "Проти овочів я нічого не маю.", es = "Las verduras no me disgustan." },
   { ja = "納[なっ]豆[とう]はちょっと……。", en = "Natto, well… not really.", ru = "Натто… ну, не очень.", uk = "Натто… ну, не дуже.", es = "El natto… no mucho." },
+]
+
+[[rule]]
+title = { en = "Words around liking: 感動, 告白, 愛しています, 気になっています", ru = "Слова вокруг «нравиться»: 感動, 告白, 愛しています, 気になっています", uk = "Слова навколо «подобатися»: 感動, 告白, 愛しています, 気になっています", es = "Palabras en torno a gustar: 感動, 告白, 愛しています, 気になっています" }
+explain.en = "Four words from class that go with liking.\n\n感動します: to be moved, by a film or a concert; what moves you takes に. 告白します: to tell someone you love them.\n\nTwo set phrases, learnt whole for now (their ～ています form comes later): 愛しています, I love you; and ～が気になっています, I've got my eye on ~, ~ is on my mind. Here the person or thing takes が, not に."
+explain.ru = "Четыре слова с урока, которые ходят рядом с «нравиться».\n\n感動します: растрогаться — от фильма, концерта; то, что трогает, отмечают に. 告白します: признаться в любви.\n\nДва готовых выражения, их пока учат целиком (форма ～ています будет позже): 愛しています — я тебя люблю; и ～が気になっています — мне запал в душу ~, не выходит из головы ~. Здесь человек или вещь отмечены が, а не に."
+explain.uk = "Чотири слова з уроку, що ходять поруч із «подобатися».\n\n感動します: розчулитися — від фільму, концерту; те, що зворушує, позначають に. 告白します: освідчитися.\n\nДва готові вирази, їх поки вчать цілими (форма ～ています буде пізніше): 愛しています — я тебе кохаю; і ～が気になっています — мені запав у душу ~, не йде з голови ~. Тут людина чи річ позначені が, а не に."
+explain.es = "Cuatro palabras de clase que van con gustar.\n\n感動します: emocionarse, con una película o un concierto; lo que te emociona lleva に. 告白します: declararse.\n\nDos frases hechas, que por ahora se aprenden enteras (la forma ～ています llega más adelante): 愛しています, te quiero; y ～が気になっています, ~ me tiene intrigado, no me quito ~ de la cabeza. Aquí la persona o la cosa lleva が, no に."
+example = [
+  { ja = "この映[えい]画[が]に感[かん]動[どう]しました。", en = "This film moved me.", ru = "Этот фильм меня растрогал.", uk = "Цей фільм мене зворушив.", es = "Esta película me emocionó." },
+  { ja = "愛[あい]しています。", en = "I love you.", ru = "Я тебя люблю.", uk = "Я тебе кохаю.", es = "Te quiero." },
+  { ja = "木[き]村[むら]さんが気[き]になっています。", en = "I've got my eye on Kimura.", ru = "Мне запал в душу Кимура.", uk = "Мені запав у душу Кімура.", es = "No me quito a Kimura de la cabeza." },
 ]
 
 [[rule]]
