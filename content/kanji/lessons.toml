@@ -111,16 +111,6 @@ readings = ["おお-きい", "ダイ", "タイ"]
 meaning = { en = "big", ru = "большой", uk = "великий", es = "grande" }
 
 [[kanji]]
-char = "病"
-readings = ["やまい", "ビョウ"]
-meaning = { en = "illness", ru = "болезнь", uk = "хвороба", es = "enfermedad" }
-
-[[kanji]]
-char = "院"
-readings = ["イン"]
-meaning = { en = "institution, hall", ru = "учреждение, зал", uk = "заклад, зала", es = "institución, sala" }
-
-[[kanji]]
 char = "美"
 readings = ["うつく-しい", "ビ"]
 meaning = { en = "beauty, beautiful", ru = "красота, красивый", uk = "краса, гарний", es = "belleza, bello" }
@@ -179,11 +169,6 @@ meaning = { en = "to say (humble)", ru = "говорить (скромно)", uk
 char = "訳"
 readings = ["わけ", "ヤク"]
 meaning = { en = "reason; to translate", ru = "причина; переводить", uk = "причина; перекладати", es = "razón; traducir" }
-
-[[kanji]]
-char = "名"
-readings = ["な", "メイ", "ミョウ"]
-meaning = { en = "name", ru = "имя", uk = "ім'я", es = "nombre" }
 
 [[kanji]]
 char = "初"
