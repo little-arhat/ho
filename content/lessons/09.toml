@@ -208,20 +208,74 @@ example = [
 ]
 
 [[rule]]
-title = { en = "How much: よく, だいたい, たくさん, 少[すこ]し, あまり, 全[ぜん]然[ぜん]", ru = "Насколько: よく, だいたい, たくさん, 少[すこ]し, あまり, 全[ぜん]然[ぜん]", uk = "Наскільки: よく, だいたい, たくさん, 少[すこ]し, あまり, 全[ぜん]然[ぜん]", es = "Cuánto: よく, だいたい, たくさん, 少[すこ]し, あまり, 全[ぜん]然[ぜん]" }
-explain.en = "These adverbs say how much and come right before the verb. With 分[わ]かります: よく (well), だいたい (mostly) and 少[すこ]し (a little) take the positive; あまり (not much) and 全[ぜん]然[ぜん] (not at all) need the negative.\n\nWith あります: たくさん (a lot) and 少[すこ]し (a little); あまり and 全[ぜん]然[ぜん] with ありません. 全[ぜん]然[ぜん] with a positive verb is wrong, just like あまり."
-explain.ru = "Эти наречия говорят «насколько» и стоят прямо перед глаголом. С 分[わ]かります: よく (хорошо), だいたい (в основном) и 少[すこ]し (немного) — с утверждением; あまり (не очень) и 全[ぜん]然[ぜん] (совсем не) — только с отрицанием.\n\nС あります: たくさん (много) и 少[すこ]し (немного); あまり и 全[ぜん]然[ぜん] — с ありません. 全[ぜん]然[ぜん] с утвердительным глаголом — ошибка, как и あまり."
-explain.uk = "Ці прислівники кажуть «наскільки» й стоять просто перед дієсловом. З 分[わ]かります: よく (добре), だいたい (здебільшого) і 少[すこ]し (трохи) — зі ствердженням; あまり (не дуже) і 全[ぜん]然[ぜん] (зовсім не) — лише із запереченням.\n\nЗ あります: たくさん (багато) і 少[すこ]し (трохи); あまり і 全[ぜん]然[ぜん] — з ありません. 全[ぜん]然[ぜん] зі стверджувальним дієсловом — помилка, як і あまり."
-explain.es = "Estos adverbios dicen cuánto y van justo delante del verbo. Con 分[わ]かります: よく (bien), だいたい (casi todo) y 少[すこ]し (un poco) van en afirmativa; あまり (no mucho) y 全[ぜん]然[ぜん] (nada) necesitan la negativa.\n\nCon あります: たくさん (mucho) y 少[すこ]し (un poco); あまり y 全[ぜん]然[ぜん] con ありません. 全[ぜん]然[ぜん] con un verbo afirmativo es un error, igual que あまり."
-table = { head = ["", "分[わ]かります", "あります"], rows = [
-  ["＋", "よく／だいたい／少[すこ]し 分[わ]かります", "たくさん／少[すこ]し あります"],
-  ["−", "あまり／全[ぜん]然[ぜん] 分[わ]かりません", "あまり／全[ぜん]然[ぜん] ありません"],
+title = { en = "How well: よく, だいたい, 少[すこ]し, あまり, 全[ぜん]然[ぜん] 分[わ]かります", ru = "Насколько хорошо: よく, だいたい, 少[すこ]し, あまり, 全[ぜん]然[ぜん] 分[わ]かります", uk = "Наскільки добре: よく, だいたい, 少[すこ]し, あまり, 全[ぜん]然[ぜん] 分[わ]かります", es = "Cuánto: よく, だいたい, 少[すこ]し, あまり, 全[ぜん]然[ぜん] 分[わ]かります" }
+explain.en = "These adverbs say how much, and come right before the verb. The first three take the positive, the last two the negative.\n\nよく goes with a negative too. よく分[わ]かりません means \"I don't really know\", the usual polite answer when you are not sure. With other verbs よく means often: よく見[み]ません, \"I don't watch it much\".\n\n全[ぜん]然[ぜん] takes a negative in the textbook, but people also say 全[ぜん]然[ぜん]いいですよ, \"it's totally fine\", to someone who apologises or worries.\n\nDon't mix up だいたい (mostly: how much) with たいてい (usually: how often)."
+explain.ru = "Эти наречия говорят «насколько» и стоят прямо перед глаголом. Первые три — с утверждением, последние два — с отрицанием.\n\nよく бывает и с отрицанием. よく分[わ]かりません — «точно не знаю», обычный вежливый ответ, когда не уверен. С другими глаголами よく значит «часто»: よく見[み]ません — «смотрю нечасто».\n\nПо учебнику 全[ぜん]然[ぜん] требует отрицания, но в жизни говорят и 全[ぜん]然[ぜん]いいですよ — «всё совершенно нормально», тому, кто извиняется или беспокоится.\n\nНе путайте だいたい (в основном: сколько) и たいてい (обычно: как часто)."
+explain.uk = "Ці прислівники кажуть «наскільки» й стоять просто перед дієсловом. Перші три — зі ствердженням, останні два — із запереченням.\n\nよく буває й із запереченням. よく分[わ]かりません — «точно не знаю», звичайна ввічлива відповідь, коли не впевнений. З іншими дієсловами よく означає «часто»: よく見[み]ません — «дивлюся нечасто».\n\nЗа підручником 全[ぜん]然[ぜん] потребує заперечення, але в житті кажуть і 全[ぜん]然[ぜん]いいですよ — «усе цілком гаразд», тому, хто перепрошує чи хвилюється.\n\nНе плутайте だいたい (здебільшого: скільки) і たいてい (зазвичай: як часто)."
+explain.es = "Estos adverbios dicen cuánto y van justo delante del verbo. Los tres primeros van en afirmativa; los dos últimos, en negativa.\n\nよく también va con negativa. よく分[わ]かりません es «no lo sé bien», la respuesta educada de siempre cuando no estás seguro. Con otros verbos よく es «a menudo»: よく見[み]ません, «no lo veo mucho».\n\nEn el libro 全[ぜん]然[ぜん] pide negativa, pero también se dice 全[ぜん]然[ぜん]いいですよ, «no pasa nada, de verdad», a quien se disculpa o se preocupa.\n\nNo confundas だいたい (casi todo: cuánto) con たいてい (normalmente: con qué frecuencia)."
+table = { head = ["", "分[わ]かります"], rows = [
+  ["＋", "よく 分[わ]かります"],
+  ["＋", "だいたい 分[わ]かります"],
+  ["＋", "少[すこ]し 分[わ]かります"],
+  ["−", "あまり 分[わ]かりません"],
+  ["−", "全[ぜん]然[ぜん] 分[わ]かりません"],
+], meaning = [
+  { en = "I understand well", ru = "хорошо понимаю", uk = "добре розумію", es = "entiendo bien" },
+  { en = "I understand most of it", ru = "в основном понимаю", uk = "здебільшого розумію", es = "entiendo casi todo" },
+  { en = "I understand a little", ru = "немного понимаю", uk = "трохи розумію", es = "entiendo un poco" },
+  { en = "I don't understand much", ru = "не очень понимаю", uk = "не дуже розумію", es = "no entiendo mucho" },
+  { en = "I don't understand at all", ru = "совсем не понимаю", uk = "зовсім не розумію", es = "no entiendo nada" },
 ] }
 example = [
   { ja = "日[に]本[ほん]語[ご]がだいたい分[わ]かります。", en = "I understand most Japanese.", ru = "Я в основном понимаю по-японски.", uk = "Я здебільшого розумію японську.", es = "Entiendo casi todo en japonés." },
   { ja = "漢[かん]字[じ]は全[ぜん]然[ぜん]分[わ]かりません。", en = "I don't understand kanji at all.", ru = "Кандзи я совсем не понимаю.", uk = "Кандзі я зовсім не розумію.", es = "No entiendo nada de kanji." },
+  { ja = "すみません、よく分[わ]かりません。", en = "Sorry, I'm not really sure.", ru = "Извините, я точно не знаю.", uk = "Вибачте, я точно не знаю.", es = "Perdón, no lo sé bien." },
+  { ja = "テレビはよく見[み]ません。", en = "I don't watch TV much.", ru = "Телевизор я смотрю нечасто.", uk = "Телевізор я дивлюся нечасто.", es = "No veo mucho la tele." },
+  { ja = "全[ぜん]然[ぜん]いいですよ。", en = "It's totally fine.", ru = "Всё совершенно нормально.", uk = "Усе цілком гаразд.", es = "No pasa nada, de verdad." },
+]
+
+[[rule]]
+title = { en = "How much, how many: たくさん, 少[すこ]し, あまり, 全[ぜん]然[ぜん] あります / います", ru = "Сколько: たくさん, 少[すこ]し, あまり, 全[ぜん]然[ぜん] あります / います", uk = "Скільки: たくさん, 少[すこ]し, あまり, 全[ぜん]然[ぜん] あります / います", es = "Cuánto hay: たくさん, 少[すこ]し, あまり, 全[ぜん]然[ぜん] あります / います" }
+explain.en = "The same kind of scale says how much there is. たくさん and 少[すこ]し take the positive; あまり and 全[ぜん]然[ぜん] the negative.\n\nWith people and animals the verb is います: 友[とも]達[だち]がたくさんいます."
+explain.ru = "Такая же шкала говорит, сколько чего-то есть. たくさん и 少[すこ]し — с утверждением, あまり и 全[ぜん]然[ぜん] — с отрицанием.\n\nС людьми и животными глагол — います: 友[とも]達[だち]がたくさんいます."
+explain.uk = "Така сама шкала каже, скільки чогось є. たくさん і 少[すこ]し — зі ствердженням, あまり і 全[ぜん]然[ぜん] — із запереченням.\n\nЗ людьми й тваринами дієслово — います: 友[とも]達[だち]がたくさんいます."
+explain.es = "Una escala parecida dice cuánto hay. たくさん y 少[すこ]し van en afirmativa; あまり y 全[ぜん]然[ぜん], en negativa.\n\nCon personas y animales el verbo es います: 友[とも]達[だち]がたくさんいます."
+table = { head = ["", "あります", "います"], rows = [
+  ["＋", "たくさん あります", "たくさん います"],
+  ["＋", "少[すこ]し あります", "少[すこ]し います"],
+  ["−", "あまり ありません", "あまり いません"],
+  ["−", "全[ぜん]然[ぜん] ありません", "全[ぜん]然[ぜん] いません"],
+], meaning = [
+  { en = "a lot", ru = "много", uk = "багато", es = "mucho" },
+  { en = "a little, a few", ru = "немного", uk = "трохи", es = "un poco, unos pocos" },
+  { en = "not much, not many", ru = "мало", uk = "мало", es = "no mucho, pocos" },
+  { en = "none at all", ru = "совсем нет", uk = "зовсім немає", es = "nada, ninguno" },
+] }
+example = [
   { ja = "宿[しゅく]題[だい]がたくさんあります。", en = "I have a lot of homework.", ru = "У меня много домашней работы.", uk = "У мене багато домашнього завдання.", es = "Tengo muchos deberes." },
   { ja = "時[じ]間[かん]があまりありません。", en = "I don't have much time.", ru = "У меня мало времени.", uk = "У мене мало часу.", es = "No tengo mucho tiempo." },
+  { ja = "友[とも]達[だち]がたくさんいます。", en = "I have a lot of friends.", ru = "У меня много друзей.", uk = "У мене багато друзів.", es = "Tengo muchos amigos." },
+]
+
+[[rule]]
+title = { en = "すごく / とても 好[す]きです: how much you like it", ru = "すごく / とても 好[す]きです: как сильно нравится", uk = "すごく / とても 好[す]きです: як сильно подобається", es = "すごく / とても 好[す]きです: cuánto te gusta" }
+pattern = [
+  { slot = "person", en = "person", ru = "человек", uk = "людина", es = "persona" },
+  { ja = "は" },
+  { slot = "thing", en = "thing, person", ru = "вещь, человек", uk = "річ, людина", es = "cosa, persona" },
+  { ja = "が" },
+  { ja = "すごく" },
+  { ja = "好[す]きです" },
+]
+explain.en = "To say how much you like something, put すごく (really) right before 好[す]き. The particle stays が: 私[わたし]は犬[いぬ]がすごく好[す]きです.\n\nすごく is the everyday word; とても says the same a little more carefully. Both go before adjectives too: すごく寒[さむ]いです.\n\nFor less, use the negative: あまり好[す]きじゃありません."
+explain.ru = "Чтобы сказать, как сильно что-то нравится, поставьте すごく (очень) прямо перед 好[す]き. Частица остаётся が: 私[わたし]は犬[いぬ]がすごく好[す]きです.\n\nすごく — разговорное слово, とても говорит то же чуть аккуратнее. Оба ставят и перед прилагательными: すごく寒[さむ]いです.\n\nЧтобы сказать «меньше», нужно отрицание: あまり好[す]きじゃありません."
+explain.uk = "Щоб сказати, як сильно щось подобається, поставте すごく (дуже) просто перед 好[す]き. Частка лишається が: 私[わたし]は犬[いぬ]がすごく好[す]きです.\n\nすごく — розмовне слово, とても каже те саме трохи охайніше. Обидва ставлять і перед прикметниками: すごく寒[さむ]いです.\n\nЩоб сказати «менше», потрібне заперечення: あまり好[す]きじゃありません."
+explain.es = "Para decir cuánto te gusta algo, pon すごく (muchísimo) justo delante de 好[す]き. La partícula sigue siendo が: 私[わたし]は犬[いぬ]がすごく好[す]きです.\n\nすごく es la palabra de todos los días; とても dice lo mismo con algo más de cuidado. Las dos van también delante de adjetivos: すごく寒[さむ]いです.\n\nPara decir menos, usa la negativa: あまり好[す]きじゃありません."
+example = [
+  { ja = "私[わたし]は犬[いぬ]が好[す]きです。", en = "I like dogs.", ru = "Я люблю собак.", uk = "Я люблю собак.", es = "Me gustan los perros." },
+  { ja = "私[わたし]は犬[いぬ]がすごく好[す]きです。", en = "I really like dogs.", ru = "Я очень люблю собак.", uk = "Я дуже люблю собак.", es = "Me gustan muchísimo los perros." },
+  { ja = "この映[えい]画[が]はすごく面[おも]白[しろ]いです。", en = "This film is really interesting.", ru = "Этот фильм очень интересный.", uk = "Цей фільм дуже цікавий.", es = "Esta película es muy interesante." },
+  { ja = "東[とう]京[きょう]はとてもにぎやかです。", en = "Tokyo is very lively.", ru = "Токио очень оживлённый.", uk = "Токіо дуже жвавий.", es = "Tokio es muy animado." },
 ]
 
 [[rule]]
@@ -303,7 +357,7 @@ es = "¿Qué deportes te gustan?"
 [[exercise]]
 kind = "choice"
 ja = "漢[かん]字[じ]は＿分[わ]かりません。"
-options = ["全[ぜん]然[ぜん]", "よく", "だいたい"]
+options = ["全[ぜん]然[ぜん]", "たくさん", "だいたい"]
 answer = "全[ぜん]然[ぜん]"
 en = "I don't understand kanji at all."
 ru = "Кандзи я совсем не понимаю."
@@ -570,6 +624,34 @@ ru = "Я люблю и теннис, и футбол."
 uk = "Я люблю і теніс, і футбол."
 es = "Me gustan tanto el tenis como el fútbol."
 
+[[exercise]]
+kind = "choice"
+ja = "「あの人[ひと]はだれですか。」「すみません、＿分[わ]かりません。」"
+options = ["たくさん", "よく", "少[すこ]し"]
+answer = "よく"
+en = "\"Who is that?\" \"Sorry, I'm not really sure.\""
+ru = "«Кто это?» — «Извините, точно не знаю»."
+uk = "«Хто це?» — «Вибачте, точно не знаю»."
+es = "«¿Quién es esa persona?» «Perdón, no lo sé bien.»"
+
+[[exercise]]
+kind = "choice"
+ja = "「遅[おく]れて、すみません。」「＿いいですよ。」"
+options = ["あまり", "全[ぜん]然[ぜん]", "たくさん"]
+answer = "全[ぜん]然[ぜん]"
+en = "\"Sorry I'm late.\" \"It's totally fine.\""
+ru = "«Простите за опоздание». — «Всё совершенно нормально»."
+uk = "«Вибачте за запізнення». — «Усе цілком гаразд»."
+es = "«Perdón por llegar tarde.» «No pasa nada, de verdad.»"
+
+[[exercise]]
+kind = "reorder"
+parts = ["私[わたし]は", "犬[いぬ]が", "すごく", "好[す]きです。"]
+en = "I really like dogs."
+ru = "Я очень люблю собак."
+uk = "Я дуже люблю собак."
+es = "Me gustan muchísimo los perros."
+
 [[note]]
 date = 2026-12-14
 text = """
@@ -619,4 +701,31 @@ text = """
 ＿＿が　おわります。（×を）
 じゅぎょうは　12時に　おわります。
 （12時に）じゅぎょうが　おわります。
+"""
+
+[[note]]
+date = 2026-12-31
+text = """
+Degree
+よく　　　　わかります　：　understand very much
+だいたい　　わかります　：　50%／50%　　　　（＋）
+　（たいてい）
+すこし　　　わかります　：　just a little
+　　あまり　　わかりません　：　×
+　　ぜんぜん　わかりません　：　×　　　　（－）
+　　　　　　　　　　　→　ぜんぜん　いい（です）よ。
+★　よく　わかりません。
+　　　　　みません。
+"""
+
+[[note]]
+date = 2026-12-31
+text = """
+Amount
+たくさん　あります　：　a lot　　　　（＋）　　います
+すこし　　あります　：　a little
+　　あまり　　ありません　：　×　　　（－）
+　　ぜんぜん　ありません　：　×
+私は　犬が　好きです。
+私は　犬（いぬ）が　すごく　好きです。
 """
