@@ -2,11 +2,11 @@ title = { en = "First time at the onsen", ru = "Впервые в онсэне",
 scene = "An outdoor hot spring bath at a mountain inn in autumn: a rocky pool with steam rising, red maple leaves around it, a roofed washing area with low wooden stools, small wooden buckets and folded white towels on a bench; no people."
 
 [[prose]]
-ja = "土[ど]曜[よう]日[び]|、|アンナ|さん|は|由[ゆ]紀[き]|さん|と|箱[はこ]根[ね]|の|温[おん]泉[せん]|へ|行[い]きました=行[い]きます|。|アンナ|さん|は|温[おん]泉[せん]|が|初[はじ]めて|です|。|由[ゆ]紀[き]|さん|は|サウナ|が|大[だい]好[す]き|です|から|、|先[さき]|に|サウナ|へ|行[い]きました=行[い]きます|。"
-en = "On Saturday Anna went to a hot spring in Hakone with Yuki. It was Anna's first time at an onsen. Yuki loves saunas, so she went to the sauna first."
-ru = "В субботу Анна поехала с Юки на горячие источники в Хаконэ. Для Анны это был первый онсэн. Юки обожает сауну, поэтому сначала пошла туда."
-uk = "У суботу Анна поїхала з Юкі на гарячі джерела в Хаконе. Для Анни це був перший онсен. Юкі обожнює сауну, тому спершу пішла туди."
-es = "El sábado Anna fue con Yuki a unas aguas termales de Hakone. Era la primera vez que Anna iba a un onsen. A Yuki le encanta la sauna, así que fue primero allí."
+ja = "土[ど]曜[よう]日[び]|、|アンナ|さん|は|由[ゆ]紀[き]|さん|と|箱[はこ]根[ね]|の|温[おん]泉[せん]|へ|行[い]きました=行[い]きます|。|アンナ|さん|は|温[おん]泉[せん]|が|初[はじ]めて|です|。|由[ゆ]紀[き]|さん|は|サウナ|が|大[だい]好[す]き|です|から|、|先[さき]|に|サウナ|へ|行[い]きました=行[い]きます|。|二[ふた]人[り]|は|受[うけ]付[つけ]|で|タオル|を|借[か]りました=借[か]ります|。|大[おお]きい|タオル|と|小[ちい]さい|タオル|の|セット|で|、|一[ひと]つ|３００|円[えん]|でした|。"
+en = "On Saturday Anna went to a hot spring in Hakone with Yuki. It was Anna's first time at an onsen. Yuki loves saunas, so she went to the sauna first. At the desk the two of them rented towels: a big and a small one as a set, 300 yen each."
+ru = "В субботу Анна поехала с Юки на горячие источники в Хаконэ. Для Анны это был первый онсэн. Юки обожает сауну, поэтому сначала пошла туда. На стойке они взяли полотенца напрокат: большое и маленькое, комплект за 300 иен."
+uk = "У суботу Анна поїхала з Юкі на гарячі джерела в Хаконе. Для Анни це був перший онсен. Юкі обожнює сауну, тому спершу пішла туди. На рецепції вони взяли рушники напрокат: великий і маленький, комплект за 300 єн."
+es = "El sábado Anna fue con Yuki a unas aguas termales de Hakone. Era la primera vez que Anna iba a un onsen. A Yuki le encanta la sauna, así que fue primero allí. En la recepción alquilaron toallas: una grande y una pequeña, en juego, a 300 yenes cada uno."
 
 [[prose]]
 ja = "アンナ|さん|は|一[ひと]人[り]で|お風[ふ]呂[ろ]=風[ふ]呂[ろ]|へ|行[い]きました=行[い]きます|。|でも|、|入[はい]り方[かた]|が|よく|分[わ]かりませんでした=分[わ]かります|。|その|時[とき]|、|隣[となり]|の|おばあさん|が|話[はな]しかけました=話[はな]しかけます|。"
@@ -28,6 +28,57 @@ en = "The water was a bit hot. But it felt wonderful. Later Yuki came too. Anna 
 ru = "Вода была горячеватой. Но было очень приятно. Потом пришла и Юки. Анна сказала: «Хочу приехать ещё»."
 uk = "Вода була гарячуватою. Але було дуже приємно. Потім прийшла й Юкі. Анна сказала: «Хочу приїхати ще»."
 es = "El agua estaba un poco caliente. Pero sentaba de maravilla. Luego llegó también Yuki. Anna dijo: «Quiero volver»."
+
+[[dialog]]
+speaker = "受[うけ]付[つけ]"
+ja = "いらっしゃいませ|。|タオル|は|お持[も]ち|です|か|。"
+en = "Welcome. Do you have towels?"
+ru = "Добро пожаловать. У вас есть полотенца?"
+uk = "Ласкаво просимо. У вас є рушники?"
+es = "Bienvenidas. ¿Traen toalla?"
+uses = ["いらっしゃいませ", "タオルはお持[も]ちですか"]
+
+[[dialog]]
+speaker = "由[ゆ]紀[き]"
+ja = "いいえ|。|タオル|は|いくら|です|か|。"
+en = "No. How much is a towel?"
+ru = "Нет. Сколько стоит полотенце?"
+uk = "Ні. Скільки коштує рушник?"
+es = "No. ¿Cuánto cuesta una toalla?"
+uses = ["タオルはいくらですか"]
+
+[[dialog]]
+speaker = "受[うけ]付[つけ]"
+ja = "大[おお]きい|タオル|と|小[ちい]さい|タオル|の|セット|で|３００|円[えん]|です|。"
+en = "A big and a small towel together are 300 yen."
+ru = "Большое и маленькое полотенце вместе — 300 иен."
+uk = "Великий і маленький рушник разом — 300 єн."
+es = "Una toalla grande y una pequeña juntas, 300 yenes."
+
+[[dialog]]
+speaker = "由[ゆ]紀[き]"
+ja = "じゃあ|、|二[ふた]つ|お願[ねが]いします|。"
+en = "Then two, please."
+ru = "Тогда два, пожалуйста."
+uk = "Тоді два, будь ласка."
+es = "Entonces dos, por favor."
+
+[[dialog]]
+speaker = "アンナ"
+ja = "すみません|、|ドライヤー|は|あります|か|。"
+en = "Excuse me, is there a hair dryer?"
+ru = "Извините, а фен есть?"
+uk = "Вибачте, а фен є?"
+es = "Perdone, ¿hay secador?"
+uses = ["ドライヤーはありますか"]
+
+[[dialog]]
+speaker = "受[うけ]付[つけ]"
+ja = "はい|、|無[む]料[りょう]|です|。|どうぞ|、|ごゆっくり|。"
+en = "Yes, it's free. Enjoy your bath."
+ru = "Да, бесплатно. Отдыхайте."
+uk = "Так, безкоштовно. Відпочивайте."
+es = "Sí, es gratis. Que lo disfruten."
 
 [[dialog]]
 speaker = "おばあさん"
@@ -472,3 +523,52 @@ en = "before (you) (お先に失礼します: excuse me for leaving first)"
 ru = "раньше (お先に失礼します — я пойду раньше, простите)"
 uk = "раніше (お先に失礼します — я піду раніше, вибачте)"
 es = "antes (お先に失礼します: con permiso, me voy antes)"
+
+[[new]]
+ja = "お持[も]ち"
+en = "(you) have, carry (polite お持ちです)"
+ru = "(у вас) есть (вежл. お持ちです)"
+uk = "(у вас) є (ввічл. お持ちです)"
+es = "(usted) tiene, trae (cortés お持ちです)"
+
+[[new]]
+ja = "セット"
+en = "set"
+ru = "комплект"
+uk = "комплект"
+es = "juego, set"
+
+[[new]]
+ja = "ドライヤー"
+en = "hair dryer"
+ru = "фен"
+uk = "фен"
+es = "secador"
+
+[[new]]
+ja = "無[む]料[りょう]"
+en = "free of charge"
+ru = "бесплатно"
+uk = "безкоштовно"
+es = "gratis"
+
+[[new]]
+ja = "二[ふた]人[り]"
+en = "two people"
+ru = "двое"
+uk = "двоє"
+es = "dos personas"
+
+[[new]]
+ja = "一[ひと]つ"
+en = "one (thing)"
+ru = "один (предмет)"
+uk = "один (предмет)"
+es = "uno (cosa)"
+
+[[new]]
+ja = "二[ふた]つ"
+en = "two (things)"
+ru = "два (предмета)"
+uk = "два (предмети)"
+es = "dos (cosas)"

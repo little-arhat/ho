@@ -9,11 +9,11 @@ uk = "У п'ятницю ввечері Лукас пішов із Танако�
 es = "El viernes por la noche Lucas fue con el señor Tanaka a unos baños cerca de la oficina. Lucas es neerlandés. En los Países Bajos también hay saunas, pero era la primera vez que iba a unos baños japoneses."
 
 [[prose]]
-ja = "ルーカス|さん|は|腕[うで]|に|小[ちい]さい|タトゥー|が|あります|。|それで|、|受[うけ]付[つけ]|で|聞[き]きました=聞[き]きます|。|この|銭[せん]湯[とう]|は|大[だい]丈[じょう]夫[ぶ]|でした|。"
-en = "Lucas has a small tattoo on his arm, so he asked at the front desk. At this bathhouse it was fine."
-ru = "У Лукаса на руке маленькая татуировка, поэтому он спросил на стойке. В этой бане это было можно."
-uk = "У Лукаса на руці маленьке татуювання, тому він спитав на рецепції. У цій лазні це було можна."
-es = "Lucas tiene un tatuaje pequeño en el brazo, así que preguntó en la recepción. En estos baños no había problema."
+ja = "ルーカス|さん|は|腕[うで]|に|小[ちい]さい|タトゥー|が|あります|。|それで|、|受[うけ]付[つけ]|で|聞[き]きました=聞[き]きます|。|この|銭[せん]湯[とう]|は|大[だい]丈[じょう]夫[ぶ]|でした|。|入[にゅう]浴[よく]料[りょう]|は|５５０|円[えん]|でした|。|タオル|が|ありませんでした=あります|から|、|２００|円[えん]|で|借[か]りました=借[か]ります|。"
+en = "Lucas has a small tattoo on his arm, so he asked at the front desk. At this bathhouse it was fine. Entry was 550 yen. He had no towel, so he rented one for 200 yen."
+ru = "У Лукаса на руке маленькая татуировка, поэтому он спросил на стойке. В этой бане это было можно. Вход стоил 550 иен. Полотенца у него не было, и он взял его напрокат за 200 иен."
+uk = "У Лукаса на руці маленьке татуювання, тому він спитав на рецепції. У цій лазні це було можна. Вхід коштував 550 єн. Рушника в нього не було, тож він узяв його напрокат за 200 єн."
+es = "Lucas tiene un tatuaje pequeño en el brazo, así que preguntó en la recepción. En estos baños no había problema. La entrada costaba 550 yenes. No tenía toalla, así que alquiló una por 200 yenes."
 
 [[prose]]
 ja = "二[ふた]人[り]|は|サウナ|に|十[じゅっ]分[ぷん]|入[はい]りました=入[はい]ります|。|それから|、|水[みず]風[ぶ]呂[ろ]|に|一[いっ]分[ぷん]|入[はい]りました=入[はい]ります|。|とても|冷[つめ]たかったです=冷[つめ]たい|。|外[そと]|の|椅[い]子[す]|で|休[やす]みました=休[やす]みます|。|これ|を|三[さん]回[かい]|しました=します|。"
@@ -45,6 +45,58 @@ en = "If it's a small tattoo, that's fine."
 ru = "Если татуировка маленькая, то можно."
 uk = "Якщо татуювання маленьке, то можна."
 es = "Si es un tatuaje pequeño, no hay problema."
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "入[にゅう]浴[よく]料[りょう]|は|いくら|です|か|。"
+en = "How much is it to bathe?"
+ru = "Сколько стоит вход?"
+uk = "Скільки коштує вхід?"
+es = "¿Cuánto cuesta la entrada?"
+uses = ["入[にゅう]浴[よく]料[りょう]はいくらですか"]
+
+[[dialog]]
+speaker = "受[うけ]付[つけ]"
+ja = "５５０|円[えん]|です|。|タオル|は|お持[も]ち|です|か|。"
+en = "550 yen. Do you have a towel?"
+ru = "550 иен. У вас есть полотенце?"
+uk = "550 єн. У вас є рушник?"
+es = "550 yenes. ¿Trae toalla?"
+uses = ["タオルはお持[も]ちですか"]
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "いいえ|。|タオル|は|いくら|です|か|。"
+en = "No. How much is a towel?"
+ru = "Нет. Сколько стоит полотенце?"
+uk = "Ні. Скільки коштує рушник?"
+es = "No. ¿Cuánto cuesta una toalla?"
+uses = ["タオルはいくらですか"]
+
+[[dialog]]
+speaker = "受[うけ]付[つけ]"
+ja = "貸[か]しタオル|は|２００|円[えん]|です|。"
+en = "A rental towel is 200 yen."
+ru = "Полотенце напрокат — 200 иен."
+uk = "Рушник напрокат — 200 єн."
+es = "La toalla de alquiler cuesta 200 yenes."
+
+[[dialog]]
+speaker = "ルーカス"
+ja = "じゃあ|、|タオル|を|貸[か]して=貸[か]します|ください|。|シャンプー|は|あります|か|。"
+en = "Then I'd like to rent a towel. Is there shampoo?"
+ru = "Тогда дайте полотенце напрокат. А шампунь есть?"
+uk = "Тоді дайте рушник напрокат. А шампунь є?"
+es = "Entonces alquilo una toalla. ¿Hay champú?"
+uses = ["タオルを貸[か]してください", "シャンプーはありますか"]
+
+[[dialog]]
+speaker = "受[うけ]付[つけ]"
+ja = "はい|、|中[なか]|に|あります|。|どうぞ|。"
+en = "Yes, it's inside. Go ahead."
+ru = "Да, внутри. Проходите."
+uk = "Так, усередині. Проходьте."
+es = "Sí, dentro hay. Adelante."
 
 [[dialog]]
 speaker = "田[た]中[なか]"
@@ -363,3 +415,45 @@ en = "three times"
 ru = "три раза"
 uk = "три рази"
 es = "tres veces"
+
+[[new]]
+ja = "入[にゅう]浴[よく]料[りょう]"
+en = "bathing fee, entry"
+ru = "плата за вход (в баню)"
+uk = "плата за вхід (до лазні)"
+es = "entrada (a los baños)"
+
+[[new]]
+ja = "お持[も]ち"
+en = "(you) have, carry (polite お持ちです)"
+ru = "(у вас) есть (вежл. お持ちです)"
+uk = "(у вас) є (ввічл. お持ちです)"
+es = "(usted) tiene, trae (cortés お持ちです)"
+
+[[new]]
+ja = "貸[か]しタオル"
+en = "rental towel"
+ru = "полотенце напрокат"
+uk = "рушник напрокат"
+es = "toalla de alquiler"
+
+[[new]]
+ja = "シャンプー"
+en = "shampoo"
+ru = "шампунь"
+uk = "шампунь"
+es = "champú"
+
+[[new]]
+ja = "タオル"
+en = "towel"
+ru = "полотенце"
+uk = "рушник"
+es = "toalla"
+
+[[new]]
+ja = "中[なか]"
+en = "inside"
+ru = "внутри"
+uk = "усередині"
+es = "dentro"
