@@ -19,7 +19,7 @@ def find(ja):
 
 def test_counts():
     assert len(PB.topics) == 12
-    assert len(PB.phrases) == 610
+    assert len(PB.phrases) == 621
 
 
 def test_unknown_topic(tmp_path):

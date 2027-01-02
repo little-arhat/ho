@@ -3360,6 +3360,144 @@ note = "No tipping. At a ryokan a 心付[こころづ]け (envelope for the atte
 
 [[phrase]]
 topic = "hotel"
+section = "At the onsen: front desk"
+kind = "say"
+ja = "入[にゅう]浴[よく]料[りょう]はいくらですか"
+en = "How much is it to bathe?"
+ru = "Сколько стоит вход?"
+uk = "Скільки коштує вхід?"
+es = "¿Cuánto cuesta la entrada?"
+answers = [
+    { ja = "大人[おとな]は８００円[えん]です", en = "800 yen for adults", ru = "Для взрослых 800 иен", uk = "Для дорослих 800 єн", es = "800 yenes los adultos" },
+    { ja = "タオル付[つ]きで１２００円[えん]です", en = "1,200 yen with towels", ru = "С полотенцами 1200 иен", uk = "З рушниками 1200 єн", es = "1.200 yenes con toallas" },
+]
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen: front desk"
+kind = "hear"
+ja = "券[けん]売[ばい]機[き]でチケットを買[か]ってください"
+en = "Please buy a ticket from the machine"
+ru = "Купите билет в автомате"
+uk = "Купіть квиток в автоматі"
+es = "Compre el tique en la máquina"
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen: front desk"
+kind = "hear"
+ja = "タオルはお持[も]ちですか"
+en = "Do you have a towel?"
+ru = "У вас есть полотенце?"
+uk = "У вас є рушник?"
+es = "¿Trae toalla?"
+casual = "タオル、持[も]ってる？"
+answers = [
+    { ja = "はい、持[も]っています", en = "Yes, I have one", ru = "Да, есть", uk = "Так, є", es = "Sí, traigo" },
+    { ja = "いいえ、持[も]っていません", en = "No, I don't", ru = "Нет", uk = "Ні", es = "No, no traigo" },
+]
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen: front desk"
+kind = "hear"
+ja = "タオルはいりますか"
+en = "Do you need a towel?"
+ru = "Полотенце нужно?"
+uk = "Рушник потрібен?"
+es = "¿Necesita toalla?"
+casual = "タオル、いる？"
+answers = [
+    { ja = "はい、お願[ねが]いします", en = "Yes, please", ru = "Да, пожалуйста", uk = "Так, будь ласка", es = "Sí, por favor" },
+    { ja = "いいえ、大丈夫[だいじょうぶ]です", en = "No, I'm fine", ru = "Нет, не нужно", uk = "Ні, не треба", es = "No, gracias" },
+]
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen: front desk"
+kind = "say"
+ja = "タオルはいくらですか"
+en = "How much is a towel?"
+ru = "Сколько стоит полотенце?"
+uk = "Скільки коштує рушник?"
+es = "¿Cuánto cuesta una toalla?"
+answers = [
+    { ja = "貸[か]しタオルは２００円[えん]です", en = "Renting one is 200 yen", ru = "Напрокат — 200 иен", uk = "Напрокат — 200 єн", es = "Alquilarla cuesta 200 yenes" },
+    { ja = "大[おお]きいタオルと小[ちい]さいタオルのセットで３００円[えん]です", en = "A big and a small towel together are 300 yen", ru = "Большое и маленькое вместе — 300 иен", uk = "Великий і маленький разом — 300 єн", es = "Una grande y una pequeña juntas, 300 yenes" },
+    { ja = "小[ちい]さいタオルは１５０円[えん]で売[う]っています", en = "We sell small towels for 150 yen", ru = "Маленькие продаём по 150 иен", uk = "Маленькі продаємо по 150 єн", es = "Vendemos toallas pequeñas a 150 yenes" },
+]
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen: front desk"
+kind = "say"
+ja = "タオルを貸[か]してください"
+en = "I'd like to rent a towel"
+ru = "Дайте, пожалуйста, полотенце напрокат"
+uk = "Дайте, будь ласка, рушник напрокат"
+es = "Quería alquilar una toalla"
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen: front desk"
+kind = "say"
+ja = "シャンプーはありますか"
+en = "Is there shampoo?"
+ru = "Шампунь есть?"
+uk = "Шампунь є?"
+es = "¿Hay champú?"
+casual = "シャンプーある？"
+note = "For soap, ask 石鹸[せっけん]はありますか. Many places have ボディソープ (body wash) by the showers."
+answers = [
+    { ja = "はい、中[なか]にあります", en = "Yes, it's inside", ru = "Да, внутри", uk = "Так, усередині", es = "Sí, dentro hay" },
+    { ja = "いいえ、こちらで売[う]っています", en = "No, but we sell it here", ru = "Нет, но у нас можно купить", uk = "Ні, але в нас можна купити", es = "No, pero aquí lo vendemos" },
+]
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen: front desk"
+kind = "say"
+ja = "ドライヤーはありますか"
+en = "Is there a hair dryer?"
+ru = "Фен есть?"
+uk = "Фен є?"
+es = "¿Hay secador?"
+answers = [
+    { ja = "はい、無料[むりょう]です", en = "Yes, it's free", ru = "Да, бесплатно", uk = "Так, безкоштовно", es = "Sí, es gratis" },
+    { ja = "３分[ぷん]２０円[えん]です", en = "20 yen for 3 minutes", ru = "20 иен за 3 минуты", uk = "20 єн за 3 хвилини", es = "20 yenes por 3 minutos" },
+]
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen: front desk"
+kind = "hear"
+ja = "靴[くつ]は靴[くつ]箱[ばこ]に入[い]れてください"
+en = "Please put your shoes in the shoe locker"
+ru = "Положите обувь в обувной шкафчик"
+uk = "Покладіть взуття до шафки для взуття"
+es = "Deje los zapatos en el zapatero"
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen: front desk"
+kind = "say"
+ja = "何[なん]時[じ]まで入[はい]れますか"
+en = "Until what time can I bathe?"
+ru = "До скольки можно купаться?"
+uk = "До котрої можна купатися?"
+es = "¿Hasta qué hora se puede entrar?"
+answers = [
+    { ja = "夜[よる]１１時[じ]までです", en = "Until 11 at night", ru = "До 11 вечера", uk = "До 11 вечора", es = "Hasta las 11 de la noche" },
+]
+
+[[phrase]]
+topic = "hotel"
+section = "At the onsen: front desk"
+kind = "tip"
+note = "What's included varies. A day-trip onsen (日帰[ひがえ]り温泉[おんせん]) usually has shampoo and soap inside and rents towels, often as a big-and-small set. An old neighbourhood bathhouse (銭湯[せんとう]) may have nothing: bring your own, or buy a small towel and shampoo at the counter. Shoe and clothes lockers often take a 100-yen coin that comes back when you open them. You pay at a ticket machine or at the desk; the small towel goes into the bath hall with you, the big one stays in the locker."
+
+[[phrase]]
+topic = "hotel"
 section = "At the onsen"
 kind = "hear"
 ja = "日本語[にほんご]、話[はな]せますか"
